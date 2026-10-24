@@ -59,70 +59,121 @@ SINIFLAR = [
 # Her kural: (sinif, [desen, ...]). Desenler sade() ciktisi uzerinde,
 # yani ASCII'ye indirgenmis kucuk harfli metinde aranir.
 #
+# Bir desen iki bicimde yazilabilir:
+#   "metin"            -> tek duzenli ifade, eslesirse kural tutar
+#   ("a", "b")         -> demet; TUMU eslesirse kural tutar
+# Demet bicimi, tek basina bir sinifa, baska bir sozcukle birlikte baska
+# bir sinifa isaret eden govdeler icindir. "paket" tek basina uyelik
+# sorgusudur ("studyo paketi var mi"), fiyat sozcuguyle birlikte fiyat
+# sorgusudur ("pt paketleri ne kadar").
+#
 # Turkce sondan eklemeli oldugu icin desenler govde olarak yazilmistir:
 # "iptal" deseni "iptalini", "iptal etmek" biciminin hepsini yakalar.
-# Kelime siniri yalnizca yanlis eslesme riski olan kisa govdelerde
-# kullanilmistir (ornegin \bay\b, "ayda" ile "kolay" karismasin diye).
+# Kelime siniri ve ileriye bakis yalnizca yanlis eslesmenin gelistirme
+# kumesinde OLCULDUGU yerlerde kullanilmistir; ornegin "kaca kadar acik"
+# bir saat sorusudur, "kaca" ise fiyat sorusu.
+GUN = (r"(yarin|bugun|bu aksam|bu sabah|pazartesi|sali|carsamba|persembe|"
+       r"cuma|cumartesi|pazar|hafta sonu)")
+
 KURALLAR = [
+    # ---------------------------------------------------------------
+    # Sinif disi korumalar. Isletme gelen kutusuna duzenli olarak dusen
+    # ama yedi sinifin hicbirine girmeyen mesajlar; alan sozcukleri
+    # tasidiklari icin (ornegin "antrenor alimi") yanlis sinifa
+    # gitmemeleri gerekir.
+    # ---------------------------------------------------------------
+    ("diger", [
+        r"\bcv\b", r"eleman alimi", r"personel alimi", r"is basvuru",
+        r"is ilani",
+    ]),
+    # ---------------------------------------------------------------
+    # Eylem gerektiren siniflar (K1: is akisi tetikleyen niyet kazanir)
+    # ---------------------------------------------------------------
     ("randevu_iptal", [
         r"iptal",
         r"ertele",
-        r"erteleme",
         r"gelemeyecek", r"gelemem", r"gelemiyorum", r"gelmeyecegim",
         r"katilamayacak", r"katilamiyorum",
         r"vazgec",
-        r"baska (bir )?gune al",
-        r"saatini degistir", r"gunu degistir",
+        r"yerine",            # "cumartesi yerine pazar"
+        r"degistir",          # "seansi degistirelim"
+        r"ara ver",           # "iki hafta ara vermek istiyorum"
+        r"olmayacak",         # "bugun olmayacak maalesef"
+        r"baska (bir )?gune",
     ]),
     ("randevu_talebi", [
         r"randevu",
         r"rezervasyon",
-        r"yer ayirt", r"yer ayirabilir",
-        r"bos yer", r"bos saat", r"musait",
+        r"yer ayir",          # ayirt, ayirtmak, ayiralim
+        r"yer cikar",
+        r"bos yer", r"bos saat", r"bos mu", r"musait",
         r"kayit olmak istiyorum", r"kaydolmak istiyorum",
-        r"gelmek istiyorum",
+        r"gelmek istiyor", r"gelmeyi planl",
+        r"gelebilir miyim", r"ne zaman gelebilir",
         r"ders almak istiyorum", r"antrenman almak istiyorum",
-        r"deneme dersi",
+        r"ayarla",            # ayarlayalim, ayarlayabilir, ayarlasak
+        r"sabitle",
+        r"ders yaz", r"yazabilir",
+        # Gun adi + saat + talep belirteci birlikte gectiginde randevu
+        # talebidir: "yarin 11 olur mu", "mrb yarin bos yrr varmi 8de".
+        # Ucu birden arandigi icin "aksam 19 00 dan sonra hangi dersler"
+        # gibi program sorularina takilmaz.
+        # Sayinin sonunda kelime siniri ARANMAZ: "8de" biciminde yazilan
+        # saatler ("yarin bos yrr varmi 8de") aksi halde kacar.
+        (GUN, r"\b\d{1,2}", r"(olur mu|var mi|varmi|musait|bos|deneme|uygun)"),
     ]),
+    # ---------------------------------------------------------------
+    # Bilgi sorgulari
+    # ---------------------------------------------------------------
     ("odeme", [
-        r"odeme", r"odeyebilir", r"odedim", r"odemek",
+        r"odeme", r"odeyebilir", r"odedi", r"odemek",
         r"fatura",
         r"taksit",
-        r"havale", r"eft", r"iban",
+        r"havale", r"\beft\b", r"iban",
         r"kredi karti", r"kart ile", r"kartla",
         r"nakit",
         r"dekont",
         r"hesap numara",
+        r"iade", r"geri alabilir", r"geri odeme",
     ]),
     ("fiyat_sorgu", [
         r"fiyat",
         r"ucret",
-        r"kac para", r"kaca", r"ne kadara",
-        r"paket",
-        r"kampanya", r"indirim", r"promosyon",
+        r"pahali", r"ucuz",
+        r"kac para", r"kaca(?! kadar)", r"ne kadara",
+        r"kampanya", r"indirim", r"promosyon", r"\bzam\b",
         r"tarife",
         r"\btl\b", r"lira",
         r"butce",
-        r"ne kadar\b",       # "ne kadar sürüyor" gibi yanlis eslesmeler
-                             # gelistirme kumesinde olculmustur
+        r"avantajli", r"rakam",
+        # "ne kadar kaldi" kalan sure sorusudur, fiyat sorusu degildir.
+        r"ne kadar(?! kaldi)",
+        # paket + bedel belirteci -> fiyat; paket tek basina -> uyelik
+        (r"paket", r"(ne kadar|fiyat|ucret|kac para|kaca|\btl\b|lira)"),
     ]),
     ("uyelik_sorgu", [
-        r"uyelik", r"uyeligim", r"uye olarak",
+        r"uyelik", r"uyeligim", r"uyelig", r"uye olarak",
         r"abonelik", r"abonman",
-        r"ne zaman bitiyor", r"bitis tarihi", r"ne zaman biter",
+        r"ne zaman bitiyor", r"bitis tarihi", r"ne zaman biter", r"bitti mi",
+        r"ne zaman dol",      # "benimki ne zaman doluyor"
         r"kalan seans", r"kac seans", r"seansim",
-        r"dondur",          # uyelik dondurma
-        r"yenile",          # uyelik yenileme
+        r"ne kadar kaldi", r"kac gun kaldi",
+        r"dondur",            # uyelik dondurma
+        r"yenile",            # uyelik yenileme
+        r"uzat",
         r"durumum",
+        r"paket",             # bedel belirteci yoksa uyelik sorgusu
     ]),
     ("program_bilgi", [
         r"program",
         r"ders saat", r"saat kacta", r"kacta", r"hangi saat", r"hangi gun",
-        r"egitmen", r"antrenor", r"hoca",
+        r"hangi dersler", r"kaca kadar",
+        r"egitmen", r"antrenor", r"hoca kim", r"hangi hoca",
         r"calisma saat", r"acik mi", r"kapali mi", r"acilis", r"kapanis",
         r"takvim",
-        r"grup dersi", r"pilates", r"yoga", r"spinning", r"zumba",
-        r"hangi dersler",
+        r"grup ders", r"pilates", r"yoga", r"spinning", r"zumba",
+        r"ders var", r"dersi var",
+        r"sakin zaman", r"yogun saat",
     ]),
 ]
 
@@ -160,7 +211,10 @@ def sinifla(metin):
     s = sade(metin)
     for sinif, desenler in KURALLAR:
         for d in desenler:
-            if re.search(d, s):
+            if isinstance(d, tuple):
+                if all(re.search(p, s) for p in d):
+                    return sinif, " + ".join(d)
+            elif re.search(d, s):
                 return sinif, d
     return "diger", None
 
