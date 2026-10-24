@@ -1,0 +1,201 @@
+olay_id	metin	dogru_sinif	zorluk	temel_tahmin	eslesen_desen	model_tahmin	model_guveni
+DON-001	Banka kartı geçiyor mu?	odeme	kolay	diger		odeme	0.930
+DON-002	Paketim ne zaman sona eriyor, yenilemeden önce bilmek istiyorum.	uyelik_sorgu	orta	uyelik_sorgu	yenile	uyelik_sorgu	0.950
+DON-003	Ödemeyi yaptım ama sisteme düşmemiş görünüyor.	odeme	orta	odeme	odeme	odeme	0.900
+DON-004	bi ara ugrayim mi acaba	randevu_talebi	zor	diger		diger	0.350
+DON-005	Aylık üyelik ne kadar?	fiyat_sorgu	kolay	fiyat_sorgu	ne kadar(?! kaldi)	fiyat_sorgu	0.950
+DON-006	Yarınki randevumu iptal etmek istiyorum.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.970
+DON-007	Sosyal medya hesabınız hangisi?	diger	orta	diger		diger	0.900
+DON-008	kac tl	fiyat_sorgu	zor	fiyat_sorgu	\btl\b	fiyat_sorgu	0.850
+DON-009	durumum nedir	uyelik_sorgu	zor	uyelik_sorgu	durumum	uyelik_sorgu	0.600
+DON-010	Bugün gelemiyorum, randevumu kaldırın.	randevu_iptal	kolay	randevu_iptal	gelemiyorum	randevu_iptal	0.950
+DON-011	kac gunum kaldi	uyelik_sorgu	zor	diger		uyelik_sorgu	0.900
+DON-012	Ödemeyi ay sonuna bırakabilir miyim?	odeme	orta	odeme	odeme	odeme	0.900
+DON-013	Önümüzdeki hafta için randevu oluşturmak istiyorum.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.970
+DON-014	Sabah kaçta açılıyorsunuz?	program_bilgi	kolay	program_bilgi	kacta	program_bilgi	0.950
+DON-015	Hangi eğitmenler çalışıyor sizde?	program_bilgi	kolay	program_bilgi	egitmen	program_bilgi	0.930
+DON-016	Eşimle birlikte çift çalışması yapmak istiyoruz, uygun saat nedir?	randevu_talebi	orta	diger		program_bilgi	0.850
+DON-017	Üyelik bilgilerimi görebilir miyim?	uyelik_sorgu	kolay	uyelik_sorgu	uyelik	uyelik_sorgu	0.950
+DON-018	Çarşamba 19:00 uygun mu? Randevu almak istiyorum.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.950
+DON-019	Rehabilitasyon çalışması için eğitmenle görüşmek istiyorum.	randevu_talebi	orta	program_bilgi	egitmen	randevu_talebi	0.820
+DON-020	IBAN numaranızı alabilir miyim?	odeme	kolay	odeme	iban	odeme	0.850
+DON-021	para yatirdim	odeme	zor	diger		odeme	0.800
+DON-022	Paket bitiş tarihimi kontrol eder misiniz?	uyelik_sorgu	kolay	uyelik_sorgu	bitis tarihi	uyelik_sorgu	0.950
+DON-023	izin aldım yarın, kullanabilir miyim	randevu_talebi	zor	diger		randevu_talebi	0.400
+DON-024	Şirket adına fatura kesilebilir mi?	odeme	orta	odeme	fatura	odeme	0.930
+DON-025	paketim	uyelik_sorgu	zor	uyelik_sorgu	paket	uyelik_sorgu	0.400
+DON-026	Kaç seansım kaldı?	uyelik_sorgu	kolay	uyelik_sorgu	kac seans	uyelik_sorgu	0.950
+DON-027	Ders programınızı paylaşır mısınız?	program_bilgi	kolay	program_bilgi	program	program_bilgi	0.950
+DON-028	gelmiycem	randevu_iptal	zor	diger		randevu_iptal	0.800
+DON-029	yardımcı olur musunuz	diger	zor	diger		diger	0.300
+DON-030	Eşimin üyeliğiyle benimki aynı anda mı bitiyor?	uyelik_sorgu	orta	uyelik_sorgu	uyelig	uyelik_sorgu	0.950
+DON-031	On seanslık paketin ücreti nedir?	fiyat_sorgu	kolay	fiyat_sorgu	ucret	fiyat_sorgu	0.970
+DON-032	Yarın öğleden sonra bir saat ayırabilir misiniz?	randevu_talebi	kolay	diger		randevu_talebi	0.930
+DON-033	kimler var bugun	program_bilgi	zor	diger		program_bilgi	0.700
+DON-034	kartim gecmedi	odeme	zor	diger		odeme	0.900
+DON-035	Kampanyanız var mı şu sıralar?	fiyat_sorgu	orta	fiyat_sorgu	kampanya	fiyat_sorgu	0.600
+DON-036	ok	diger	zor	diger		diger	0.200
+DON-037	iptal	randevu_iptal	zor	randevu_iptal	iptal	randevu_iptal	0.550
+DON-038	rakam verebilir misiniz	fiyat_sorgu	zor	fiyat_sorgu	rakam	fiyat_sorgu	0.600
+DON-039	Üyelik sözleşmesinin bir kopyasını alabilir miyim?	diger	orta	uyelik_sorgu	uyelik	diger	0.550
+DON-040	Bu haftaki tüm randevularımı iptal etmek istiyorum.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.950
+DON-041	Bu akşamki dersimi iptal etmem gerekiyor.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.950
+DON-042	Üç taksit yaparsanız yıllık alabilirim.	odeme	orta	odeme	taksit	odeme	0.900
+DON-043	ertelesek olur mu	randevu_iptal	zor	randevu_iptal	ertele	randevu_iptal	0.850
+DON-044	Pilates için bana uygun bir saat bulabilir misiniz?	randevu_talebi	orta	program_bilgi	pilates	randevu_talebi	0.900
+DON-045	saat kacta aciliyorsunuz	program_bilgi	zor	program_bilgi	saat kacta	program_bilgi	0.950
+DON-046	Bugün akşam 20:00 için randevu alabilir miyim?	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.970
+DON-047	Fonksiyonel antrenman hangi günler?	program_bilgi	kolay	program_bilgi	hangi gun	program_bilgi	0.950
+DON-048	Üyelik durumumu kontrol edebilir misiniz?	uyelik_sorgu	kolay	uyelik_sorgu	uyelik	uyelik_sorgu	0.970
+DON-049	Bugünkü seansımı iptal eder misiniz?	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.950
+DON-050	yarin icin sormustum ama vazgectim	randevu_iptal	zor	randevu_iptal	vazgec	randevu_iptal	0.700
+DON-051	Kaybettiğim su matarası sizde kaldı mı acaba?	diger	orta	diger		diger	0.920
+DON-052	Yarınki randevumu haftaya alabilir miyiz?	randevu_iptal	orta	randevu_talebi	randevu	randevu_iptal	0.930
+DON-053	Kredi kartıyla ödeme yapabilir miyim?	odeme	kolay	odeme	odeme	odeme	0.950
+DON-054	selam yarin gelicem saat kac uygun	randevu_talebi	zor	diger		randevu_talebi	0.850
+DON-055	Üyeliğimin bitiş tarihi nedir?	uyelik_sorgu	kolay	uyelik_sorgu	uyeligim	uyelik_sorgu	0.970
+DON-056	Bu hafta sonu için randevu alabilir miyim?	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.950
+DON-057	Fiyat listenizi paylaşır mısınız?	fiyat_sorgu	kolay	fiyat_sorgu	fiyat	fiyat_sorgu	0.970
+DON-058	Pazartesi sabah için yer var mı, randevu almak istiyorum.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.950
+DON-059	Yarın saat 10:00 için randevu almak istiyorum.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.970
+DON-060	Bu ay kaç kere geldim, kaydım var mı?	uyelik_sorgu	orta	diger		uyelik_sorgu	0.920
+DON-061	Merhaba, randevu almak istiyorum.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.970
+DON-062	Eğitmen A hangi günler geliyor?	program_bilgi	kolay	program_bilgi	hangi gun	program_bilgi	0.930
+DON-063	Birebir ders ücreti nedir?	fiyat_sorgu	kolay	fiyat_sorgu	ucret	fiyat_sorgu	0.960
+DON-064	Yeni başlayanlar için uygun bir ders var mı, hangi saatte?	program_bilgi	orta	program_bilgi	hangi saat	program_bilgi	0.930
+DON-065	Faturayı e-posta ile gönderebilir misiniz?	odeme	orta	odeme	fatura	odeme	0.950
+DON-066	Bu hafta içinde bir gün uğrayabilir miyim, saatleri siz belirleyin.	randevu_talebi	orta	diger		randevu_talebi	0.900
+DON-067	Adresinizi paylaşır mısınız?	diger	orta	diger		diger	0.900
+DON-068	tutari nedir	fiyat_sorgu	zor	diger		fiyat_sorgu	0.600
+DON-069	Kadınlara özel seans saatiniz var mı?	program_bilgi	orta	diger		program_bilgi	0.900
+DON-070	Kaç kişilik gruplar halinde çalışıyorsunuz?	program_bilgi	orta	diger		program_bilgi	0.600
+DON-071	Geçen ayki ödemem hakkında dekont gönderdim, ulaştı mı?	odeme	orta	odeme	odeme	odeme	0.900
+DON-072	Programa başlamak istiyorum, ilk görüşme ne zaman olur?	randevu_talebi	orta	program_bilgi	program	randevu_talebi	0.720
+DON-073	Tamamdır, görüşmek üzere.	diger	kolay	diger		diger	0.900
+DON-074	Üyeliğim bitmeden kaç seans daha kullanabilirim?	uyelik_sorgu	orta	uyelik_sorgu	uyeligim	uyelik_sorgu	0.930
+DON-075	hala uye miyim	uyelik_sorgu	zor	diger		uyelik_sorgu	0.970
+DON-076	aksamlari calisiyor musunuz	program_bilgi	zor	diger		program_bilgi	0.930
+DON-077	Uzun dönem alırsam indirim yapıyor musunuz?	fiyat_sorgu	orta	fiyat_sorgu	indirim	fiyat_sorgu	0.900
+DON-078	Hafta içi en yoğun saatler hangileri?	program_bilgi	orta	program_bilgi	yogun saat	program_bilgi	0.800
+DON-079	Cumartesi günkü dersimi iptal ediyorum.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.970
+DON-080	program	program_bilgi	zor	program_bilgi	program	program_bilgi	0.600
+DON-081	İşim çıktı, yarınki seansı erteleyelim.	randevu_iptal	orta	randevu_iptal	ertele	randevu_iptal	0.950
+DON-082	Fatura kesiyor musunuz?	odeme	kolay	odeme	fatura	odeme	0.950
+DON-083	Aylık ne kadar ödüyoruz?	fiyat_sorgu	kolay	fiyat_sorgu	ne kadar(?! kaldi)	fiyat_sorgu	0.750
+DON-084	Dondurduğum üyeliğim ne durumda?	uyelik_sorgu	orta	uyelik_sorgu	uyeligim	uyelik_sorgu	0.930
+DON-085	yarın müsait misiniz	randevu_talebi	zor	randevu_talebi	musait	randevu_talebi	0.720
+DON-086	Eğitmen değişti diye duydum, benimkini şimdilik iptal edelim.	randevu_iptal	orta	randevu_iptal	iptal	randevu_iptal	0.920
+DON-087	napcaz yarin icin, gelemiyorum	randevu_iptal	zor	randevu_iptal	gelemiyorum	randevu_iptal	0.880
+DON-088	Yaş sınırınız var mı, 55 yaş üstü için uygun ders var mı?	program_bilgi	orta	program_bilgi	ders var	program_bilgi	0.850
+DON-089	seanslarim bitti mi acaba	uyelik_sorgu	zor	uyelik_sorgu	bitti mi	uyelik_sorgu	0.930
+DON-090	taksit	odeme	zor	odeme	taksit	odeme	0.850
+DON-091	Bayramda açık mısınız?	program_bilgi	orta	program_bilgi	acik mi	program_bilgi	0.800
+DON-092	Cumartesi hangi dersler var?	program_bilgi	kolay	program_bilgi	hangi dersler	program_bilgi	0.950
+DON-093	Pilates ile yoga aynı gün mü, programa bakabilir misiniz?	program_bilgi	orta	program_bilgi	program	program_bilgi	0.930
+DON-094	odeme	odeme	zor	odeme	odeme	odeme	0.900
+DON-095	Tamam anladım.	diger	kolay	diger		diger	0.900
+DON-096	Randevumu başka bir güne almak istiyorum.	randevu_iptal	orta	randevu_iptal	baska (bir )?gune	randevu_iptal	0.850
+DON-097	Haftaya salı 09:00 müsait misiniz?	randevu_talebi	kolay	randevu_talebi	musait	randevu_talebi	0.900
+DON-098	randevu	randevu_talebi	zor	randevu_talebi	randevu	randevu_talebi	0.550
+DON-099	?	diger	zor	diger		diger	0.200
+DON-100	yarin ogleden sonra	randevu_talebi	zor	diger		randevu_talebi	0.600
+DON-101	Ücreti iki taksitte bölebilir miyiz?	odeme	orta	odeme	taksit	odeme	0.950
+DON-102	On seanslık paket almıştım, kaçını kullandım?	uyelik_sorgu	orta	uyelik_sorgu	paket	uyelik_sorgu	0.930
+DON-103	Çalışma saatleriniz nedir?	program_bilgi	kolay	program_bilgi	calisma saat	program_bilgi	0.930
+DON-104	Sabah erken saatlerde boş yeriniz var mı, kayıt olmak isterim.	randevu_talebi	orta	randevu_talebi	bos yer	randevu_talebi	0.600
+DON-105	Hastalandım, bu haftaki randevularımı ileri atalım.	randevu_iptal	orta	randevu_talebi	randevu	randevu_iptal	0.950
+DON-106	ne kadar	fiyat_sorgu	zor	fiyat_sorgu	ne kadar(?! kaldi)	fiyat_sorgu	0.700
+DON-107	Bu haftayı dondurabilir miyiz?	randevu_iptal	orta	uyelik_sorgu	dondur	diger	0.500
+DON-108	Antrenmana başlamak istiyorum ama hangi gün geleceğimi bilmiyorum, siz önerir misiniz?	randevu_talebi	zor	program_bilgi	hangi gun	randevu_talebi	0.720
+DON-109	butcem kisitli, en uygun secenek hangisi	fiyat_sorgu	zor	fiyat_sorgu	butce	fiyat_sorgu	0.850
+DON-110	yarini silelim	randevu_iptal	zor	diger		randevu_iptal	0.880
+DON-111	...	diger	zor	diger		diger	0.100
+DON-112	Dondurma işlemi ücretli mi?	fiyat_sorgu	orta	fiyat_sorgu	ucret	fiyat_sorgu	0.750
+DON-113	Kayıt tarihim neydi acaba?	uyelik_sorgu	kolay	diger		uyelik_sorgu	0.750
+DON-114	Rehabilitasyon konusunda uzman eğitmeniniz var mı?	program_bilgi	orta	program_bilgi	egitmen	program_bilgi	0.900
+DON-115	Sağ olun, yardımcı oldunuz.	diger	kolay	diger		diger	0.950
+DON-116	Üyeliğimin kaç günü kaldı?	uyelik_sorgu	kolay	uyelik_sorgu	uyeligim	uyelik_sorgu	0.970
+DON-117	Yıllık paketin aylık karşılığı ne kadara geliyor?	fiyat_sorgu	orta	fiyat_sorgu	ne kadara	fiyat_sorgu	0.950
+DON-118	hocam yarına bakar mısınız	randevu_talebi	zor	diger		randevu_talebi	0.600
+DON-119	Doktor spor önerdi, bir değerlendirme seansı alabilir miyim?	randevu_talebi	orta	diger		randevu_talebi	0.930
+DON-120	Saatimi 18:00'den 20:00'ye çekebilir miyiz?	randevu_iptal	orta	diger		randevu_iptal	0.800
+DON-121	Pilates dersleri hangi günler?	program_bilgi	kolay	program_bilgi	hangi gun	program_bilgi	0.950
+DON-122	Kurumsal anlaşmanız var mı, şirket üzerinden indirim olur mu?	fiyat_sorgu	orta	fiyat_sorgu	indirim	fiyat_sorgu	0.720
+DON-123	Altı aylık paket ücreti ne kadar?	fiyat_sorgu	kolay	fiyat_sorgu	ucret	fiyat_sorgu	0.970
+DON-124	havale yapicam iban lazim	odeme	zor	odeme	havale	odeme	0.900
+DON-125	Cuma 18:00'e randevu oluşturur musunuz?	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.950
+DON-126	Eğitmenimi değiştirmek istiyorum, mevcut randevuyu iptal edin.	randevu_iptal	orta	randevu_iptal	iptal	randevu_iptal	0.900
+DON-127	kac para	fiyat_sorgu	zor	fiyat_sorgu	kac para	fiyat_sorgu	0.900
+DON-128	Deneme dersi için gelmek istiyorum, nasıl ayarlayabiliriz?	randevu_talebi	orta	randevu_talebi	gelmek istiyor	randevu_talebi	0.930
+DON-129	uyelik bilgisi	uyelik_sorgu	zor	uyelik_sorgu	uyelik	uyelik_sorgu	0.950
+DON-130	Perşembe seansıma katılamayacağım, iptal.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.970
+DON-131	Yarın 15:00 randevumu iptal ediyorum.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.970
+DON-132	Dondurma hakkımı kullandım mı, kalan sürem ne?	uyelik_sorgu	orta	uyelik_sorgu	dondur	uyelik_sorgu	0.920
+DON-133	Mesaim 16:00'da bitiyor, ona göre bir saat bulabilir misiniz?	randevu_talebi	orta	diger		randevu_talebi	0.930
+DON-134	Üyeliğim aktif mi acaba?	uyelik_sorgu	kolay	uyelik_sorgu	uyeligim	uyelik_sorgu	0.950
+DON-135	Paket fiyatlarını öğrenebilir miyim?	fiyat_sorgu	kolay	fiyat_sorgu	fiyat	fiyat_sorgu	0.970
+DON-136	Eğitmen değişikliği oldu mu, kim çalışıyor bu ara?	program_bilgi	orta	program_bilgi	egitmen	program_bilgi	0.930
+DON-137	Yıllık paketimde kaç ay kaldı?	uyelik_sorgu	orta	uyelik_sorgu	paket	uyelik_sorgu	0.930
+DON-138	Akşamları geç çıkıyorum işten, 20:00 sonrası için yer bakabilir misiniz?	randevu_talebi	orta	diger		randevu_talebi	0.850
+DON-139	ucret	fiyat_sorgu	zor	fiyat_sorgu	ucret	fiyat_sorgu	0.900
+DON-140	Yarın sabah 08:00 seansına yazdırabilir misiniz beni?	randevu_talebi	kolay	diger		randevu_talebi	0.930
+DON-141	ne zaman gelsem iyi olur sizce	randevu_talebi	zor	diger		program_bilgi	0.550
+DON-142	Pazartesi randevumu iptal etmek zorundayım.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.970
+DON-143	Paketimin süresi ne kadar kaldı?	uyelik_sorgu	kolay	fiyat_sorgu	paket + (ne kadar|fiyat|ucret|kac para|kaca|\btl\b|lira)	uyelik_sorgu	0.950
+DON-144	Nakit ödeme kabul ediyor musunuz?	odeme	kolay	odeme	odeme	odeme	0.950
+DON-145	Havale ile ödeyebilir miyim?	odeme	kolay	odeme	odeyebilir	odeme	0.960
+DON-146	Cumartesi 11:00'e kayıt yaptırmak istiyorum.	randevu_talebi	kolay	diger		randevu_talebi	0.950
+DON-147	Kondisyon çalışması için bir seans ayarlamak istiyorum.	randevu_talebi	orta	randevu_talebi	ayarla	randevu_talebi	0.950
+DON-148	Havlu getirmem gerekiyor mu?	diger	orta	diger		diger	0.600
+DON-149	Teşekkür ederim, iyi günler.	diger	kolay	diger		diger	0.950
+DON-150	Fiyatlar hakkında bilgi alabilir miyim?	fiyat_sorgu	kolay	fiyat_sorgu	fiyat	fiyat_sorgu	0.970
+DON-151	Grup dersi ücreti ne kadar?	fiyat_sorgu	kolay	fiyat_sorgu	ucret	fiyat_sorgu	0.950
+DON-152	ders saatleri	program_bilgi	zor	program_bilgi	ders saat	program_bilgi	0.950
+DON-153	Üç aylık paket kaç lira?	fiyat_sorgu	kolay	fiyat_sorgu	lira	fiyat_sorgu	0.950
+DON-154	geri dönüş yapar mısınız	diger	zor	diger		diger	0.350
+DON-155	Yarınki dersi iptal ediyorum, haberiniz olsun.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.950
+DON-156	Eğitmen eşliğinde çalışmak ek ücret gerektiriyor mu?	fiyat_sorgu	orta	fiyat_sorgu	ucret	fiyat_sorgu	0.850
+DON-157	Trafikte kaldım, yetişemeyeceğim galiba.	randevu_iptal	zor	diger		randevu_iptal	0.600
+DON-158	Taksit imkanınız var mı?	odeme	kolay	odeme	taksit	odeme	0.950
+DON-159	uyelik ne durumda	uyelik_sorgu	zor	uyelik_sorgu	uyelik	uyelik_sorgu	0.950
+DON-160	Seans başı fiyatınız nedir?	fiyat_sorgu	kolay	fiyat_sorgu	fiyat	fiyat_sorgu	0.960
+DON-161	ne zamandi benimki	uyelik_sorgu	zor	diger		diger	0.300
+DON-162	acil	diger	zor	diger		diger	0.200
+DON-163	Yeni üye oldum, ilk antrenmanım için gün belirlemek istiyorum.	randevu_talebi	orta	diger		randevu_talebi	0.930
+DON-164	Hangi pakete sahibim şu an?	uyelik_sorgu	kolay	uyelik_sorgu	paket	uyelik_sorgu	0.920
+DON-165	Gelecek cuma için randevu talebim var.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.970
+DON-166	ucret bilgisi alabilir miyim	fiyat_sorgu	zor	fiyat_sorgu	ucret	fiyat_sorgu	0.950
+DON-167	hangi saatler	program_bilgi	zor	program_bilgi	hangi saat	program_bilgi	0.700
+DON-168	dekont attim	odeme	zor	odeme	dekont	odeme	0.900
+DON-169	Salı günü 14:00'te antrenman için randevu istiyorum.	randevu_talebi	kolay	randevu_talebi	randevu	randevu_talebi	0.970
+DON-170	Geçen ay kaydolmuştum, ne kadar süre kaldı?	uyelik_sorgu	orta	fiyat_sorgu	ne kadar(?! kaldi)	uyelik_sorgu	0.900
+DON-171	Eline sağlık, çok memnun kaldım.	diger	kolay	diger		diger	0.950
+DON-172	bos saatiniz	randevu_talebi	zor	randevu_talebi	bos saat	randevu_talebi	0.600
+DON-173	acik misiniz su an	program_bilgi	zor	program_bilgi	acik mi	program_bilgi	0.900
+DON-174	merhabalar bir şey soracaktım	diger	zor	diger		diger	0.300
+DON-175	yillik ne kadardi	fiyat_sorgu	zor	fiyat_sorgu	ne kadar(?! kaldi)	fiyat_sorgu	0.850
+DON-176	Klimanız çalışmıyor galiba, çok sıcaktı dün.	diger	orta	diger		diger	0.900
+DON-177	yer var mı bugün	randevu_talebi	zor	diger		randevu_talebi	0.850
+DON-178	Önümüzdeki hafta tatildeyim, randevularımı silmemiz gerekiyor.	randevu_iptal	orta	randevu_talebi	randevu	randevu_iptal	0.930
+DON-179	bu hafta pas geciyorum	randevu_iptal	zor	diger		randevu_iptal	0.720
+DON-180	Öğrenci indiriminiz var mı, fiyat ne oluyor?	fiyat_sorgu	orta	fiyat_sorgu	fiyat	fiyat_sorgu	0.950
+DON-181	Ödeme yöntemleriniz nelerdir?	odeme	kolay	odeme	odeme	odeme	0.970
+DON-182	Randevumu iptal etmek istiyorum.	randevu_iptal	kolay	randevu_iptal	iptal	randevu_iptal	0.970
+DON-183	Kartımdan iki kez çekilmiş, kontrol eder misiniz?	odeme	orta	diger		odeme	0.930
+DON-184	Kardiyo dersleri kaçta başlıyor?	program_bilgi	kolay	program_bilgi	kacta	program_bilgi	0.970
+DON-185	Yarın gelemeyeceğim, randevumu silin lütfen.	randevu_iptal	kolay	randevu_talebi	randevu	randevu_iptal	0.950
+DON-186	gelemeyecegim kusura bakmayin	randevu_iptal	zor	diger		randevu_iptal	0.850
+DON-187	15 Ekim Çarşamba için seans ayarlayalım mı?	randevu_talebi	kolay	randevu_talebi	ayarla	randevu_talebi	0.950
+DON-188	İki kişi kaydolursak bir indirim olur mu?	fiyat_sorgu	orta	fiyat_sorgu	indirim	fiyat_sorgu	0.900
+DON-189	bitti mi benimki	uyelik_sorgu	zor	uyelik_sorgu	bitti mi	uyelik_sorgu	0.850
+DON-190	Grup derslerinin takvimi var mı?	program_bilgi	kolay	program_bilgi	takvim	program_bilgi	0.950
+DON-191	İyi akşamlar.	diger	kolay	diger		diger	0.200
+DON-192	İş ilanınız var mı, eğitmen arıyor musunuz?	diger	orta	diger	is ilani	diger	0.900
+DON-193	gelmek istiyorum ne yapmam lazim	randevu_talebi	zor	randevu_talebi	gelmek istiyor	randevu_talebi	0.700
+DON-194	nakit mi istiyorsunuz	odeme	zor	odeme	nakit	odeme	0.850
+DON-195	Aboneliğim devam ediyor mu?	uyelik_sorgu	kolay	diger		uyelik_sorgu	0.950
+DON-196	Çocuğum hastalandı, bu haftaki seanslara gelemeyeceğim.	randevu_iptal	orta	diger		randevu_iptal	0.920
+DON-197	bugun ne var	program_bilgi	zor	diger		program_bilgi	0.750
+DON-198	Toplu taşımayla nasıl gelebilirim?	diger	orta	diger		diger	0.850
+DON-199	Randevumu bir saat sonraya kaydırabilir miyiz?	randevu_iptal	orta	randevu_talebi	randevu	randevu_iptal	0.920
+DON-200	Pilates ayrı ücretli mi?	fiyat_sorgu	orta	fiyat_sorgu	ucret	fiyat_sorgu	0.920
