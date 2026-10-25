@@ -142,46 +142,64 @@ def sekil2_sinif_f1():
 
 # ---------------------------------------------------------------- Sekil 3
 def sekil3_esik():
-    esik   = [.50, .60, .70, .80, .85, .90]
-    kapsam = [94.0, 91.5, 85.5, 78.5, 75.5, 66.0]
-    kacak  = [3, 1, 1, 1, 1, 0]
-    fig, (a1, a2) = plt.subplots(2, 1, figsize=(5.8, 4.4), sharex=True,
-                                 gridspec_kw={"height_ratios": [2, 1],
-                                              "hspace": .18})
-    a1.plot(esik, kapsam, color=MAVI, linewidth=2,
-            marker="o", markersize=6, zorder=3)
-    for x, y in zip(esik, kapsam):
-        a1.annotate("%.1f" % y, (x, y), xytext=(0, 7),
-                    textcoords="offset points", ha="center",
-                    fontsize=7.5, color=MUREKKEP_ACIK)
-    a1.set_ylabel("Kapsam (%)")
-    a1.set_ylim(58, 102)
-    a1.set_title("Güven eşiği ödünleşimi")
-    sadelestir(a1)
+    """Esik taramasi, iki kume yan yana.
 
-    a2.plot(esik, kacak, color=TURUNC, linewidth=2,
-            marker="s", markersize=6, zorder=3)
-    for x, y in zip(esik, kacak):
-        a2.annotate(str(y), (x, y), xytext=(0, 7),
-                    textcoords="offset points", ha="center",
-                    fontsize=7.5, color=MUREKKEP_ACIK)
-    a2.set_ylabel("Kaçak hata")
-    a2.set_ylim(-.5, 4)
-    a2.set_yticks([0, 1, 2, 3])
-    a2.set_xlabel("Güven eşiği")
-    a2.set_xticks(esik)
-    sadelestir(a2)
+    Bu sekil tezin en guclu metodolojik bulgusunu dogrudan gosterir:
+    gelistirme kumesinde 0,70'ten 0,60'a inmek kacak hatayi 1'den 5'e
+    cikarir; dondurulmus kumede ayni gecis kacak hatayi degistirmez.
+    Esik sinama kumesine bakilarak secilseydi 0,60 uygun gorunur ve
+    yanlis bir operasyonel karar verilirdi.
 
-    # secilen esik
-    for ax in (a1, a2):
-        ax.axvline(.70, color=MUREKKEP_ACIK, linewidth=1,
-                   linestyle=(0, (4, 3)), zorder=1)
-    a1.annotate("Seçilen eşik\n(geliştirme kümesinde)", (.70, 62),
-                xytext=(6, 0), textcoords="offset points",
-                fontsize=7.5, color=MUREKKEP_ACIK, va="bottom")
-    fig.text(.01, -.04,
-             "Kapsam ve kaçak hata ölçekleri farklı olduğu için tek eksende "
-             "birleştirilmemiş, x eksenini paylaşan iki panelde verilmiştir.",
+    RENK: iki panelde de olculen sey ayni varliktir (model), o yuzden
+    tek renk kullanilir. Temel cizginin turuncusu burada kullanilmaz;
+    renk varligi izler, panelin konusunu degil.
+    """
+    esik = [.50, .60, .70, .80, .85, .90]
+    veri = {
+        "Geliştirme kümesi (n = 81)":   ([95.1, 92.6, 81.5, 71.6, 67.9, 56.8],
+                                         [5, 5, 1, 0, 0, 0]),
+        "Dondurulmuş küme (n = 200)":   ([94.0, 91.5, 85.5, 78.5, 75.5, 66.0],
+                                         [3, 1, 1, 1, 1, 0]),
+    }
+    fig, eks = plt.subplots(2, 2, figsize=(7.8, 4.6), sharex=True,
+                            gridspec_kw={"height_ratios": [2, 1],
+                                         "hspace": .16, "wspace": .22})
+    for sutun, (baslik, (kapsam, kacak)) in enumerate(veri.items()):
+        a1, a2 = eks[0][sutun], eks[1][sutun]
+        a1.plot(esik, kapsam, color=MAVI, linewidth=2, marker="o", markersize=5.5,
+                zorder=3)
+        a2.plot(esik, kacak, color=MAVI, linewidth=2, marker="s", markersize=5.5,
+                zorder=3)
+        for x, y in zip(esik, kapsam):
+            a1.annotate("%.1f" % y, (x, y), xytext=(0, 6),
+                        textcoords="offset points", ha="center",
+                        fontsize=6.8, color=MUREKKEP_ACIK)
+        for x, y in zip(esik, kacak):
+            a2.annotate(str(y), (x, y), xytext=(0, 6),
+                        textcoords="offset points", ha="center",
+                        fontsize=7, color=MUREKKEP_ACIK)
+        a1.set_title(baslik, fontsize=9.5)
+        a1.set_ylim(48, 104); a2.set_ylim(-.6, 6.4)
+        a2.set_yticks([0, 2, 4, 6])
+        a2.set_xticks(esik)
+        a2.set_xlabel("Güven eşiği")
+        for ax in (a1, a2):
+            ax.axvline(.70, color=MUREKKEP_ACIK, linewidth=1,
+                       linestyle=(0, (4, 3)), zorder=1)
+            sadelestir(ax)
+        if sutun == 0:
+            a1.set_ylabel("Kapsam (%)")
+            a2.set_ylabel("Kaçak hata")
+            a2.annotate("0,70 → 0,60:\nkaçak hata 1'den 5'e", (.825, 3.1),
+                        fontsize=7.2, color=MUREKKEP_ACIK, ha="center")
+        else:
+            a2.annotate("0,70 → 0,60:\nkaçak hata değişmiyor", (.755, 4.3),
+                        fontsize=7.2, color=MUREKKEP_ACIK, ha="center")
+    fig.text(.01, -.05,
+             "Kesikli çizgi seçilen eşiktir (0,70). Eşik soldaki kümede "
+             "seçilmiş, sağdaki kümede yalnızca doğrulanmıştır. Kapsam ve "
+             "kaçak hata ölçekleri farklı olduğu için ayrı satırlarda "
+             "verilmiştir; çift eksen kullanılmamıştır.",
              fontsize=7.5, color=MUREKKEP_ACIK)
     kaydet(fig, "sekil-3-esik-odunlesimi")
 
