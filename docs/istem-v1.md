@@ -17,8 +17,17 @@ bir kez çalıştırılmıştır. Değişiklik yapılacaksa yeni bir sürüm num
 | `thinking` | belirtilmemiş (uyarlanabilir — model kendisi karar verir) |
 | `anthropic-version` | `2023-06-01` |
 | kimlik doğrulama | `x-api-key` (n8n Header Auth kimlik bilgisi) |
-| güven eşiği | 0,70 (ölçüm sonrası 0,60 önerilmektedir) |
+| güven eşiği | **0,70** — bkz. aşağıdaki düzeltme notu |
 | fiyatlandırma | 0,10 USD / 1M girdi token · 0,50 USD / 1M çıktı token |
+
+> **Düzeltme notu — 26 Ekim 2026.** Bu satır daha önce *"0,70 (ölçüm sonrası
+> 0,60 önerilmektedir)"* biçimindeydi. Öneri 9 Ekim 2026'da dondurulmuş küme
+> sonuçlarına bakılarak yapılmış ve üretimde bir süre uygulanmıştır.
+> 12 Ekim 2026'da eşik **geliştirme kümesi üzerinde** yeniden seçilmiş ve
+> 0,70'e dönülmüştür; gerekçesi `docs/hafta-07-notlari.md` §5.2 ve
+> `docs/hafta-08-notlari.md` §6.2'dedir. **Yürürlükteki değer 0,70'tir.**
+> Eski ifade tarihsel kayıt olarak burada korunmaktadır; tez metnine
+> alınmayacaktır.
 
 API anahtarı n8n kimlik bilgisi deposunda tutulmaktadır; bu belgede,
 depoda veya iş akışı JSON'unda yer almaz.
