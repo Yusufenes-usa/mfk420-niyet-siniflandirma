@@ -1,42 +1,18 @@
 ---
 title: Sistem mimarisi — katmanlar
+config:
+  theme: neutral
+  themeVariables:
+    fontSize: 22px
 ---
 flowchart TB
-  M(["Müşteri<br/>(web sohbet)"])
-
-  subgraph V["Sunucu katmanı — Next.js"]
-    direction LR
-    P1["/api/sohbet"]
-    P2["/api/randevu"]
-    PNL["CRM paneli<br/>7 ekran"]
-  end
-
-  subgraph N["İş akışı katmanı — n8n, kendi sunucusunda"]
-    direction LR
-    WF3["WF-03<br/>Mesaj<br/>Sınıflandırma"]
-    WF1["WF-01<br/>Randevu<br/>Talebi"]
-    WF2["WF-02<br/>Yenileme ve<br/>İletişim"]
-    WF4["WF-04<br/>Günlük<br/>Özet"]
-    SUB["SUB-Olcum<br/>SUB-Outbox<br/><i>ortak alt akışlar</i>"]
-  end
-
-  DB[("Veri katmanı<br/>Supabase · PostgreSQL 17.6<br/>14 tablo · satır düzeyi güvenlik")]
-
-  subgraph X["Dış servisler"]
-    direction LR
-    CL["Claude API<br/>claude-haiku-5-5"]
-    GC["Google<br/>Calendar"]
-    TG["Telegram<br/>Bot API"]
-  end
+  M(["Müşteri — web sohbet arayüzü"])
+  V["<b>Sunucu katmanı — Next.js</b><br/>/api/sohbet · /api/randevu · CRM paneli (7 ekran)"]
+  N["<b>İş akışı katmanı — n8n, kendi sunucusunda</b><br/>WF-01 Randevu · WF-02 Yenileme · WF-03 Sınıflandırma · WF-04 Özet<br/>SUB-Olcum · SUB-Outbox (ortak alt akışlar)"]
+  DB[("<b>Veri katmanı</b><br/>Supabase · PostgreSQL 17.6<br/>14 tablo · satır düzeyi güvenlik")]
+  X["<b>Dış servisler</b><br/>Claude API (claude-haiku-5-5) · Google Calendar · Telegram Bot API"]
 
   M --> V
-  P1 --> WF3
-  P2 --> WF1
+  V --> N
   N --> DB
-  PNL --> DB
-  N -->|"WF-02, WF-03"| CL
-  N -->|"WF-01"| GC
-  N -->|"WF-01, WF-04"| TG
-
-  classDef katman fill:#eef2ff,stroke:#6366f1
-  class M,DB katman
+  N --> X

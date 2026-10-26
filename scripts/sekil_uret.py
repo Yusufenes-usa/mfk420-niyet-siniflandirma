@@ -118,10 +118,10 @@ def sekil1_zorluk():
     ax.set_ylabel("Doğruluk (%)")
     ax.set_title("Zorluk seviyesine göre sınıflandırma doğruluğu", pad=26)
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.005), fontsize=8, ncol=2)
-    fig.text(.01, -.06,
-             "Dondurulmuş küme, n = 200. Fark kolay mesajlarda 11,0 puan, "
+    fig.text(.5, -.08,
+             "Dondurulmuş küme, n = 200. Fark kolay mesajlarda 11,0 puan,\n"
              "zor mesajlarda 31,1 puandır.",
-             fontsize=7.5, color=MUREKKEP_ACIK)
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
     kaydet(fig, "sekil-1-zorluga-gore-dogruluk")
 
 
@@ -131,18 +131,19 @@ def sekil2_sinif_f1():
                 "fiyat_sorgu", "program_bilgi", "odeme", "diger"]
     temel = [.603, .745, .808, .949, .830, .905, .500]
     model = [.960, .984, .982, 1.000, .964, 1.000, .933]
-    fig, ax = plt.subplots(figsize=(7.4, 3.6))
-    ikili_cubuk(ax, siniflar, temel, model, bicim="%.2f")
+    fig, ax = plt.subplots(figsize=(6.4, 3.4))
+    ikili_cubuk(ax, siniflar, temel, model, bicim="%.3f")
     ax.set_ylim(0, 1.12)
     ax.set_yticks([0, .25, .5, .75, 1.0])
+    ax.set_yticklabels([vir("%.2f" % v) for v in (0, .25, .5, .75, 1.0)])
     ax.set_ylabel("F1 skoru")
     ax.set_title("Sınıf bazlı F1 skorları", pad=26)
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.005), fontsize=8, ncol=2)
     plt.setp(ax.get_xticklabels(), rotation=20, ha="right", fontsize=8)
-    fig.text(.01, -.10,
-             "İş akışı tetikleyen iki sınıfta (randevu_talebi, randevu_iptal) "
+    fig.text(.5, -.16,
+             "İş akışı tetikleyen iki sınıfta (randevu_talebi, randevu_iptal)\n"
              "temel çizginin duyarlılığı %50–60 bandındadır.",
-             fontsize=7.5, color=MUREKKEP_ACIK)
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
     kaydet(fig, "sekil-2-sinif-bazli-f1")
 
 
@@ -167,7 +168,7 @@ def sekil3_esik():
         "Dondurulmuş küme (n = 200)":   ([94.0, 91.5, 85.5, 78.5, 75.5, 66.0],
                                          [3, 1, 1, 1, 1, 0]),
     }
-    fig, eks = plt.subplots(2, 2, figsize=(7.8, 4.6), sharex=True,
+    fig, eks = plt.subplots(2, 2, figsize=(6.3, 4.1), sharex=True,
                             gridspec_kw={"height_ratios": [2, 1],
                                          "hspace": .16, "wspace": .22})
     for sutun, (baslik, (kapsam, kacak)) in enumerate(veri.items()):
@@ -202,12 +203,11 @@ def sekil3_esik():
         else:
             a2.annotate("0,70 → 0,60:\nkaçak hata değişmiyor", (.755, 4.3),
                         fontsize=7.2, color=MUREKKEP_ACIK, ha="center")
-    fig.text(.01, -.05,
-             "Kesikli çizgi seçilen eşiktir (0,70). Eşik soldaki kümede "
-             "seçilmiş, sağdaki kümede yalnızca doğrulanmıştır. Kapsam ve "
-             "kaçak hata ölçekleri farklı olduğu için ayrı satırlarda "
-             "verilmiştir; çift eksen kullanılmamıştır.",
-             fontsize=7.5, color=MUREKKEP_ACIK)
+    fig.text(.5, -.10,
+             "Kesikli çizgi seçilen eşiktir (0,70). Eşik soldaki kümede seçilmiş,\n"
+             "sağdaki kümede yalnızca doğrulanmıştır. Kapsam ve kaçak hata\n"
+             "ölçekleri farklı olduğu için ayrı satırlarda verilmiştir.",
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
     kaydet(fig, "sekil-3-esik-odunlesimi")
 
 
@@ -246,10 +246,10 @@ def sekil4_karisiklik():
     ax.set_yticks([i - .5 for i in range(1, 7)], minor=True)
     ax.grid(which="minor", color=ZEMIN, linewidth=2)
     ax.tick_params(which="minor", length=0)
-    fig.text(.01, -.02,
-             "Beş hatanın dördü 0,70 güven eşiğinin altında gerçekleşmiş, "
+    fig.text(.5, -.16,
+             "Beş hatanın dördü 0,70 güven eşiğinin altında gerçekleşmiş,\n"
              "yani insan incelemesine düşmüştür.",
-             fontsize=7.5, color=MUREKKEP_ACIK)
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
     kaydet(fig, "sekil-4-karisiklik-matrisi")
 
 
@@ -262,7 +262,7 @@ def sekil5_yuk():
     kacak  = [None, 13, 1]
     renkler = [MUREKKEP_ACIK, TURUNC, MAVI]
 
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.2, 3.3),
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(5.7, 3.0),
                                  gridspec_kw={"width_ratios": [1.35, 1],
                                               "wspace": .32})
     c = a1.bar(adlar, insana, .55, color=renkler, linewidth=.6)
@@ -292,11 +292,11 @@ def sekil5_yuk():
     sadelestir(a2)
     plt.setp(a2.get_xticklabels(), fontsize=7.5)
 
-    fig.text(.01, -.08,
-             "Aynı 200 mesaj. İki ölçü farklı birimlerde olduğu için ayrı "
-             "panellerde verilmiştir. Sistem yokken kaçak hata tanımsızdır: "
+    fig.text(.5, -.20,
+             "Aynı 200 mesaj. İki ölçü farklı birimlerde olduğu için ayrı\n"
+             "panellerde verilmiştir. Sistem yokken kaçak hata tanımsızdır:\n"
              "her mesajı insan okur.",
-             fontsize=7.5, color=MUREKKEP_ACIK)
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
     kaydet(fig, "sekil-5-otomasyon-oncesi-sonrasi")
 
 
