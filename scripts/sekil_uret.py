@@ -71,10 +71,16 @@ def sadelestir(ax, y_izgara=True):
         ax.set_axisbelow(True)
 
 
+def vir(metin):
+    """Ondalik ayiriciyi Turkce yazim kuralina cevirir: 89.0 -> 89,0."""
+    return metin.replace(".", ",")
+
+
 def kaydet(fig, ad):
-    for uzanti in ("png", "svg"):
+    # SVG tezin icine vektor olarak gomulur; PNG 300 dpi, baski icin.
+    for uzanti, cozunurluk in (("png", 300), ("svg", 300)):
         fig.savefig(os.path.join(CIKTI, ad + "." + uzanti),
-                    dpi=200, bbox_inches="tight")
+                    dpi=cozunurluk, bbox_inches="tight")
     plt.close(fig)
     print("  yazildi: " + os.path.join(CIKTI, ad) + ".{png,svg}")
 
@@ -92,7 +98,7 @@ def ikili_cubuk(ax, etiketler, temel, model, bicim="%.1f", birim=""):
                 color=MAVI, edgecolor=MAVI, linewidth=0)
     for cubuklar in (c1, c2):
         for b in cubuklar:
-            ax.annotate((bicim % b.get_height()) + birim,
+            ax.annotate(vir(bicim % b.get_height()) + birim,
                         (b.get_x() + b.get_width()/2, b.get_height()),
                         xytext=(0, 2), textcoords="offset points",
                         ha="center", va="bottom", fontsize=7.5,
@@ -171,7 +177,7 @@ def sekil3_esik():
         a2.plot(esik, kacak, color=MAVI, linewidth=2, marker="s", markersize=5.5,
                 zorder=3)
         for x, y in zip(esik, kapsam):
-            a1.annotate("%.1f" % y, (x, y), xytext=(0, 6),
+            a1.annotate(vir("%.1f" % y), (x, y), xytext=(0, 6),
                         textcoords="offset points", ha="center",
                         fontsize=6.8, color=MUREKKEP_ACIK)
         for x, y in zip(esik, kacak):
@@ -182,6 +188,7 @@ def sekil3_esik():
         a1.set_ylim(48, 104); a2.set_ylim(-.6, 6.4)
         a2.set_yticks([0, 2, 4, 6])
         a2.set_xticks(esik)
+        a2.set_xticklabels([vir("%.2f" % e) for e in esik])
         a2.set_xlabel("Güven eşiği")
         for ax in (a1, a2):
             ax.axvline(.70, color=MUREKKEP_ACIK, linewidth=1,
