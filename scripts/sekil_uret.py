@@ -300,11 +300,171 @@ def sekil5_yuk():
     kaydet(fig, "sekil-5-otomasyon-oncesi-sonrasi")
 
 
+# ------------------------------------------------------------ Deney 3 sekilleri
+# Degerler elle yazilmaz: scripts/kappa_hesapla.py'nin urettigi
+# tests/deney3/sonuclar.json okunur. Once o betik calistirilmalidir.
+#
+# RENK: insan etiketleyiciler GRIDIR (MUREKKEP_ACIK). Bu bir tercih degil
+# tutarlilik geregidir: Sekil 5 (tezde Sekil 5.4) gri cubugu "her mesaji insan
+# okur" durumuna vermistir; renk varligi izler. Model her sekilde oldugu gibi
+# MAVI. Gri, paletin kategorik "renk doygunlugu" esiginin altinda kalir; bu
+# bilinclidir. Kimlik yalniz renge dayanmaz: her satir adiyla etiketlidir ve
+# model isareti ayrica sekil (kare) ile ayrisir. Dogrulayici sonucu: normal
+# gorme dE 20,8, protan dE 19,4, zemin karsiti >= 3:1.
+
+# Tezde etiketleyici adlari: hata enjeksiyonu hucreleri A, B1, B2, C1, C2, D
+# adlarini kullandigindan ayni harf ikinci bir aileye verilmez. Depodaki
+# protokol adlari A, B, C; tezdeki karsiliklari asagidadir.
+TEZ_AD = {"A": "Referans", "B": "G1", "C": "G2"}
+
+BANT_ORTA   = "#f4f5f2"   # Landis-Koch "orta" (0,41-0,60)
+BANT_ONEMLI = "#eceee9"   # "onemli" (0,61-0,80)
+BANT_TAM    = "#e1e4dc"   # "neredeyse tam" (0,81-1,00)
+
+
+def deney3_oku():
+    yol = os.path.join("tests", "deney3", "sonuclar.json")
+    with open(yol, encoding="utf-8") as f:
+        import json
+        return json.load(f)
+
+
+def landis_koch(ax, ust_etiket=False):
+    ax.axvspan(.41, .61, color=BANT_ORTA, zorder=0, linewidth=0)
+    ax.axvspan(.61, .80, color=BANT_ONEMLI, zorder=0, linewidth=0)
+    ax.axvspan(.80, 1.0, color=BANT_TAM, zorder=0, linewidth=0)
+    for x in (.61, .80):
+        ax.axvline(x, color=MUREKKEP_ACIK, linewidth=.9,
+                   linestyle=(0, (4, 3)), zorder=1)
+    if ust_etiket:
+        for x, ad in ((.535, "orta"), (.705, "önemli"), (.90, "neredeyse tam")):
+            ax.text(x, 1.02, ad, transform=ax.get_xaxis_transform(),
+                    ha="center", va="bottom", fontsize=7.2, color=MUREKKEP_ACIK)
+
+
+def nokta_aralik(ax, satirlar, isaret="o", boyut=6.5):
+    """satirlar: [(etiket, deger, alt, ust)] - yukaridan asagiya."""
+    for i, (et, d, lo, hi) in enumerate(satirlar):
+        ax.plot([lo, hi], [i, i], color=MUREKKEP_ACIK, linewidth=1.8,
+                solid_capstyle="round", zorder=3)
+        m = isaret[i] if isinstance(isaret, (list, tuple)) else isaret
+        ax.plot(d, i, marker=m, markersize=boyut + (1.5 if m == "D" else 0),
+                color=MUREKKEP_ACIK, markeredgecolor=ZEMIN,
+                markeredgewidth=1.2, zorder=4)
+        ax.annotate(vir("%.3f" % d), (hi, i), xytext=(5, 0),
+                    textcoords="offset points", va="center", fontsize=7.6,
+                    color=MUREKKEP)
+    ax.set_yticks(range(len(satirlar)))
+    ax.set_yticklabels([s[0] for s in satirlar], fontsize=8.2)
+    ax.set_ylim(len(satirlar) - .5, -.6)
+    for k in ("top", "right", "left"):
+        ax.spines[k].set_visible(False)
+    ax.spines["bottom"].set_color(IZGARA)
+    ax.tick_params(axis="y", length=0)
+
+
+# ---------------------------------------------------------------- Sekil 6
+def sekil6_etiketleyici_uyumu():
+    R = deney3_oku()
+    ik, fl, zk = R["ikili"], R["fleiss"], R["zorluk"]
+    T = TEZ_AD
+    ust = [(f"{T['A']} – {T['B']} (Cohen κ)", ik["A-B"]["kappa"], *ik["A-B"]["ga"]),
+           (f"{T['A']} – {T['C']} (Cohen κ)", ik["A-C"]["kappa"], *ik["A-C"]["ga"]),
+           (f"{T['B']} – {T['C']} (Cohen κ)", ik["B-C"]["kappa"], *ik["B-C"]["ga"]),
+           ("Üçü birlikte (Fleiss κ)", fl["kappa"], *fl["ga"])]
+    alt = [(f"{ad} (n = {zk[z]['n']})", zk[z]["fleiss"], *zk[z]["ga"])
+           for z, ad in (("kolay", "Kolay"), ("orta", "Orta"), ("zor", "Zor"))]
+
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(6.3, 4.3), sharex=True,
+                                 gridspec_kw={"height_ratios": [4, 3],
+                                              "hspace": .42})
+    for ax in (a1, a2):
+        landis_koch(ax, ust_etiket=(ax is a1))
+    nokta_aralik(a1, ust, isaret=["o", "o", "o", "D"])
+    nokta_aralik(a2, alt, isaret="D")
+    a1.set_title("(a) Etiketleyiciler arası uyum, n = 60", loc="left", pad=16)
+    a2.set_title("(b) Zorluk düzeyine göre Fleiss κ", loc="left", pad=6)
+    a2.set_xlim(.45, 1.04)
+    ticks = [.5, .61, .7, .8, .9, 1.0]
+    a2.set_xticks(ticks)
+    a2.set_xticklabels([vir("%.2f" % t) for t in ticks])
+    a2.set_xlabel("κ")
+    fig.text(.5, -.11,
+             "Referans: tez sahibinin etiketleri; G1 ve G2: bağımsız gönüllüler.\n"
+             "Yatay çizgiler, olaylar üzerinden yeniden örneklemeyle (10 000 tekrar)\n"
+             "hesaplanan %95 güven aralığıdır. Gölgeli bantlar Landis ve Koch (1977)\n"
+             "sınıflamasıdır; kesikli çizgiler ön kayıtlı karar eşikleridir (0,61 ve 0,80).",
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
+    kaydet(fig, "sekil-6-etiketleyici-uyumu")
+
+
+# ---------------------------------------------------------------- Sekil 7
+def sekil7_insan_tavani():
+    """On kayit §8(b) 'insan tavani' karsilastirmasi, ayni 60 olay uzerinde.
+
+    ON KAYIT DISI, BETIMSELDIR. Model tahminleri dondurulmus kumenin tek
+    kosusundan okunur; model yeniden cagrilmaz.
+    """
+    R = deney3_oku()
+    ik, mb = R["ikili"], R["model_betimsel"]
+    T = TEZ_AD
+    satir = [(f"{T['A']} – {T['B']}", ik["A-B"]["ham"], False),
+             (f"{T['A']} – {T['C']}", ik["A-C"]["ham"], False),
+             (f"{T['B']} – {T['C']}", ik["B-C"]["ham"], False),
+             (f"Model – {T['A']}", mb["Model-A"]["ham"], True),
+             (f"Model – {T['B']}", mb["Model-B"]["ham"], True),
+             (f"Model – {T['C']}", mb["Model-C"]["ham"], True)]
+    satir.sort(key=lambda s: -s[1])
+    insan = [s[1] * 100 for s in satir if not s[2]]
+    lo, hi = min(insan), max(insan)
+
+    fig, ax = plt.subplots(figsize=(6.0, 3.1))
+    ax.axvspan(lo, hi, color=BANT_ONEMLI, zorder=0, linewidth=0)
+    ax.text((lo + hi) / 2, 1.02, "etiketleyiciler arası aralık",
+            transform=ax.get_xaxis_transform(), ha="center", va="bottom",
+            fontsize=7.2, color=MUREKKEP_ACIK)
+    for i, (ad, ham, model_mi) in enumerate(satir):
+        x = ham * 100
+        renk = MAVI if model_mi else MUREKKEP_ACIK
+        # Eksen 75'ten basladigi icin noktaya uzanan bir sap uzunluk algisi
+        # yaratirdi; bunun yerine tam genislikte notr kilavuz cizgisi.
+        ax.axhline(i, color=IZGARA, linewidth=.8, zorder=1)
+        ax.plot(x, i, marker=("s" if model_mi else "o"), markersize=7,
+                color=renk, markeredgecolor=ZEMIN, markeredgewidth=1.2, zorder=3)
+        ax.annotate("%" + vir("%.1f" % x) + f"  ({round(ham*60)}/60)", (x, i),
+                    xytext=(7, 0), textcoords="offset points", va="center",
+                    fontsize=7.6, color=MUREKKEP)
+    ax.set_yticks(range(len(satir)))
+    ax.set_yticklabels([s[0] for s in satir], fontsize=8.2)
+    ax.set_ylim(len(satir) - .5, -.6)
+    ax.set_xlim(75, 104)
+    ax.set_xticks([75, 80, 85, 90, 95, 100])
+    ax.set_xlabel("Ham uyum (%)")
+    for k in ("top", "right", "left"):
+        ax.spines[k].set_visible(False)
+    ax.spines["bottom"].set_color(IZGARA)
+    ax.tick_params(axis="y", length=0)
+    ax.set_title("Model ve etiketleyiciler: aynı 60 olayda ham uyum",
+                 loc="left", pad=16)
+    fig.text(.5, -.21,
+             "Gri daire: iki etiketleyici; mavi kare: model ile bir etiketleyici.\n"
+             "Referans: tez sahibinin etiketleri; G1 ve G2: bağımsız gönüllüler.\n"
+             "Model tahminleri dondurulmuş kümenin tek koşusundan alınmıştır; ek model\n"
+             "çağrısı yapılmamıştır. Ön kayıt dışı, betimsel bir karşılaştırmadır.",
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
+    kaydet(fig, "sekil-7-insan-tavani")
+
+
+SEKILLER = {"1": sekil1_zorluk, "2": sekil2_sinif_f1, "3": sekil3_esik,
+            "4": sekil4_karisiklik, "5": sekil5_yuk,
+            "6": sekil6_etiketleyici_uyumu, "7": sekil7_insan_tavani}
+
+
 if __name__ == "__main__":
+    import sys
+    # Arguman verilmezse hepsi uretilir; ornek: python3 scripts/sekil_uret.py 6 7
+    secim = sys.argv[1:] or list(SEKILLER)
     print("Tez şekilleri üretiliyor...")
-    sekil1_zorluk()
-    sekil2_sinif_f1()
-    sekil3_esik()
-    sekil4_karisiklik()
-    sekil5_yuk()
+    for k in secim:
+        SEKILLER[k]()
     print("Bitti.")
