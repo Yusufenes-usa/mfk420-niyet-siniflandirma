@@ -1,0 +1,20 @@
+{
+ "kaynak": "tests/deney5/olcum-partileri.csv",
+ "pencere": "2026-11-27 15:35:58 - 15:39:36 UTC",
+ "parti_sayisi": 15,
+ "siniflandirma_sayisi": 706,
+ "mesaj_sayisi": 700,
+ "yeniden_deneme": 6,
+ "girdi_token": 390141,
+ "cikti_token": 134797,
+ "toplam_maliyet_usd": 0.106437,
+ "toplam_sure_sn": 54.5,
+ "mesaj_basina_girdi_token": 552.6,
+ "mesaj_basina_cikti_token": 190.9,
+ "mesaj_basina_usd": 0.000151,
+ "mesaj_basina_ms_isleme_hizi": 77.2,
+ "tek_mesaj_gecikmesi_ms_ortalama": 1097.0,
+ "tek_mesaj_girdi_token_ortalama": 549.6,
+ "kismi_parti": 6,
+ "bildirilen_mesaj_hatasi": 7
+}
