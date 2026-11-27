@@ -455,9 +455,274 @@ def sekil7_insan_tavani():
     kaydet(fig, "sekil-7-insan-tavani")
 
 
+# ===================================================================
+# DENEY 5 SEKILLERI (8-11)
+#
+# UCUNCU RENK
+#   Klasik makine ogrenmesi ailesi icin #047857 secildi. Ayrisma
+#   OKLab uzerinden hesaplandi (dE x100): normal gormede maviye 25,6
+#   turuncuya 26,5; dikromat simulasyonunda (Vienot 1999) en kotu
+#   durum 14,0. Esikler: normal gorme >= 15, renk korlugu >= 8.
+#   Uc seri ayrica UC FARKLI DOKU tasir, boylece gri tonlamali
+#   baskida kimlik renge bagli kalmaz:
+#     model          duz
+#     temel cizgi    ///
+#     klasik ML      ...
+#
+# DEGERLER DOSYADAN OKUNUR
+#   Hicbir sayi bu dosyaya gomulmemistir; tests/deney5/sonuclar.json
+#   ve ml-sonuclar.json okunur. Deney 3 sekillerindeki kuralin aynisi.
+# ===================================================================
+
+YESIL = "#047857"        # klasik makine ogrenmesi ailesi
+YESIL_KOYU = "#024633"
+
+# Sinif ve yontem kodlari depoda ASCII tutulur (SQL, JSON, betik uyumu icin).
+# Sekillerde okunabilir Turkce karsiliklari kullanilir.
+SINIF_AD = {"randevu_talebi": "randevu talebi", "randevu_iptal": "randevu iptal",
+            "uyelik_sorgu": "üyelik sorgu", "fiyat_sorgu": "fiyat sorgu",
+            "program_bilgi": "program bilgi", "odeme": "ödeme", "diger": "diğer"}
+SINIF_KISA = {"randevu_talebi": "rand. talebi", "randevu_iptal": "rand. iptal",
+              "uyelik_sorgu": "üyelik", "fiyat_sorgu": "fiyat",
+              "program_bilgi": "program", "odeme": "ödeme", "diger": "diğer"}
+YONTEM_AD = {
+    "TF-IDF(sozcuk)+NB": "TF-IDF (sözcük) + NB",
+    "TF-IDF(sozcuk)+LinearSVC": "TF-IDF (sözcük) + LinearSVC",
+    "TF-IDF(sozcuk)+LogReg": "TF-IDF (sözcük) + LogReg",
+    "TF-IDF(karakter)+LinearSVC": "TF-IDF (karakter) + LinearSVC",
+    "TF-IDF(karakter)+LogReg": "TF-IDF (karakter) + LogReg",
+    "Kural tabanli temel cizgi": "Kural tabanlı temel çizgi",
+}
+
+
+def deney5_oku():
+    import json
+    with open("tests/deney5/sonuclar.json", encoding="utf-8") as f:
+        return json.load(f)
+
+
+# ---------------------------------------------------------------- Sekil 8
+def sekil8_korpus_karsilastirma():
+    """Dondurulmus kume ile Deney 5 korpusu arasindaki dusus.
+
+    FORM: gruplu cubuk. Iki korpus x iki yontem; karsilastirilan sey
+    buyukluk, o yuzden cubuk.
+
+    Bu sekil Deney 5'in varlik nedenini tek bakista gosterir: sentetik
+    uretimi dondurulmus kume HER IKI yontemi de kayiriyordu, dusus
+    modele ozgu degil.
+    """
+    R = deney5_oku()["deney2_karsilastirma"]
+    d2, d5 = R["deney2_dondurulmus_200"], R["deney5_tamami_700"]
+    etiket = ["Dondurulmuş küme\n(n = 200)", "Deney 5 korpusu\n(n = 700)"]
+    temel = [100 * d2["temel_cizgi_dogruluk"], 100 * d5["temel_cizgi_dogruluk"]]
+    model = [100 * d2["dogruluk"], 100 * d5["dogruluk"]]
+
+    fig, ax = plt.subplots(figsize=(5.0, 3.3))
+    ikili_cubuk(ax, etiket, temel, model, bicim="%.1f", birim="")
+    ax.set_ylabel("Doğruluk (%)")
+    ax.set_ylim(0, 108)
+    # Cubuklar tabandan tavana doldugu icin eksen ici bos alan yok;
+    # gosterge eksenin ustune alinir.
+    ax.legend(loc="lower center", bbox_to_anchor=(.5, 1.0), ncol=2,
+              fontsize=8, frameon=False, handlelength=1.6,
+              columnspacing=1.4, borderpad=0)
+    for i, (t, m) in enumerate(zip(temel, model)):
+        ax.annotate(vir("%+.1f" % (m - t)) + " puan",
+                    (i, max(t, m) + 6), ha="center", fontsize=7.4,
+                    color=MUREKKEP_ACIK)
+    fig.text(.5, -.152,
+             "Her iki yöntem de yeni korpusta düşüyor: model %s → %s, temel çizgi %s → %s.\n"
+             "Düşüş modele özgü değildir; korpus gerçekten daha zordur."
+             % tuple(vir("%.1f" % v) for v in
+                     (model[0], model[1], temel[0], temel[1])),
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
+    kaydet(fig, "sekil-8-korpus-karsilastirma")
+
+
+# ---------------------------------------------------------------- Sekil 9
+def sekil9_yontem_karsilastirma():
+    """Yedi yontemin Macro F1 degeri ve %95 bootstrap guven araligi.
+
+    FORM: nokta-aralik. Karsilastirilan sey tek bir olcut ve her birinin
+    belirsizligi var; cubuk belirsizligi gosteremez.
+
+    RENK varligi izler: model mavi, kural temel cizgisi turuncu, klasik
+    yontemler yesil. Isaret bicimi de aileye gore degisir (D / s / o),
+    yani kimlik renge bagli degildir.
+    """
+    K = deney5_oku()["karsilastirma_595"]
+
+    def aile(ad):
+        if ad.startswith("Claude"):
+            return MAVI, "D"
+        if "temel cizgi" in ad:
+            return TURUNC, "s"
+        return YESIL, "o"
+
+    satir = [(YONTEM_AD.get(k["yontem"], k["yontem"]), k["makro_f1"],
+              k["makro_f1_ga"][0], k["makro_f1_ga"][1]) for k in K]
+    renkler = [aile(k["yontem"])[0] for k in K]
+    isaretler = [aile(k["yontem"])[1] for k in K]
+
+    fig, ax = plt.subplots(figsize=(6.3, 3.4))
+    for i, ((et, d, lo, hi), c, m) in enumerate(zip(satir, renkler, isaretler)):
+        ax.plot([lo, hi], [i, i], color=c, linewidth=2, alpha=.55,
+                solid_capstyle="round", zorder=3)
+        ax.plot(d, i, marker=m, markersize=7 if m == "D" else 6.5, color=c,
+                markeredgecolor=ZEMIN, markeredgewidth=1.2, zorder=4)
+        ax.annotate(vir("%.3f" % d), (hi, i), xytext=(6, 0),
+                    textcoords="offset points", va="center", fontsize=7.6,
+                    color=MUREKKEP)
+    ax.set_yticks(range(len(satir)))
+    ax.set_yticklabels([s[0] for s in satir], fontsize=8.2)
+    ax.set_ylim(len(satir) - .5, -.6)
+    for k in ("top", "right", "left"):
+        ax.spines[k].set_visible(False)
+    ax.spines["bottom"].set_color(IZGARA)
+    ax.tick_params(axis="y", length=0)
+    ax.xaxis.grid(True, color=IZGARA, linewidth=.8)
+    ax.set_axisbelow(True)
+    ax.set_xlabel("Macro F1 (%95 bootstrap güven aralığı)")
+    ax.set_xlim(.35, 1.0)
+    ax.set_xticks([.4, .5, .6, .7, .8, .9, 1.0])
+    ax.set_xticklabels([vir("%.1f" % t) for t in (.4, .5, .6, .7, .8, .9, 1.0)])
+    # Renk ve isaret bicimi yontem AILESINI kodlar; satir adlari kimligi
+    # zaten tasir, ama ailelerin ne demek oldugu gostergede yazili olmali.
+    from matplotlib.lines import Line2D
+    ax.legend(handles=[
+        Line2D([], [], color=MAVI, marker="D", markersize=6, linewidth=2,
+               alpha=.75, markeredgecolor=ZEMIN, label="Dil modeli"),
+        Line2D([], [], color=YESIL, marker="o", markersize=6, linewidth=2,
+               alpha=.75, markeredgecolor=ZEMIN, label="Klasik makine öğrenmesi"),
+        Line2D([], [], color=TURUNC, marker="s", markersize=6, linewidth=2,
+               alpha=.75, markeredgecolor=ZEMIN, label="Kural tabanlı temel çizgi"),
+    ], loc="upper right", fontsize=7.6, frameon=False, handlelength=1.8,
+       borderpad=0, labelspacing=.35)
+    fig.text(.5, -.147,
+             "Aynı 595 öğe üzerinde. Klasik yöntemler grup bazlı 5 katlı çapraz doğrulamanın\n"
+             "kat dışı tahminlerinden; dil modeli eğitilmediği için aynı öğelerde doğrudan.\n"
+             "Dil modelinin aralığı diğerlerinin hiçbiriyle örtüşmemektedir.",
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
+    kaydet(fig, "sekil-9-yontem-karsilastirma")
+
+
+# --------------------------------------------------------------- Sekil 10
+def sekil10_karisiklik_d5():
+    """Deney 5 karisiklik matrisi.
+
+    FORM: isi haritasi. Olculen sey iki kategorik eksenin kesisimindeki
+    buyukluk; tek hue aciktan koyuya (sirali olcut), gokkusagi degil.
+    """
+    R = deney5_oku()
+    m = R["model"]["tamami_700"]
+    S = R["siniflar"]
+    kisa = [SINIF_KISA[s] for s in S]
+
+    harita = LinearSegmentedColormap.from_list("mavi_rampa", [ZEMIN, MAVI])
+    fig, ax = plt.subplots(figsize=(5.6, 4.6))
+    enb = max(max(r) for r in m["matris"])
+    ax.imshow(m["matris"], cmap=harita, vmin=0, vmax=enb)
+    for i in range(len(S)):
+        for j in range(len(S)):
+            v = m["matris"][i][j]
+            if v == 0:
+                continue
+            ax.annotate(str(v), (j, i), ha="center", va="center", fontsize=8,
+                        color=ZEMIN if v > enb * .55 else MUREKKEP,
+                        fontweight="bold" if i == j else "normal")
+    ax.set_xticks(range(len(S)))
+    ax.set_xticklabels(kisa, rotation=38, ha="right", fontsize=7.6)
+    ax.set_yticks(range(len(S)))
+    ax.set_yticklabels(kisa, fontsize=7.6)
+    ax.set_xlabel("Modelin tahmini")
+    ax.set_ylabel("Gerçek sınıf")
+    for k in ("top", "right", "left", "bottom"):
+        ax.spines[k].set_visible(False)
+    ax.tick_params(length=0)
+    en = sorted(((m["matris"][i][j], S[i], S[j])
+                 for i in range(len(S)) for j in range(len(S)) if i != j),
+                reverse=True)[:2]
+    fig.text(.5, -.109,
+             "En büyük iki karışma: %s → %s (%d olay) ve %s → %s (%d olay).\n"
+             "Köşegen doğru sınıflamalardır."
+             % (SINIF_AD[en[0][1]], SINIF_AD[en[0][2]], en[0][0],
+                SINIF_AD[en[1][1]], SINIF_AD[en[1][2]], en[1][0]),
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
+    kaydet(fig, "sekil-10-karisiklik-matrisi-d5")
+
+
+# --------------------------------------------------------------- Sekil 11
+def sekil11_esik_d5():
+    """Deney 5 esik taramasi — Eksen 2.
+
+    CIFT EKSEN KULLANILMAZ: kapsam ile otomatik dogruluk yuzde, kacak
+    hata adettir. Ayni eksende gosterilemezler; x eksenini paylasan iki
+    panel kullanilir.
+    """
+    T = deney5_oku()["esik_taramasi"]
+    esik = [t["esik"] for t in T]
+    kapsam = [100 * t["kapsam"] for t in T]
+    oto = [100 * t["otomatik_dogruluk"] for t in T]
+    kacak = [t["kacak_hata"] for t in T]
+
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(5.6, 4.2), sharex=True,
+                                 gridspec_kw={"height_ratios": [2, 1], "hspace": .14})
+    a1.plot(esik, kapsam, color=MAVI, linewidth=2, marker="o", markersize=5.5,
+            label="Kapsam (otomatik işlenen oran)", zorder=3)
+    # Otomatik dogruluk da MODELIN olcutudur; ikinci bir varlik degildir.
+    # O yuzden ikinci bir KIMLIK rengi (yesil, turuncu) kullanilmaz: yesil
+    # Sekil 9'da klasik ML ailesini, turuncu kural temel cizgisini isaretler.
+    # Ikinci olcut notr griyle ve farkli isaret/cizgi bicimiyle ayrilir.
+    a1.plot(esik, oto, color=MUREKKEP_ACIK, linewidth=2, marker="^", markersize=5.5,
+            linestyle=(0, (5, 2)), label="Otomatik işlem doğruluğu", zorder=3)
+    # 0,50 esiginde iki egri kesisir. Etiketi sabit yone koymak orada
+    # cakismaya yol acar; yon her noktada hangi serinin ustte oldugundan
+    # belirlenir.
+    for x, yk, yo in zip(esik, kapsam, oto):
+        ust = 1 if yk >= yo else -1
+        # Zemin kutusu etiketi hem izgaradan hem de 0,70 kesikli cizgisinden ayirir.
+        kutu = dict(facecolor=ZEMIN, edgecolor="none", pad=1.2)
+        a1.annotate(vir("%.1f" % yk), (x, yk), xytext=(0, 9 * ust),
+                    textcoords="offset points", ha="center", fontsize=6.8,
+                    color=MAVI, va="bottom" if ust > 0 else "top",
+                    bbox=kutu, zorder=5)
+        a1.annotate(vir("%.1f" % yo), (x, yo), xytext=(0, -9 * ust),
+                    textcoords="offset points", ha="center", fontsize=6.8,
+                    color=MUREKKEP_ACIK, va="top" if ust > 0 else "bottom",
+                    bbox=kutu, zorder=5)
+    a2.bar(esik, kacak, width=.045, color=MAVI, edgecolor=MAVI,
+           linewidth=0, zorder=3)
+    for x, y in zip(esik, kacak):
+        a2.annotate(str(y), (x, y), xytext=(0, 4), textcoords="offset points",
+                    ha="center", fontsize=7, color=MUREKKEP_ACIK, zorder=5,
+                    bbox=dict(facecolor=ZEMIN, edgecolor="none", pad=1.2))
+    a1.set_ylabel("Yüzde")
+    a2.set_ylabel("Kaçak hata")
+    a2.set_xlabel("Güven eşiği")
+    a1.set_ylim(32, 106)
+    a2.set_ylim(0, max(kacak) * 1.3)
+    a2.set_xticks(esik)
+    a2.set_xticklabels([vir("%.2f" % e) for e in esik])
+    for ax in (a1, a2):
+        ax.axvline(0.70, color=MUREKKEP_ACIK, linewidth=1,
+                   linestyle=(0, (4, 3)), zorder=1)
+        sadelestir(ax)
+    a1.legend(loc="lower left", fontsize=7.8)
+    fig.text(.5, -.119,
+             "Kesikli çizgi üretimde kullanılan eşiktir (0,70): kapsam %%%s, otomatik işlem\n"
+             "doğruluğu %%%s, kaçak hata %d. Eşik yükseldikçe doğruluk artar, kapsam düşer."
+             % (vir("%.1f" % (100 * T[2]["kapsam"])),
+                vir("%.1f" % (100 * T[2]["otomatik_dogruluk"])), T[2]["kacak_hata"]),
+             fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
+    kaydet(fig, "sekil-11-esik-taramasi-d5")
+
+
 SEKILLER = {"1": sekil1_zorluk, "2": sekil2_sinif_f1, "3": sekil3_esik,
             "4": sekil4_karisiklik, "5": sekil5_yuk,
-            "6": sekil6_etiketleyici_uyumu, "7": sekil7_insan_tavani}
+            "6": sekil6_etiketleyici_uyumu, "7": sekil7_insan_tavani,
+            "8": sekil8_korpus_karsilastirma, "9": sekil9_yontem_karsilastirma,
+            "10": sekil10_karisiklik_d5, "11": sekil11_esik_d5}
 
 
 if __name__ == "__main__":
