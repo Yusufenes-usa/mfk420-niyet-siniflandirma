@@ -158,6 +158,13 @@ def yukle():
     return kayit
 
 
+def korpus_satirlari():
+    """Deney 5 korpusunu okur (olay_id, sinif, kaynak, tohum_id, metin)."""
+    import csv
+    with open(D5 / "korpus-700.tsv", encoding="utf-8") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
 def arastirmaci_zorlugu():
     """yanitlar-A.txt varsa kolay/orta atamasini dondurur."""
     yol = D5 / "dogrulama" / "yanitlar-A.txt"
@@ -263,6 +270,26 @@ def main():
     sonuc["zorluk_mekanik"] = mek
     print("ZORLUK KIRILIMI — mekanik bant")
     for b, v in mek.items():
+        print("   %-10s %d/%d = %%%.1f" % (b, v["dogru"], v["n"], 100 * v["dogruluk"]))
+
+    # H4 temel cizgi ayagi. ON KAYIT §7.5: O3 olcutu temel cizginin kendi
+    # desen listesine dayanir, bu yuzden temel cizginin zor bandinda
+    # kotulesmesi KISMEN TANIM GEREGIDIR. Betimsel verilir, nedensel iddia
+    # kurulmaz. Kural tabanli siniflayici belirlenimcidir; burada korpustan
+    # yeniden hesaplanir, dolayisiyla ayri bir tahmin dosyasi gerekmez.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from anahtar_kelime_temel import sinifla
+    from zorluk_puanla import puanla
+    tc = {b: {"n": 0, "dogru": 0} for b in ("standart", "zor")}
+    for r in korpus_satirlari():
+        b = "zor" if puanla(r["metin"])[1] == "zor" else "standart"
+        tc[b]["n"] += 1
+        tc[b]["dogru"] += sinifla(r["metin"])[0] == r["sinif"]
+    for b, v in tc.items():
+        v["dogruluk"] = v["dogru"] / v["n"] if v["n"] else 0.0
+    sonuc["zorluk_temel_cizgi"] = tc
+    print("ZORLUK KIRILIMI — kural tabanli temel cizgi (ön kayıt §7.5: betimsel)")
+    for b, v in tc.items():
         print("   %-10s %d/%d = %%%.1f" % (b, v["dogru"], v["n"], 100 * v["dogruluk"]))
 
     az = arastirmaci_zorlugu()
