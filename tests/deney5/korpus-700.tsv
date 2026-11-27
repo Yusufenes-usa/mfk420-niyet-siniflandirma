@@ -1,0 +1,701 @@
+olay_id	sinif	kaynak	tohum_id	metin
+D5T-101	randevu_talebi	tohum	D5T-101	Yarına saat 18:00 için randevu oluşturmak istiyorum.
+D5K-101-1	randevu_talebi	varyant	D5T-101	Yarın akşam altıya yer ayırtmak istiyorum.
+D5K-101-2	randevu_talebi	varyant	D5T-101	Yarın on sekize kayıt yapalım.
+D5K-101-3	randevu_talebi	varyant	D5T-101	Randevu almak istiyorum.
+D5K-101-4	randevu_talebi	varyant	D5T-101	yarin aksm 6 ya yazdrn
+D5T-102	randevu_talebi	tohum	D5T-102	Pazartesi deneme dersi için yer var mı?
+D5K-102-1	randevu_talebi	varyant	D5T-102	Pazartesi tanışma dersine katılabilir miyim?
+D5K-102-2	randevu_talebi	varyant	D5T-102	Pazartesi deneme dersi olur mu?
+D5K-102-3	randevu_talebi	varyant	D5T-102	Deneme dersi alalım.
+D5K-102-4	randevu_talebi	varyant	D5T-102	pazrtesi denme dersi varmi
+D5T-103	randevu_talebi	tohum	D5T-103	Cumartesi günü antrenman için uygun seansınız var mı?
+D5K-103-1	randevu_talebi	varyant	D5T-103	Cumartesi müsait saatiniz var mı?
+D5K-103-2	randevu_talebi	varyant	D5T-103	Hafta sonu çalışma olur mu?
+D5K-103-3	randevu_talebi	varyant	D5T-103	Cumartesi müsait misiniz acaba?
+D5K-103-4	randevu_talebi	varyant	D5T-103	cmrtsi icin yer varmi
+D5T-104	randevu_talebi	tohum	D5T-104	Sabah 07:30 seansı için randevu alabilir miyim?
+D5K-104-1	randevu_talebi	varyant	D5T-104	Sabah yedi buçuk uygun mudur?
+D5K-104-2	randevu_talebi	varyant	D5T-104	Sabah dersi için yer alalım.
+D5K-104-3	randevu_talebi	varyant	D5T-104	Sabah müsait misiniz?
+D5K-104-4	randevu_talebi	varyant	D5T-104	sabh 7 30 a yazdrn
+D5T-105	randevu_talebi	tohum	D5T-105	Akşamki spinning dersi için yer ayırtmak istiyorum.
+D5K-105-1	randevu_talebi	varyant	D5T-105	Spinning dersine kayıt olmak istiyorum.
+D5K-105-2	randevu_talebi	varyant	D5T-105	Akşam spinning yeri kaldı mı?
+D5K-105-3	randevu_talebi	varyant	D5T-105	Spinning dersine yazdırabilir misiniz?
+D5K-105-4	randevu_talebi	varyant	D5T-105	spining dersne katilmk istyorm
+D5T-106	randevu_talebi	tohum	D5T-106	Yeni kayıt oldum, ilk ölçüm ve antrenman randevumu oluşturabilir miyiz?
+D5K-106-1	randevu_talebi	varyant	D5T-106	İlk ölçüm için gün verebilir misiniz?
+D5K-106-2	randevu_talebi	varyant	D5T-106	Ödeme sonrası gün alalım.
+D5K-106-3	randevu_talebi	varyant	D5T-106	Randevu açalım lütfen.
+D5K-106-4	randevu_talebi	varyant	D5T-106	yeni kyt oldm ilk dersi ayrlalim
+D5T-107	randevu_talebi	tohum	D5T-107	Reformer cihazı için yarın öğleden sonra yer var mı?
+D5K-107-1	randevu_talebi	varyant	D5T-107	Reformer yarın müsait mi?
+D5K-107-2	randevu_talebi	varyant	D5T-107	Reformer için yer ayıralım lütfen.
+D5K-107-3	randevu_talebi	varyant	D5T-107	Yarın reformer boş mudur acaba?
+D5K-107-4	randevu_talebi	varyant	D5T-107	yarin reformr boş mu
+D5T-108	randevu_talebi	tohum	D5T-108	Salona ilk defa geleceğim ama hocaların hangi günler daha müsait olduğunu bilmiyorum.
+D5K-108-1	randevu_talebi	varyant	D5T-108	Hangi gün gelmem uygun olur?
+D5K-108-2	randevu_talebi	varyant	D5T-108	İlk defa geleceğim, gün önerir misiniz?
+D5K-108-3	randevu_talebi	varyant	D5T-108	Hangi gün müsaitsiniz?
+D5K-108-4	randevu_talebi	varyant	D5T-108	ilk kez gelicem hangi gun uygn
+D5T-109	randevu_talebi	tohum	D5T-109	Mesaim altı buçukta bitiyor ve salona yetişmem yediyi buluyor.
+D5K-109-1	randevu_talebi	varyant	D5T-109	Yediden sonra çalışabileceğim saat var mı?
+D5K-109-2	randevu_talebi	varyant	D5T-109	Mesai sonrası yer bulabilir miyiz?
+D5K-109-3	randevu_talebi	varyant	D5T-109	Yediden sonra boş yeriniz var mı?
+D5K-109-4	randevu_talebi	varyant	D5T-109	isten cikinca gelcem saat ayarlalim
+D5T-110	randevu_talebi	tohum	D5T-110	Bel fıtığı tedavim yeni bitti, fizyoterapist destekli bir hocayla hafif tempoda spora dönmek istiyorum.
+D5K-110-1	randevu_talebi	varyant	D5T-110	Fizyoterapi sonrası hafif programla dönmek istiyorum.
+D5K-110-2	randevu_talebi	varyant	D5T-110	Kalan seansım için gün alalım.
+D5K-110-3	randevu_talebi	varyant	D5T-110	Hafif tempoda başlamak istiyorum.
+D5K-110-4	randevu_talebi	varyant	D5T-110	bel fitigim gecti gun alalim
+D5T-111	randevu_talebi	tohum	D5T-111	Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi.
+D5K-111-1	randevu_talebi	varyant	D5T-111	Postür analizi için eğitmenle gün ayarlayalım.
+D5K-111-2	randevu_talebi	varyant	D5T-111	Doktor duruş analizi önerdi.
+D5K-111-3	randevu_talebi	varyant	D5T-111	Postür analizi için gün alalım.
+D5K-111-4	randevu_talebi	varyant	D5T-111	doktr analiz istedi gun verr misiniz
+D5T-112	randevu_talebi	tohum	D5T-112	Bu hafta izinliyim ve tüm gün boştayım, hocalarınızın programındaki boşluklara göre ilerleyebiliriz.
+D5K-112-1	randevu_talebi	varyant	D5T-112	Boş olduğunuz saati siz seçebilirsiniz.
+D5K-112-2	randevu_talebi	varyant	D5T-112	Bu hafta müsaitim, siz ayarlayın.
+D5K-112-3	randevu_talebi	varyant	D5T-112	Siz randevu ayarlayın.
+D5K-112-4	randevu_talebi	varyant	D5T-112	tum hafta bostayim siz bakin
+D5T-113	randevu_talebi	tohum	D5T-113	Her hafta salı ve perşembe akşamları aynı eğitmenle düzenli çalışabilirsem düzenim oturacak.
+D5K-113-1	randevu_talebi	varyant	D5T-113	Salı ve perşembe sabitleyebilir miyiz?
+D5K-113-2	randevu_talebi	varyant	D5T-113	Bu hafta bir gün ayarlayalım.
+D5K-113-3	randevu_talebi	varyant	D5T-113	Salı perşembe yazdırabilir misiniz?
+D5K-113-4	randevu_talebi	varyant	D5T-113	her hafta ayni gun olsn
+D5T-114	randevu_talebi	tohum	D5T-114	Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum.
+D5K-114-1	randevu_talebi	varyant	D5T-114	Cuma günü için gün ayırtmak istiyorum.
+D5K-114-2	randevu_talebi	varyant	D5T-114	Cuma izinliyim, o günü kullanalım.
+D5K-114-3	randevu_talebi	varyant	D5T-114	Cuma için gün verebilir misiniz?
+D5K-114-4	randevu_talebi	varyant	D5T-114	cuma izn aldim gun verin
+D5T-115	randevu_talebi	tohum	D5T-115	bugün boşluk varmı
+D5K-115-1	randevu_talebi	varyant	D5T-115	Bugün boş yeriniz var mı?
+D5K-115-2	randevu_talebi	varyant	D5T-115	Son dakika yer olur mu?
+D5K-115-3	randevu_talebi	varyant	D5T-115	Bugüne bakabilir misiniz acaba?
+D5K-115-4	randevu_talebi	varyant	D5T-115	bugne bir bakn yer varmi
+D5T-116	randevu_talebi	tohum	D5T-116	arkadasimla birlikt gelmek istiyorz
+D5K-116-1	randevu_talebi	varyant	D5T-116	İki kişilik yer ayırtabilir miyiz?
+D5K-116-2	randevu_talebi	varyant	D5T-116	Misafirim için yer alalım.
+D5K-116-3	randevu_talebi	varyant	D5T-116	İki kişilik randevu.
+D5K-116-4	randevu_talebi	varyant	D5T-116	arkdasimla gelcez yer varmi
+D5T-117	randevu_talebi	tohum	D5T-117	burak hocayla birebir antrenman yapmak istiyorum
+D5K-117-1	randevu_talebi	varyant	D5T-117	Özel ders için gün alabilir miyim?
+D5K-117-2	randevu_talebi	varyant	D5T-117	Özel ders için gün alalım.
+D5K-117-3	randevu_talebi	varyant	D5T-117	Özel ders randevusu.
+D5K-117-4	randevu_talebi	varyant	D5T-117	ozel ders gunu verr misiniz
+D5T-118	randevu_talebi	tohum	D5T-118	grup ders saatlerini ogrenebilir miyim bide yarin aksama yer ayirtalim
+D5K-118-1	randevu_talebi	varyant	D5T-118	Grup saatlerini öğrenip yarına yer ayırtalım.
+D5K-118-2	randevu_talebi	varyant	D5T-118	Ders çizelgesi lazım, bir de yarına yazalım.
+D5K-118-3	randevu_talebi	varyant	D5T-118	Saatleri atın, bir de yer ayıralım.
+D5K-118-4	randevu_talebi	varyant	D5T-118	saatleri atin bir de yarin icin yazdrin
+D5T-119	randevu_talebi	tohum	D5T-119	gunduz seansi istemiyorum aksam sekizden sonra yer varmi
+D5K-119-1	randevu_talebi	varyant	D5T-119	Yirmi sonrası boş saatiniz var mı?
+D5K-119-2	randevu_talebi	varyant	D5T-119	Akşam geç saatte yer olur mu?
+D5K-119-3	randevu_talebi	varyant	D5T-119	Akşam sekizden sonrası?
+D5K-119-4	randevu_talebi	varyant	D5T-119	gunduz olmaz aksam 8 den sonra
+D5T-120	randevu_talebi	tohum	D5T-120	esimle beraber gelecegiz o gun benimkinin aynisi seans acabilir misiniz?
+D5K-120-1	randevu_talebi	varyant	D5T-120	Eşimle birlikte aynı seansa girebilir miyiz?
+D5K-120-2	randevu_talebi	varyant	D5T-120	İkimiz için aynı saate yer açın.
+D5K-120-3	randevu_talebi	varyant	D5T-120	Eşimle beraber geleceğiz.
+D5K-120-4	randevu_talebi	varyant	D5T-120	ikimize ayni saat olsun
+D5T-201	randevu_iptal	tohum	D5T-201	Bugün saat 17:00'deki PT seansımı iptal etmek istiyorum.
+D5K-201-1	randevu_iptal	varyant	D5T-201	Bugünkü dersimi iptal edebilir miyiz?
+D5K-201-2	randevu_iptal	varyant	D5T-201	Ödediğim seansı iptal edelim.
+D5K-201-3	randevu_iptal	varyant	D5T-201	Bugünkü seansı iptal edelim.
+D5K-201-4	randevu_iptal	varyant	D5T-201	bugnku seansi iptl edn
+D5T-202	randevu_iptal	tohum	D5T-202	Grip olduğum için yarınki antrenman randevumu iptal edebilir misiniz?
+D5K-202-1	randevu_iptal	varyant	D5T-202	Hastayım, yarınki dersi alamayacağım.
+D5K-202-2	randevu_iptal	varyant	D5T-202	Grip oldum, yarını iptal edin.
+D5K-202-3	randevu_iptal	varyant	D5T-202	Hasta oldum, gelemeyeceğim.
+D5K-202-4	randevu_iptal	varyant	D5T-202	grp oldm yarn gelemiycem
+D5T-203	randevu_iptal	tohum	D5T-203	İş seyahatiyle şehir dışına çıkacağım için cuma günkü dersimi iptal ediyorum.
+D5K-203-1	randevu_iptal	varyant	D5T-203	Cuma günü şehirde olmayacağım.
+D5K-203-2	randevu_iptal	varyant	D5T-203	İş seyahati var, cumayı iptal edelim.
+D5K-203-3	randevu_iptal	varyant	D5T-203	Cuma şehir dışında olacağım.
+D5K-203-4	randevu_iptal	varyant	D5T-203	cuma gelemiycem seyahat var
+D5T-204	randevu_iptal	tohum	D5T-204	Bu haftaki tüm antrenman randevularımı iptal etmenizi rica ediyorum.
+D5K-204-1	randevu_iptal	varyant	D5T-204	Bu haftanın tamamını iptal edelim.
+D5K-204-2	randevu_iptal	varyant	D5T-204	Bu haftayı şimdilik iptal edelim.
+D5K-204-3	randevu_iptal	varyant	D5T-204	Tüm haftayı iptal edelim.
+D5K-204-4	randevu_iptal	varyant	D5T-204	bu hftnin hepsni iptl edn
+D5T-205	randevu_iptal	tohum	D5T-205	Yarınki seansımın saatini 16:00 yerine 18:30'a alabilir miyiz?
+D5K-205-1	randevu_iptal	varyant	D5T-205	Saati on sekiz otuza alabilir miyiz?
+D5K-205-2	randevu_iptal	varyant	D5T-205	Yarın on altı yerine on sekiz olsun.
+D5K-205-3	randevu_iptal	varyant	D5T-205	Saati biraz kaydırabilir miyiz?
+D5K-205-4	randevu_iptal	varyant	D5T-205	16 yi 18 30 a alin
+D5T-206	randevu_iptal	tohum	D5T-206	Çarşamba günkü birebir dersimi perşembe gününe kaydırmak istiyorum.
+D5K-206-1	randevu_iptal	varyant	D5T-206	Çarşambayı perşembeye alabilir miyiz?
+D5K-206-2	randevu_iptal	varyant	D5T-206	Birebir dersi bir gün ileri alalım.
+D5K-206-3	randevu_iptal	varyant	D5T-206	Çarşamba yerine perşembe olsun.
+D5K-206-4	randevu_iptal	varyant	D5T-206	carsmbayi persmbeye alin
+D5T-207	randevu_iptal	tohum	D5T-207	Haftaya tatile gideceğim için salı günkü randevumu iptal edebilir miyiz?
+D5K-207-1	randevu_iptal	varyant	D5T-207	Salı günü tatilde olacağım.
+D5K-207-2	randevu_iptal	varyant	D5T-207	Resmi tatilde dersimi iptal edelim.
+D5K-207-3	randevu_iptal	varyant	D5T-207	Salı gelemiyorum, tatilde olacağım.
+D5K-207-4	randevu_iptal	varyant	D5T-207	tatle gidiycem saliyi iptl edn
+D5T-208	randevu_iptal	tohum	D5T-208	Bugün ofiste acil bir toplantım çıktı, Mert hocayla olan çalışmamızı hafta sonuna sarktırsak olur mu?
+D5K-208-1	randevu_iptal	varyant	D5T-208	Mert hocayla dersi hafta sonuna alalım.
+D5K-208-2	randevu_iptal	varyant	D5T-208	Hoca gelmedi, dersi iptal edelim.
+D5K-208-3	randevu_iptal	varyant	D5T-208	Bugün olmaz, hafta sonu olsun.
+D5K-208-4	randevu_iptal	varyant	D5T-208	toplntim cikti ertleyelim
+D5T-209	randevu_iptal	tohum	D5T-209	Önümüzdeki iki hafta finallerim başlıyor ve kütüphaneden çıkamayacağım gibi görünüyor.
+D5K-209-1	randevu_iptal	varyant	D5T-209	İki hafta sınavlarım var, ara vermem gerekiyor.
+D5K-209-2	randevu_iptal	varyant	D5T-209	Finaller başlıyor, bir süre gelemem.
+D5K-209-3	randevu_iptal	varyant	D5T-209	Sınavım var, ara verelim.
+D5K-209-4	randevu_iptal	varyant	D5T-209	finalrim var 2 hafta yokm
+D5T-210	randevu_iptal	tohum	D5T-210	Oğlum gece ateşlendiği için bugün evden çıkıp salona gelmem mümkün değil.
+D5K-210-1	randevu_iptal	varyant	D5T-210	Çocuğum hasta, bugün çıkamıyorum.
+D5K-210-2	randevu_iptal	varyant	D5T-210	Oğlum ateşlendi, bugünü iptal edelim.
+D5K-210-3	randevu_iptal	varyant	D5T-210	Çocuk hasta, gelemeyeceğim.
+D5K-210-4	randevu_iptal	varyant	D5T-210	oglm hastalndi bugn gelemiycem
+D5T-211	randevu_iptal	tohum	D5T-211	Arabam yolda arıza yaptı, çekici bekliyorum ve yetişme şansım kalmadı.
+D5K-211-1	randevu_iptal	varyant	D5T-211	Arabam bozuldu, yetişemeyeceğim.
+D5K-211-2	randevu_iptal	varyant	D5T-211	Yolda kaldım, bugünü iptal edin.
+D5K-211-3	randevu_iptal	varyant	D5T-211	Arabam arızalı, gelemiyorum.
+D5K-211-4	randevu_iptal	varyant	D5T-211	arabm bozldu yetisemiycem
+D5T-212	randevu_iptal	tohum	D5T-212	Yoğun bir proje dönemine girdim, işlerim hafifleyene kadar programıma bir süre ara vereceğim.
+D5K-212-1	randevu_iptal	varyant	D5T-212	İşlerim yoğunlaştı, bir süre ara vereceğim.
+D5K-212-2	randevu_iptal	varyant	D5T-212	Bu hafta bir gün iptal edelim.
+D5K-212-3	randevu_iptal	varyant	D5T-212	Bir süre ara vermek istiyorum.
+D5K-212-4	randevu_iptal	varyant	D5T-212	isler yogn ara vericem
+D5T-213	randevu_iptal	tohum	D5T-213	Ders hakkım yanmasın diye en geç kaç saat önceden haber vermem gerekiyordu, bugün gelemeyeceğim çünkü.
+D5K-213-1	randevu_iptal	varyant	D5T-213	Kaç saat önceden bildirmem gerekiyordu?
+D5K-213-2	randevu_iptal	varyant	D5T-213	Bugün gelemeyeceğim, hakkım yanar mı?
+D5K-213-3	randevu_iptal	varyant	D5T-213	İptal için süre ne kadar?
+D5K-213-4	randevu_iptal	varyant	D5T-213	bugn gelemem hakkm yanmasn
+D5T-214	randevu_iptal	tohum	D5T-214	Her pazartesi sabit olan akşam dersime sadece bu hafta katılamayacağım.
+D5K-214-1	randevu_iptal	varyant	D5T-214	Pazartesi dersime bu hafta katılamayacağım.
+D5K-214-2	randevu_iptal	varyant	D5T-214	Sabit dersimi bu hafta atlayacağım.
+D5K-214-3	randevu_iptal	varyant	D5T-214	Bu hafta pazartesi gelemeyeceğim.
+D5K-214-4	randevu_iptal	varyant	D5T-214	pazrtesi dersne bu hfta gelemm
+D5T-215	randevu_iptal	tohum	D5T-215	bugün gelemiyorum iptal
+D5K-215-1	randevu_iptal	varyant	D5T-215	Bugün gelemeyeceğim, iptal edin.
+D5K-215-2	randevu_iptal	varyant	D5T-215	Son dakika iptal edelim.
+D5K-215-3	randevu_iptal	varyant	D5T-215	Bugün gelemiyorum, kaydı kaldırın.
+D5K-215-4	randevu_iptal	varyant	D5T-215	bugn iptl
+D5T-216	randevu_iptal	tohum	D5T-216	aksamki derse yetisemiycem iptl edelim
+D5K-216-1	randevu_iptal	varyant	D5T-216	Akşam dersine yetişemeyeceğim.
+D5K-216-2	randevu_iptal	varyant	D5T-216	Akşamki derse geç kalacağım, iptal edin.
+D5K-216-3	randevu_iptal	varyant	D5T-216	Akşama yetişemeyeceğim.
+D5K-216-4	randevu_iptal	varyant	D5T-216	aksmki derse yetisemiycem iptl
+D5T-217	randevu_iptal	tohum	D5T-217	kar yagisi yuzunden yollar kapandi bugun salona ulasamiyorum
+D5K-217-1	randevu_iptal	varyant	D5T-217	Yollar kapalı, bugün ulaşamıyorum.
+D5K-217-2	randevu_iptal	varyant	D5T-217	Kar yüzünden gelemiyorum.
+D5K-217-3	randevu_iptal	varyant	D5T-217	Hava kötü, bugün ulaşamıyorum.
+D5K-217-4	randevu_iptal	varyant	D5T-217	kar yagiyo yollar kapli gelemiycem
+D5T-218	randevu_iptal	tohum	D5T-218	bugunku seansi iptal edelim bir de cumaya yeni yer yazalim
+D5K-218-1	randevu_iptal	varyant	D5T-218	Bugünü iptal edip cumaya alalım.
+D5K-218-2	randevu_iptal	varyant	D5T-218	Bugün iptal, bir de cumaya yazalım.
+D5K-218-3	randevu_iptal	varyant	D5T-218	İptal edip cuma günü olsun.
+D5K-218-4	randevu_iptal	varyant	D5T-218	bugnku iptl cumaya yer verin
+D5T-219	randevu_iptal	tohum	D5T-219	bu hafta ders yapmak istemiyorum haklarim yanmazsa haftaya devam edelim
+D5K-219-1	randevu_iptal	varyant	D5T-219	Bu hafta ders yapmak istemiyorum.
+D5K-219-2	randevu_iptal	varyant	D5T-219	Haklarım yanmazsa haftaya devam edelim.
+D5K-219-3	randevu_iptal	varyant	D5T-219	Bu hafta ara verelim lütfen.
+D5K-219-4	randevu_iptal	varyant	D5T-219	bu hfta istemiyorm haftaya devm
+D5T-220	randevu_iptal	tohum	D5T-220	benimki yerine baska hocayla devam edelim o gun gelemiyorum haftaya alalim
+D5K-220-1	randevu_iptal	varyant	D5T-220	Haftaya alalım lütfen.
+D5K-220-2	randevu_iptal	varyant	D5T-220	Benimki yerine başka hocayla devam edelim.
+D5K-220-3	randevu_iptal	varyant	D5T-220	O gün gelemiyorum, haftaya alalım.
+D5K-220-4	randevu_iptal	varyant	D5T-220	benimkini haftaya atin o gun gelemem
+D5T-301	uyelik_sorgu	tohum	D5T-301	Mevcut salon üyeliğimin bitiş tarihini öğrenebilir miyim?
+D5K-301-1	uyelik_sorgu	varyant	D5T-301	Üyeliğim ne zaman sona eriyor?
+D5K-301-2	uyelik_sorgu	varyant	D5T-301	Paketimin bitiş tarihi nedir?
+D5K-301-3	uyelik_sorgu	varyant	D5T-301	Üyelik bitişi ne zaman?
+D5K-301-4	uyelik_sorgu	varyant	D5T-301	uyeligm ne zamn bitiyo
+D5T-302	uyelik_sorgu	tohum	D5T-302	PT paketimde kaç ders hakkım kaldığını kontrol edebilir misiniz?
+D5K-302-1	uyelik_sorgu	varyant	D5T-302	Kaç dersim kaldı acaba?
+D5K-302-2	uyelik_sorgu	varyant	D5T-302	Kalan seansım için bilgi alalım.
+D5K-302-3	uyelik_sorgu	varyant	D5T-302	Kalan seansım kaç?
+D5K-302-4	uyelik_sorgu	varyant	D5T-302	kalan ders saymi ogrenbilir miyim
+D5T-303	uyelik_sorgu	tohum	D5T-303	Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?
+D5K-303-1	uyelik_sorgu	varyant	D5T-303	Hangi paketleriniz bulunuyor?
+D5K-303-2	uyelik_sorgu	varyant	D5T-303	Üyelik seçenekleriniz nelerdir?
+D5K-303-3	uyelik_sorgu	varyant	D5T-303	Paket çeşitlerini öğrenebilir miyim?
+D5K-303-4	uyelik_sorgu	varyant	D5T-303	hangi paketlr var sizde
+D5T-304	uyelik_sorgu	tohum	D5T-304	Eğitmenlerle uzaktan takip içeren online üyelik paketiniz var mı?
+D5K-304-1	uyelik_sorgu	varyant	D5T-304	Uzaktan takip paketiniz var mı?
+D5K-304-2	uyelik_sorgu	varyant	D5T-304	Online üyelik yapıyor musunuz?
+D5K-304-3	uyelik_sorgu	varyant	D5T-304	Uzaktan takip seçeneği var mı?
+D5K-304-4	uyelik_sorgu	varyant	D5T-304	uzaktn takip seceneg varmi
+D5T-305	uyelik_sorgu	tohum	D5T-305	Üniversite öğrencileri için özel bir üyelik seçeneğiniz mevcut mu?
+D5K-305-1	uyelik_sorgu	varyant	D5T-305	Öğrencilere özel paket var mı?
+D5K-305-2	uyelik_sorgu	varyant	D5T-305	Üniversite öğrencisiyim, seçeneğiniz var mı?
+D5K-305-3	uyelik_sorgu	varyant	D5T-305	Öğrenci paketi bulunuyor mu?
+D5K-305-4	uyelik_sorgu	varyant	D5T-305	ogrncilere ozel uyelk varmi
+D5T-306	uyelik_sorgu	tohum	D5T-306	Eşler veya aile bireyleri için ortak üyelik paketiniz var mı?
+D5K-306-1	uyelik_sorgu	varyant	D5T-306	Aile paketiniz mevcut mu?
+D5K-306-2	uyelik_sorgu	varyant	D5T-306	Havlu hakkı üyeliğimde var mı?
+D5K-306-3	uyelik_sorgu	varyant	D5T-306	Aile paketi bulunuyor mu?
+D5K-306-4	uyelik_sorgu	varyant	D5T-306	ortk uyelk yapiyo musnz
+D5T-307	uyelik_sorgu	tohum	D5T-307	Aldığımız 12 derslik özel antrenman paketi kaç ay geçerli oluyor?
+D5K-307-1	uyelik_sorgu	varyant	D5T-307	On iki derslik paket kaç ay geçerli?
+D5K-307-2	uyelik_sorgu	varyant	D5T-307	Paketin süresi ne kadardır?
+D5K-307-3	uyelik_sorgu	varyant	D5T-307	Paket kaç ay?
+D5K-307-4	uyelik_sorgu	varyant	D5T-307	12 derslk paket kac ay surer
+D5T-308	uyelik_sorgu	tohum	D5T-308	Az önce turnikeden QR kod okuturken sistem hata verdi ve geçiş yapamadım.
+D5K-308-1	uyelik_sorgu	varyant	D5T-308	Turnikeden geçemedim, kaydım aktif mi?
+D5K-308-2	uyelik_sorgu	varyant	D5T-308	Girişte sorun oldu, kaydım aktif mi?
+D5K-308-3	uyelik_sorgu	varyant	D5T-308	Turnike hata verdi, bakar mısınız?
+D5K-308-4	uyelik_sorgu	varyant	D5T-308	turnke hata verdi kaydm aktf mi
+D5T-309	uyelik_sorgu	tohum	D5T-309	Yazın bir ay memlekete gideceğim için süremi boşa harcamamak adına ne yapmam gerekiyor?
+D5K-309-1	uyelik_sorgu	varyant	D5T-309	Bir ay gidiyorum, süremi koruyabilir miyim?
+D5K-309-2	uyelik_sorgu	varyant	D5T-309	Bu haftayı şimdilik dondurun.
+D5K-309-3	uyelik_sorgu	varyant	D5T-309	Bir ay dondurabilir miyiz?
+D5K-309-4	uyelik_sorgu	varyant	D5T-309	memlkete gidicem surem yanmasn
+D5T-310	uyelik_sorgu	tohum	D5T-310	Dönemim bitmek üzere, devam etmeden önce yeni dönem şartlarında bir değişiklik var mı merak ettim.
+D5K-310-1	uyelik_sorgu	varyant	D5T-310	Yeni dönem şartlarında değişiklik var mı?
+D5K-310-2	uyelik_sorgu	varyant	D5T-310	Dönemim bitiyor, koşullar aynı mı?
+D5K-310-3	uyelik_sorgu	varyant	D5T-310	Yenilemede bir fark var mı?
+D5K-310-4	uyelik_sorgu	varyant	D5T-310	donem bitiyo sartlar degsti mi
+D5T-311	uyelik_sorgu	tohum	D5T-311	Geçen ay kayıt olurken sadece fitness mı yoksa grup dersleri dahil olanı mı seçmiştim emin olamadım.
+D5K-311-1	uyelik_sorgu	varyant	D5T-311	Grup dersleri paketime dahil miydi?
+D5K-311-2	uyelik_sorgu	varyant	D5T-311	Kayıtta hangi seçeneği almıştım?
+D5K-311-3	uyelik_sorgu	varyant	D5T-311	Hangi paket benimki?
+D5K-311-4	uyelik_sorgu	varyant	D5T-311	fitnes mi grup mu almisim
+D5T-312	uyelik_sorgu	tohum	D5T-312	Standart salon kaydımla birlikte reformer veya spinning derslerine de ekstra bir işlem yapmadan girebiliyor muyum?
+D5K-312-1	uyelik_sorgu	varyant	D5T-312	Reformer derslerine kaydımla girebilir miyim?
+D5K-312-2	uyelik_sorgu	varyant	D5T-312	Spinning paketime dahil midir?
+D5K-312-3	uyelik_sorgu	varyant	D5T-312	Ekstra işlem gerekiyor mu?
+D5K-312-4	uyelik_sorgu	varyant	D5T-312	standrt kaydmla studyoya girebilr miyim
+D5T-313	uyelik_sorgu	tohum	D5T-313	İş yerim Kadıköy'e taşındı, buradaki kaydımla oradaki şubenizdeki eğitmenlerle de çalışabilir miyim?
+D5K-313-1	uyelik_sorgu	varyant	D5T-313	Kadıköy şubesinde de kullanabilir miyim?
+D5K-313-2	uyelik_sorgu	varyant	D5T-313	Kaydım diğer şubede geçerli mi?
+D5K-313-3	uyelik_sorgu	varyant	D5T-313	Başka şubede kullanabilir miyim?
+D5K-313-4	uyelik_sorgu	varyant	D5T-313	kadikoyde de gecerli mi benimki
+D5T-314	uyelik_sorgu	tohum	D5T-314	Ameliyat sonrası doktorum en az kırk beş gün spor yapma dedi, bu süreyi kurtarabilir miyiz?
+D5K-314-1	uyelik_sorgu	varyant	D5T-314	Kırk beş gün donduramaz mıyız?
+D5K-314-2	uyelik_sorgu	varyant	D5T-314	Doktor spor yasakladı, süreyi saklayalım.
+D5K-314-3	uyelik_sorgu	varyant	D5T-314	Ameliyat oldum, dondurabilir miyiz?
+D5K-314-4	uyelik_sorgu	varyant	D5T-314	45 gun sporr yasak surem dursun
+D5T-315	uyelik_sorgu	tohum	D5T-315	kac gun kaldi bana
+D5K-315-1	uyelik_sorgu	varyant	D5T-315	Kalan günümü öğrenebilir miyim?
+D5K-315-2	uyelik_sorgu	varyant	D5T-315	Ne kadar sürem var acaba?
+D5K-315-3	uyelik_sorgu	varyant	D5T-315	Üyelik süresi ne?
+D5K-315-4	uyelik_sorgu	varyant	D5T-315	surem ne kdar kaldi
+D5T-316	uyelik_sorgu	tohum	D5T-316	donem bitince uyeligi yenilemiycem bilgniz olsun
+D5K-316-1	uyelik_sorgu	varyant	D5T-316	Dönem sonunda yenilemeyeceğim.
+D5K-316-2	uyelik_sorgu	varyant	D5T-316	Bitince devam etmeyeceğim, bilginiz olsun.
+D5K-316-3	uyelik_sorgu	varyant	D5T-316	Dönem sonunda uzatmayacağım.
+D5K-316-4	uyelik_sorgu	varyant	D5T-316	donem bitnce uzatmycam
+D5T-317	uyelik_sorgu	tohum	D5T-317	gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim
+D5K-317-1	uyelik_sorgu	varyant	D5T-317	Askıya aldığım kaydı açabilir miyiz?
+D5K-317-2	uyelik_sorgu	varyant	D5T-317	Pazartesi tekrar aktif olsun.
+D5K-317-3	uyelik_sorgu	varyant	D5T-317	Dondurduğum kaydı açalım lütfen.
+D5K-317-4	uyelik_sorgu	varyant	D5T-317	askidki kaydmi pazrtesi aktf edn
+D5T-318	uyelik_sorgu	tohum	D5T-318	kalan seans sayima bakabilir misiniz bir de yeni pt paketleri ne kadar
+D5K-318-1	uyelik_sorgu	varyant	D5T-318	Kalan seansım kaç, yeni fiyatlar ne?
+D5K-318-2	uyelik_sorgu	varyant	D5T-318	Kalan hakkım kaç, bir de yeni fiyatlar?
+D5K-318-3	uyelik_sorgu	varyant	D5T-318	Seans sayım nedir, bir de ücretler?
+D5K-318-4	uyelik_sorgu	varyant	D5T-318	kalan ders bide yeni paket ne kadr
+D5T-319	uyelik_sorgu	tohum	D5T-319	ben artik devam etmek istemiyorum kalan haklarimi arkadasima devredebilir miyiz
+D5K-319-1	uyelik_sorgu	varyant	D5T-319	Kalan haklarımı devredebilir miyim?
+D5K-319-2	uyelik_sorgu	varyant	D5T-319	Devam etmeyeceğim, arkadaşıma geçsin.
+D5K-319-3	uyelik_sorgu	varyant	D5T-319	Haklarımı devredebilir miyiz?
+D5K-319-4	uyelik_sorgu	varyant	D5T-319	devm etmek istemiyorm arkdasima versem
+D5T-320	uyelik_sorgu	tohum	D5T-320	benimkinin kopyasini kayboldu o gun imzaladigimiz evragin aynisini atabilir misiniz
+D5K-320-1	uyelik_sorgu	varyant	D5T-320	Sözleşmemin aynısını gönderir misiniz?
+D5K-320-2	uyelik_sorgu	varyant	D5T-320	O gün imzaladığımız evrağın kopyası lazım.
+D5K-320-3	uyelik_sorgu	varyant	D5T-320	Sözleşmemin aynısını atar mısınız?
+D5K-320-4	uyelik_sorgu	varyant	D5T-320	o gun imzladigmiz belgnin aynsi
+D5T-401	fiyat_sorgu	tohum	D5T-401	Aylık spor salonu üyelik ücretiniz ne kadar?
+D5K-401-1	fiyat_sorgu	varyant	D5T-401	Aylık tutar ne kadar?
+D5K-401-2	fiyat_sorgu	varyant	D5T-401	Bir ay kaça geliyor?
+D5K-401-3	fiyat_sorgu	varyant	D5T-401	Aylık ücret nedir?
+D5K-401-4	fiyat_sorgu	varyant	D5T-401	aylk ucrt nedir
+D5T-402	fiyat_sorgu	tohum	D5T-402	Yıllık full üyelik paketinizin fiyatını öğrenebilir miyim?
+D5K-402-1	fiyat_sorgu	varyant	D5T-402	Yıllık paketin bedeli nedir?
+D5K-402-2	fiyat_sorgu	varyant	D5T-402	Bir yıllık kaça geliyor?
+D5K-402-3	fiyat_sorgu	varyant	D5T-402	Yıllık paket ne kadar tutuyor?
+D5K-402-4	fiyat_sorgu	varyant	D5T-402	yillk full paket kac para
+D5T-403	fiyat_sorgu	tohum	D5T-403	Tek seanslık salon giriş veya ders ücretiniz ne kadar?
+D5K-403-1	fiyat_sorgu	varyant	D5T-403	Tek giriş kaç lira?
+D5K-403-2	fiyat_sorgu	varyant	D5T-403	Bir seans ücreti nedir?
+D5K-403-3	fiyat_sorgu	varyant	D5T-403	Seans ücreti kaç?
+D5K-403-4	fiyat_sorgu	varyant	D5T-403	tek derse ne kadr veriyoruz
+D5T-404	fiyat_sorgu	tohum	D5T-404	Eğitmen eşliğinde birebir özel ders ücretleriniz nedir?
+D5K-404-1	fiyat_sorgu	varyant	D5T-404	Özel ders bedeli nedir?
+D5K-404-2	fiyat_sorgu	varyant	D5T-404	Özel ders için fiyat alalım.
+D5K-404-3	fiyat_sorgu	varyant	D5T-404	Birebir kaça geliyor?
+D5K-404-4	fiyat_sorgu	varyant	D5T-404	ozel ders ucrti nedir
+D5T-405	fiyat_sorgu	tohum	D5T-405	Aylık grup dersleri paketinin fiyat bilgisini paylaşabilir misiniz?
+D5K-405-1	fiyat_sorgu	varyant	D5T-405	Grup dersleri paketi kaça geliyor?
+D5K-405-2	fiyat_sorgu	varyant	D5T-405	Aylık stüdyo bedelini paylaşır mısınız?
+D5K-405-3	fiyat_sorgu	varyant	D5T-405	Grup paketi ne kadar tutuyor?
+D5K-405-4	fiyat_sorgu	varyant	D5T-405	grup paketi ne kadr
+D5T-406	fiyat_sorgu	tohum	D5T-406	İlk girişte kart veya dosya kayıt ücreti alıyor musunuz?
+D5K-406-1	fiyat_sorgu	varyant	D5T-406	Kayıt bedeli alıyor musunuz?
+D5K-406-2	fiyat_sorgu	varyant	D5T-406	Son dakika iptal ücreti?
+D5K-406-3	fiyat_sorgu	varyant	D5T-406	Kayıt ücreti alıyor musunuz?
+D5K-406-4	fiyat_sorgu	varyant	D5T-406	dosya parasi aliyo musnz
+D5T-407	fiyat_sorgu	tohum	D5T-407	Güncel üyelik ve PT fiyat listenizi gönderebilir misiniz?
+D5K-407-1	fiyat_sorgu	varyant	D5T-407	Güncel tarifenizi paylaşır mısınız?
+D5K-407-2	fiyat_sorgu	varyant	D5T-407	Listeyi gönderebilir misiniz lütfen?
+D5K-407-3	fiyat_sorgu	varyant	D5T-407	Fiyat listesini atar mısınız?
+D5K-407-4	fiyat_sorgu	varyant	D5T-407	guncl tarifnizi atabilir misnz
+D5T-408	fiyat_sorgu	tohum	D5T-408	Bu aralar bütçemi çok zorlayamıyorum, sadece hafta içi gündüzleri gelebileceğim ekonomik bir alternatifiniz var mı?
+D5K-408-1	fiyat_sorgu	varyant	D5T-408	Gündüz gelebilirim, uygun seçenek var mı?
+D5K-408-2	fiyat_sorgu	varyant	D5T-408	Bütçem kısıtlı, en ekonomik hangisi?
+D5K-408-3	fiyat_sorgu	varyant	D5T-408	En uygun seçenek nedir acaba?
+D5K-408-4	fiyat_sorgu	varyant	D5T-408	butcem dar en uygn secenk ne
+D5T-409	fiyat_sorgu	tohum	D5T-409	Kız arkadaşımla aynı anda kayıt yaptırırsak ikimize özel bir avantaj sağlanıyor mu?
+D5K-409-1	fiyat_sorgu	varyant	D5T-409	İki kişi kaydolursa indirim olur mu?
+D5K-409-2	fiyat_sorgu	varyant	D5T-409	İkimiz birlikte gelirsek avantaj var mı?
+D5K-409-3	fiyat_sorgu	varyant	D5T-409	Çift kayıtta indirim oluyor mu?
+D5K-409-4	fiyat_sorgu	varyant	D5T-409	ikimiz icin avantj olur mu
+D5T-410	fiyat_sorgu	tohum	D5T-410	Çalıştığım şirketle salonunuz arasında personel indirimi protokolü bulunup bulunmadığını merak ediyorum.
+D5K-410-1	fiyat_sorgu	varyant	D5T-410	Şirketimizle protokolünüz var mı?
+D5K-410-2	fiyat_sorgu	varyant	D5T-410	Personel indirimi uyguluyor musunuz?
+D5K-410-3	fiyat_sorgu	varyant	D5T-410	Kurumsal anlaşmanız var mı?
+D5K-410-4	fiyat_sorgu	varyant	D5T-410	sirketmizle protokol varmi
+D5T-411	fiyat_sorgu	tohum	D5T-411	Yılbaşından önce konuştuğumuz rakamlar hala geçerli mi yoksa tarifeleriniz güncellendi mi?
+D5K-411-1	fiyat_sorgu	varyant	D5T-411	Fiyatlar güncellendi mi?
+D5K-411-2	fiyat_sorgu	varyant	D5T-411	Eski rakamlar geçerli mi hâlâ?
+D5K-411-3	fiyat_sorgu	varyant	D5T-411	Tarifeleriniz değişti mi acaba?
+D5K-411-4	fiyat_sorgu	varyant	D5T-411	tarifler degsti mi
+D5T-412	fiyat_sorgu	tohum	D5T-412	Tek seferde 30 derslik PT paketi alırsam birim maliyetimde bir avantaj yakalayabilir miyim?
+D5K-412-1	fiyat_sorgu	varyant	D5T-412	Otuz derslik alırsam birim fiyat düşer mi?
+D5K-412-2	fiyat_sorgu	varyant	D5T-412	Toptan alımda avantaj var mı?
+D5K-412-3	fiyat_sorgu	varyant	D5T-412	Otuz ders kaç tutuyor?
+D5K-412-4	fiyat_sorgu	varyant	D5T-412	tek seferde alirsam indirm olur mu
+D5T-413	fiyat_sorgu	tohum	D5T-413	Geçen dönem kayıt olduğum tarifeden yenileme yapma şansım var mıdır?
+D5K-413-1	fiyat_sorgu	varyant	D5T-413	Eski fiyat geçerli mi?
+D5K-413-2	fiyat_sorgu	varyant	D5T-413	Geçen dönem fiyatı geçerli mi?
+D5K-413-3	fiyat_sorgu	varyant	D5T-413	Eski tarifeden yenileyebilir miyiz?
+D5K-413-4	fiyat_sorgu	varyant	D5T-413	gecen donmki tariftn yenilesem
+D5T-414	fiyat_sorgu	tohum	D5T-414	Bu aya özel başlangıç fırsatları veya yeni üye promosyonları mevcut mu?
+D5K-414-1	fiyat_sorgu	varyant	D5T-414	Bu ay kampanyanız var mı?
+D5K-414-2	fiyat_sorgu	varyant	D5T-414	Yeni üyelere fırsat sunuyor musunuz?
+D5K-414-3	fiyat_sorgu	varyant	D5T-414	Bu ay promosyon var mı?
+D5K-414-4	fiyat_sorgu	varyant	D5T-414	bu aya ozl frsat varmi
+D5T-415	fiyat_sorgu	tohum	D5T-415	aylık ne kadar
+D5K-415-1	fiyat_sorgu	varyant	D5T-415	Aylık bedel nedir?
+D5K-415-2	fiyat_sorgu	varyant	D5T-415	Bir ay ne kadar tutuyor?
+D5K-415-3	fiyat_sorgu	varyant	D5T-415	Aylık kaç lira?
+D5K-415-4	fiyat_sorgu	varyant	D5T-415	ayliga ne verecem
+D5T-416	fiyat_sorgu	tohum	D5T-416	ogrenci indirmi yapiyor musunz
+D5K-416-1	fiyat_sorgu	varyant	D5T-416	Öğrenciye indirim var mı?
+D5K-416-2	fiyat_sorgu	varyant	D5T-416	Öğrenci kartıyla avantaj oluyor mu?
+D5K-416-3	fiyat_sorgu	varyant	D5T-416	Öğrenci indirimi yapıyor musunuz?
+D5K-416-4	fiyat_sorgu	varyant	D5T-416	ogrncye indirm yapiyo musnz
+D5T-417	fiyat_sorgu	tohum	D5T-417	kick boks dersleri standart pakete dahil mi yoksa ekstra mi
+D5K-417-1	fiyat_sorgu	varyant	D5T-417	Kick boks pakete dahil mi?
+D5K-417-2	fiyat_sorgu	varyant	D5T-417	Sauna kullanımı ücretli mi?
+D5K-417-3	fiyat_sorgu	varyant	D5T-417	Kick boks dahil midir acaba?
+D5K-417-4	fiyat_sorgu	varyant	D5T-417	kik boks ayri mi ucretlndiriliyor
+D5T-418	fiyat_sorgu	tohum	D5T-418	ozel ders fiyatlarini ogrenebilir miyim bide hangi hocalar musait
+D5K-418-1	fiyat_sorgu	varyant	D5T-418	Özel ders ücreti?
+D5K-418-2	fiyat_sorgu	varyant	D5T-418	Özel ders kaç, hangi hoca müsait?
+D5K-418-3	fiyat_sorgu	varyant	D5T-418	Ders ücreti nedir, bir de kim boş?
+D5K-418-4	fiyat_sorgu	varyant	D5T-418	ders ucrti nedir bide hangi hoca
+D5T-419	fiyat_sorgu	tohum	D5T-419	tek basima calismak istemiyorum hoca esliginde olursa ekstra ucret cikar mi
+D5K-419-1	fiyat_sorgu	varyant	D5T-419	Eğitmenle çalışırsam ek ücret çıkar mı?
+D5K-419-2	fiyat_sorgu	varyant	D5T-419	Hoca eşliğinde olursa fark var mı?
+D5K-419-3	fiyat_sorgu	varyant	D5T-419	Eğitmenle ek ücret çıkıyor mu?
+D5K-419-4	fiyat_sorgu	varyant	D5T-419	yalnz calismk istemiyorm ekstra cikr mi
+D5T-420	fiyat_sorgu	tohum	D5T-420	grup dersi istemiyorum benimki sadece birebir olsun o sekilde ne kadar tutar
+D5K-420-1	fiyat_sorgu	varyant	D5T-420	Birebir ücret nedir?
+D5K-420-2	fiyat_sorgu	varyant	D5T-420	Grup dersi istemiyorum, özel ders kaç?
+D5K-420-3	fiyat_sorgu	varyant	D5T-420	Sadece birebir olsa ne tutar?
+D5K-420-4	fiyat_sorgu	varyant	D5T-420	grup olmasn benimki ozl olsun kac tutr
+D5T-501	program_bilgi	tohum	D5T-501	Spor salonunuz haftanın hangi günleri hizmet veriyor?
+D5K-501-1	program_bilgi	varyant	D5T-501	Hangi günler hizmet veriyorsunuz?
+D5K-501-2	program_bilgi	varyant	D5T-501	Haftanın kaç günü açıksınız?
+D5K-501-3	program_bilgi	varyant	D5T-501	Hangi günler açıksınız?
+D5K-501-4	program_bilgi	varyant	D5T-501	hangi gunlr calisiyosnuz
+D5T-502	program_bilgi	tohum	D5T-502	Akşamları saat kaça kadar açık kalıyorsunuz?
+D5K-502-1	program_bilgi	varyant	D5T-502	Kapanışı kaça alıyorsunuz?
+D5K-502-2	program_bilgi	varyant	D5T-502	Kapanış saatiniz nedir acaba?
+D5K-502-3	program_bilgi	varyant	D5T-502	Akşam kaça kadar varsınız?
+D5K-502-4	program_bilgi	varyant	D5T-502	aksm kaca kadr aciksnz
+D5T-503	program_bilgi	tohum	D5T-503	İş öncesi sabah 08:00'de grup dersiniz var mı?
+D5K-503-1	program_bilgi	varyant	D5T-503	Sabah sekizde dersiniz var mı?
+D5K-503-2	program_bilgi	varyant	D5T-503	Sabah dersi için bilgi alalım.
+D5K-503-3	program_bilgi	varyant	D5T-503	Sabah ders bulunuyor mu?
+D5K-503-4	program_bilgi	varyant	D5T-503	sabh 8 de ders varmi
+D5T-504	program_bilgi	tohum	D5T-504	Stüdyonuzda hangi branşlarda grup dersleri düzenleniyor?
+D5K-504-1	program_bilgi	varyant	D5T-504	Hangi branşlarda ders veriyorsunuz?
+D5K-504-2	program_bilgi	varyant	D5T-504	Stüdyoda neler yapılıyor acaba?
+D5K-504-3	program_bilgi	varyant	D5T-504	Hangi dersler var?
+D5K-504-4	program_bilgi	varyant	D5T-504	hangi branslrda ders acyosnuz
+D5T-505	program_bilgi	tohum	D5T-505	Haftalık programınızda zumba veya yoga dersi bulunuyor mu?
+D5K-505-1	program_bilgi	varyant	D5T-505	Zumba veya yoga dersiniz var mı?
+D5K-505-2	program_bilgi	varyant	D5T-505	Haftalık programda yoga oluyor mu?
+D5K-505-3	program_bilgi	varyant	D5T-505	Zumba dersi açıyor musunuz?
+D5K-505-4	program_bilgi	varyant	D5T-505	yoga dersi acyo musnz
+D5T-506	program_bilgi	tohum	D5T-506	Pazar günleri salonunuz ve eğitmenleriniz açık oluyor mu?
+D5K-506-1	program_bilgi	varyant	D5T-506	Pazar günleri açık mısınız?
+D5K-506-2	program_bilgi	varyant	D5T-506	Hafta sonu eğitmen oluyor mu?
+D5K-506-3	program_bilgi	varyant	D5T-506	Pazar günü çalışıyor musunuz?
+D5K-506-4	program_bilgi	varyant	D5T-506	pazr gunu calisiyo musnz
+D5T-507	program_bilgi	tohum	D5T-507	Eğitmenlerle yapılan birebir antrenman seansları kaç dakika sürüyor?
+D5K-507-1	program_bilgi	varyant	D5T-507	Seans süresi nedir?
+D5K-507-2	program_bilgi	varyant	D5T-507	Ders süresi ne kadardır?
+D5K-507-3	program_bilgi	varyant	D5T-507	Birebir seans kaç dakika?
+D5K-507-4	program_bilgi	varyant	D5T-507	birebir seans kac dk
+D5T-508	program_bilgi	tohum	D5T-508	Kalabalık ortamlarda çalışmayı pek sevmiyorum, salonun en tenha olduğu zaman dilimini tercih ederim.
+D5K-508-1	program_bilgi	varyant	D5T-508	Salonun en sakin saati hangisi?
+D5K-508-2	program_bilgi	varyant	D5T-508	Kalabalık olmayan zaman dilimi var mı?
+D5K-508-3	program_bilgi	varyant	D5T-508	En sakin saat hangisidir?
+D5K-508-4	program_bilgi	varyant	D5T-508	kalabalk sevmiyorm en sakin kacta
+D5T-509	program_bilgi	tohum	D5T-509	Akşam saatlerindeki stüdyo derslerinde kontenjanlar hemen doluyor mu, yer bulmak zor oluyor mu?
+D5K-509-1	program_bilgi	varyant	D5T-509	Akşam derslerinde yer kalıyor mu?
+D5K-509-2	program_bilgi	varyant	D5T-509	Stüdyo kontenjanı hemen doluyor mu?
+D5K-509-3	program_bilgi	varyant	D5T-509	Akşam program dolu mu?
+D5K-509-4	program_bilgi	varyant	D5T-509	aksm derslrinde yer bulmk zor mu
+D5T-510	program_bilgi	tohum	D5T-510	Hayatında daha önce hiç düzenli spor yapmamış biri olarak kondisyonumu zorlamayacak bir başlangıç arıyorum.
+D5K-510-1	program_bilgi	varyant	D5T-510	Yeni başlayana hangi ders uygun?
+D5K-510-2	program_bilgi	varyant	D5T-510	Hiç spor yapmadım, nereden başlasam?
+D5K-510-3	program_bilgi	varyant	D5T-510	Başlangıç dersi hangisidir acaba?
+D5K-510-4	program_bilgi	varyant	D5T-510	hic spor yapmdim hangi ders uygn
+D5T-511	program_bilgi	tohum	D5T-511	Sağlıklı kilo vermek ve sıkılaşmak için hocalarınız genelde nasıl bir haftalık sıklık tavsiye ediyor?
+D5K-511-1	program_bilgi	varyant	D5T-511	Haftada kaç gün önerirsiniz?
+D5K-511-2	program_bilgi	varyant	D5T-511	Hocalar hangi sıklığı tavsiye ediyor?
+D5K-511-3	program_bilgi	varyant	D5T-511	Haftada kaç kez gelmeliyim?
+D5K-511-4	program_bilgi	varyant	D5T-511	kilo vermk icin haftada kac gun
+D5T-512	program_bilgi	tohum	D5T-512	İleri seviye sporcularla yeni başlayanlar aynı grup dersine mi giriyor yoksa ayrılıyor mu?
+D5K-512-1	program_bilgi	varyant	D5T-512	Seviye gruplarınız ayrı mı?
+D5K-512-2	program_bilgi	varyant	D5T-512	Ders iptali nasıl oluyor?
+D5K-512-3	program_bilgi	varyant	D5T-512	Seviye ayrımı yapıyor musunuz?
+D5K-512-4	program_bilgi	varyant	D5T-512	ilri seviye ayri mi giriyo
+D5T-513	program_bilgi	tohum	D5T-513	Önümüzdeki resmi tatil gününde antrenman düzenim bozulsun istemiyorum.
+D5K-513-1	program_bilgi	varyant	D5T-513	Resmi tatilde açık olacak mısınız?
+D5K-513-2	program_bilgi	varyant	D5T-513	Resmi tatilde dersiniz var mı?
+D5K-513-3	program_bilgi	varyant	D5T-513	Resmi tatilde çalışıyor musunuz?
+D5K-513-4	program_bilgi	varyant	D5T-513	resm tatlde calisiyo musnz
+D5T-514	program_bilgi	tohum	D5T-514	Kardiyo ve serbest ağırlık alanlarının sıra beklemeden kullanılabildiği vakitler hangileri?
+D5K-514-1	program_bilgi	varyant	D5T-514	Kardiyo aletleri hangi saatlerde boş?
+D5K-514-2	program_bilgi	varyant	D5T-514	Serbest ağırlık ne zaman müsait?
+D5K-514-3	program_bilgi	varyant	D5T-514	Sıra beklemeden hangi saatler uygun?
+D5K-514-4	program_bilgi	varyant	D5T-514	agirlk alani hangi saatlr bos
+D5T-515	program_bilgi	tohum	D5T-515	kaça kadar açıksınız
+D5K-515-1	program_bilgi	varyant	D5T-515	Kaça kadar hizmet veriyorsunuz?
+D5K-515-2	program_bilgi	varyant	D5T-515	Kaçta kapanıyorsunuz acaba?
+D5K-515-3	program_bilgi	varyant	D5T-515	Çalışma saatleri nedir?
+D5K-515-4	program_bilgi	varyant	D5T-515	kacta aciliyosnuz
+D5T-516	program_bilgi	tohum	D5T-516	cocuklar icin jimnastik dersi varmi yas siniri kactr
+D5K-516-1	program_bilgi	varyant	D5T-516	Çocuk dersiniz var mı, yaş sınırı nedir?
+D5K-516-2	program_bilgi	varyant	D5T-516	Jimnastik kaç yaştan itibaren?
+D5K-516-3	program_bilgi	varyant	D5T-516	Çocuk dersi var mı, yaş kaç?
+D5K-516-4	program_bilgi	varyant	D5T-516	cocuklr icin ders varmi yas sinri nedr
+D5T-517	program_bilgi	tohum	D5T-517	salonda hangi hocalar calisiyor uzmanlik alanlari neler
+D5K-517-1	program_bilgi	varyant	D5T-517	Eğitmenleriniz kimler?
+D5K-517-2	program_bilgi	varyant	D5T-517	Hocaların uzmanlık alanları neler?
+D5K-517-3	program_bilgi	varyant	D5T-517	Eğitmen kadronuz kimlerden?
+D5K-517-4	program_bilgi	varyant	D5T-517	salonda kim calisiyo uzmanlklari ne
+D5T-518	program_bilgi	tohum	D5T-518	haftalik ders cizelgesini atabilir misiniz bir de aylik aidat ne kadar
+D5K-518-1	program_bilgi	varyant	D5T-518	Çizelgeyi ve aylık aidatı alabilir miyim?
+D5K-518-2	program_bilgi	varyant	D5T-518	Ders programı lazım, bir de ücret?
+D5K-518-3	program_bilgi	varyant	D5T-518	Haftalık programı atın, bir de aidat?
+D5K-518-4	program_bilgi	varyant	D5T-518	haftalk program atin bir de aylk kac
+D5T-519	program_bilgi	tohum	D5T-519	agirlik kaldirmak istemiyorum crossfit derslerinde tam olarak neler yapiliyor
+D5K-519-1	program_bilgi	varyant	D5T-519	Crossfit derslerinde neler yapılıyor?
+D5K-519-2	program_bilgi	varyant	D5T-519	Ağırlık kaldırmak istemiyorum, içerik nedir?
+D5K-519-3	program_bilgi	varyant	D5T-519	Crossfit nasıl geçiyor acaba?
+D5K-519-4	program_bilgi	varyant	D5T-519	agirlk istemiyorm crossfitte ne yapliyor
+D5T-520	program_bilgi	tohum	D5T-520	cardio istemiyorum benimki sadece fonksiyonel antrenman olsun o gun hangi saatler uygun
+D5K-520-1	program_bilgi	varyant	D5T-520	Fonksiyonel antrenman hangi saatlerde?
+D5K-520-2	program_bilgi	varyant	D5T-520	Kardiyo istemiyorum, fonksiyonel ne zaman?
+D5K-520-3	program_bilgi	varyant	D5T-520	Fonksiyonel antrenman kaçta oluyor?
+D5K-520-4	program_bilgi	varyant	D5T-520	kardyo olmasn benimki fonksiyonl olsun kacta
+D5T-601	odeme	tohum	D5T-601	Salonunuzda kredi kartı ile ödeme yapabiliyor muyuz?
+D5K-601-1	odeme	varyant	D5T-601	Kredi kartı geçerli mi?
+D5K-601-2	odeme	varyant	D5T-601	Kartla ödeme alıyor musunuz?
+D5K-601-3	odeme	varyant	D5T-601	Kart ödeme geçiyor mu?
+D5K-601-4	odeme	varyant	D5T-601	kredi kartyla odeyebilr miyim
+D5T-602	odeme	tohum	D5T-602	Yıllık üyeliklerde kredi kartına taksit imkanınız var mı?
+D5K-602-1	odeme	varyant	D5T-602	Taksit yapıyor musunuz?
+D5K-602-2	odeme	varyant	D5T-602	Yıllıkta bölme imkanı var mı?
+D5K-602-3	odeme	varyant	D5T-602	Taksitlendirme yapıyor musunuz?
+D5K-602-4	odeme	varyant	D5T-602	taksitlndirme olur mu
+D5T-603	odeme	tohum	D5T-603	Havale veya EFT ile ödeme yapmak için IBAN bilgilerinizi paylaşır mısınız?
+D5K-603-1	odeme	varyant	D5T-603	Hesap numaranızı paylaşır mısınız?
+D5K-603-2	odeme	varyant	D5T-603	Havale için bilgi alabilir miyim?
+D5K-603-3	odeme	varyant	D5T-603	Havale bilgisi lütfen.
+D5K-603-4	odeme	varyant	D5T-603	eft icin hesp bilgsi lazim
+D5T-604	odeme	tohum	D5T-604	Yaptığım PT paketi ödemesinin faturasını mail olarak alabilir miyim?
+D5K-604-1	odeme	varyant	D5T-604	Fatura gönderir misiniz?
+D5K-604-2	odeme	varyant	D5T-604	Ödeme sonrası fatura alalım.
+D5K-604-3	odeme	varyant	D5T-604	Faturayı mail atabilir misiniz?
+D5K-604-4	odeme	varyant	D5T-604	faturmi mail olark alabilr miyim
+D5T-605	odeme	tohum	D5T-605	Kayıt ücretini salona geldiğimde nakit olarak ödeyebilir miyim?
+D5K-605-1	odeme	varyant	D5T-605	Nakit ödeyebilir miyim?
+D5K-605-2	odeme	varyant	D5T-605	Salona gelince elden verebilir miyim?
+D5K-605-3	odeme	varyant	D5T-605	Nakit ödeme oluyor mu?
+D5K-605-4	odeme	varyant	D5T-605	kayt ucretni nakt verebilr miyim
+D5T-606	odeme	tohum	D5T-606	Uzaktan kartla ödeme yapabilmem için ödeme linki gönderebilir misiniz?
+D5K-606-1	odeme	varyant	D5T-606	Ödeme bağlantısı gönderir misiniz?
+D5K-606-2	odeme	varyant	D5T-606	Uzaktan kartla ödemek istiyorum.
+D5K-606-3	odeme	varyant	D5T-606	Ödeme linkini atar mısınız?
+D5K-606-4	odeme	varyant	D5T-606	uzaktn kartla odyecem link lazm
+D5T-607	odeme	tohum	D5T-607	Pos cihazınızda banka kartı ile tek çekim geçerli mi?
+D5K-607-1	odeme	varyant	D5T-607	Banka kartı tek çekim geçer mi?
+D5K-607-2	odeme	varyant	D5T-607	Poste debit kart oluyor mu?
+D5K-607-3	odeme	varyant	D5T-607	Banka kartı geçerli midir?
+D5K-607-4	odeme	varyant	D5T-607	pos cihaznda debit gecrli mi
+D5T-608	odeme	tohum	D5T-608	Dün akşam mobil bankacılıktan transfer yapmıştım ama hesaba düşüp düşmediğinden emin olamadım.
+D5K-608-1	odeme	varyant	D5T-608	Dün yaptığım transfer hesaba geçti mi?
+D5K-608-2	odeme	varyant	D5T-608	Ödediğim seansı kontrol edelim.
+D5K-608-3	odeme	varyant	D5T-608	Para hesaba geçti mi?
+D5K-608-4	odeme	varyant	D5T-608	dun aksm havle yaptm dustu mu
+D5T-609	odeme	tohum	D5T-609	Tayinim çıkarsa kullanmadığım seansların bakiyesi konusunda nasıl bir prosedür uygulanıyor?
+D5K-609-1	odeme	varyant	D5T-609	Kullanmadığım seansların bakiyesi ne olur?
+D5K-609-2	odeme	varyant	D5T-609	Ödeme iptali nasıl oluyor?
+D5K-609-3	odeme	varyant	D5T-609	Kalan bakiye ne olacak acaba?
+D5K-609-4	odeme	varyant	D5T-609	tayin cikrsa kullanlmayan seanslr ne olur
+D5T-610	odeme	tohum	D5T-610	Sistemden bakiyenizde açık görünüyor diye bir bildirim geldi ama ben tüm tutarı yatırmıştım.
+D5K-610-1	odeme	varyant	D5T-610	Bakiyemde açık görünüyor ama ödedim.
+D5K-610-2	odeme	varyant	D5T-610	Bildirim geldi, oysa tutarı yatırmıştım.
+D5K-610-3	odeme	varyant	D5T-610	Borcum yok ama uyarı geldi.
+D5K-610-4	odeme	varyant	D5T-610	sistmde acik yazyo ben yatrmistim
+D5T-611	odeme	tohum	D5T-611	Maaşım ayın beşinde yatacağı için bu ayki taksitimi birkaç gün gecikmeli yatırabileceğim.
+D5K-611-1	odeme	varyant	D5T-611	Taksidimi birkaç gün gecikmeli yatırabilirim.
+D5K-611-2	odeme	varyant	D5T-611	Maaşım beşinde yatıyor, sonra öderim.
+D5K-611-3	odeme	varyant	D5T-611	Biraz gecikmeli ödesem olur mu?
+D5K-611-4	odeme	varyant	D5T-611	maasm ayn 5 inde sonr yatricam
+D5T-612	odeme	tohum	D5T-612	Başlangıçta kapora vermiştim, paketimi tamamlamak için içeride ne kadar bakiyem kaldı?
+D5K-612-1	odeme	varyant	D5T-612	Kaporadan sonra ne kadar kaldı?
+D5K-612-2	odeme	varyant	D5T-612	Paketi tamamlamak için bakiyem nedir?
+D5K-612-3	odeme	varyant	D5T-612	Kalan borcum ne kadar acaba?
+D5K-612-4	odeme	varyant	D5T-612	basta kapor verdm kalani ne kadr
+D5T-613	odeme	tohum	D5T-613	Kart ekstremi kontrol ederken aynı tutarın iki kere provizyona düştüğünü fark ettim.
+D5K-613-1	odeme	varyant	D5T-613	Çift çekim olmuş.
+D5K-613-2	odeme	varyant	D5T-613	Ekstremde çift provizyon gördüm.
+D5K-613-3	odeme	varyant	D5T-613	Aynı tutar iki kere çekilmiş.
+D5K-613-4	odeme	varyant	D5T-613	kart ekstrmde ayni tutr 2 kez var
+D5T-614	odeme	tohum	D5T-614	Başta iki parça halinde anlaşmıştık ama kalanını şimdi tek seferde kapatmak istiyorum.
+D5K-614-1	odeme	varyant	D5T-614	Kalanı tek seferde kapatmak istiyorum.
+D5K-614-2	odeme	varyant	D5T-614	İki parça yerine toptan ödeyeyim.
+D5K-614-3	odeme	varyant	D5T-614	Kalanı şimdi kapatabilir miyiz?
+D5K-614-4	odeme	varyant	D5T-614	basta 2 parca demistik tek cekim yapsam
+D5T-615	odeme	tohum	D5T-615	iban alabilir miyim
+D5K-615-1	odeme	varyant	D5T-615	IBAN bilgisi alabilir miyim?
+D5K-615-2	odeme	varyant	D5T-615	Hesap numarası nedir acaba?
+D5K-615-3	odeme	varyant	D5T-615	IBAN gönderir misiniz?
+D5K-615-4	odeme	varyant	D5T-615	hesp no atar misnz
+D5T-616	odeme	tohum	D5T-616	odeme dekontnu gonderdm kontrol edermisnz
+D5K-616-1	odeme	varyant	D5T-616	Dekontu gönderdim, kontrol eder misiniz?
+D5K-616-2	odeme	varyant	D5T-616	Makbuzu attım, bakar mısınız?
+D5K-616-3	odeme	varyant	D5T-616	Dekontu gönderdim, kontrol edin.
+D5K-616-4	odeme	varyant	D5T-616	odeme belgsni attm kontrl edn
+D5T-617	odeme	tohum	D5T-617	her ay kartimdan otomatik cekilsin istiyorum nasil tanimlariz
+D5K-617-1	odeme	varyant	D5T-617	Otomatik ödeme tanımlatabilir miyim?
+D5K-617-2	odeme	varyant	D5T-617	Her ay karttan çekilsin istiyorum.
+D5K-617-3	odeme	varyant	D5T-617	Otomatik ödeme olur mu?
+D5K-617-4	odeme	varyant	D5T-617	her ay kartmdan ceklsin nasil olur
+D5T-618	odeme	tohum	D5T-618	son taksitim hesaba gecti mi bide uyeligim aktif gorunuyor mu
+D5K-618-1	odeme	varyant	D5T-618	Taksidim geçti mi, üyeliğim aktif mi?
+D5K-618-2	odeme	varyant	D5T-618	Son ödeme düştü mü, bir de kayıt aktif mi?
+D5K-618-3	odeme	varyant	D5T-618	Taksit geçti mi, bir de üyelik?
+D5K-618-4	odeme	varyant	D5T-618	odeme gecti mi bir de aktf miyim
+D5T-619	odeme	tohum	D5T-619	bireysel fis istemiyorum sirket vergi numaramiza kesebilir misiniz
+D5K-619-1	odeme	varyant	D5T-619	Şirket adına fatura kesebilir misiniz?
+D5K-619-2	odeme	varyant	D5T-619	Bireysel fiş istemiyorum, vergi numaramız var.
+D5K-619-3	odeme	varyant	D5T-619	Kurumsal fatura oluyor mu?
+D5K-619-4	odeme	varyant	D5T-619	sirket vergi noya kesebilr misnz
+D5T-620	odeme	tohum	D5T-620	nakit getirmek istemiyorum benimki gecen seferkinin aynisi linkten olsun
+D5K-620-1	odeme	varyant	D5T-620	Nakit yerine bağlantıdan ödeyeyim.
+D5K-620-2	odeme	varyant	D5T-620	Geçen seferki gibi link gelsin.
+D5K-620-3	odeme	varyant	D5T-620	Nakit getirmek istemiyorum.
+D5K-620-4	odeme	varyant	D5T-620	benimki gecen seferkinin ayni linkten olsn
+D5T-701	diger	tohum	D5T-701	Soyunma odalarınızda antrenman sonrası duş alma imkanı var mı?
+D5K-701-1	diger	varyant	D5T-701	Duş imkanınız var mı?
+D5K-701-2	diger	varyant	D5T-701	Antrenman sonrası yıkanabiliyor muyuz?
+D5K-701-3	diger	varyant	D5T-701	Soyunma odasında duş var mı?
+D5K-701-4	diger	varyant	D5T-701	soyunma odasnda dus varmi
+D5T-702	diger	tohum	D5T-702	Eşyalarımızı koyabileceğimiz kilitli soyunma dolaplarınız mevcut mu?
+D5K-702-1	diger	varyant	D5T-702	Kilitli dolabınız var mı?
+D5K-702-2	diger	varyant	D5T-702	Eşyalarımızı nereye koyuyoruz?
+D5K-702-3	diger	varyant	D5T-702	Eşya için dolap var mı?
+D5K-702-4	diger	varyant	D5T-702	esya icin dolp varmi
+D5T-703	diger	tohum	D5T-703	Salonunuza gelen üyeler için ücretsiz otopark alanınız var mı?
+D5K-703-1	diger	varyant	D5T-703	Otopark imkanı var mı?
+D5K-703-2	diger	varyant	D5T-703	Araç park edebilir miyiz?
+D5K-703-3	diger	varyant	D5T-703	Ücretsiz park alanı var mı?
+D5K-703-4	diger	varyant	D5T-703	ucretsz park alani varmi
+D5T-704	diger	tohum	D5T-704	Spor salonunuzun açık adresini ve konumunu paylaşabilir misiniz?
+D5K-704-1	diger	varyant	D5T-704	Açık adresinizi yazar mısınız?
+D5K-704-2	diger	varyant	D5T-704	Konum atabilir misiniz lütfen?
+D5K-704-3	diger	varyant	D5T-704	Açık adresi gönderir misiniz?
+D5K-704-4	diger	varyant	D5T-704	acik adres gonderr misnz
+D5T-705	diger	tohum	D5T-705	Girişte üyelere temiz antrenman ve duş havlusu veriliyor mu?
+D5K-705-1	diger	varyant	D5T-705	Havlu veriliyor mu?
+D5K-705-2	diger	varyant	D5T-705	Havlu hakkı girişte var mı?
+D5K-705-3	diger	varyant	D5T-705	Üyelere havlu veriyor musunuz?
+D5K-705-4	diger	varyant	D5T-705	uyelre havlu veriyo musnz
+D5T-706	diger	tohum	D5T-706	Tesisinizde sauna veya buhar odası bulunuyor mu?
+D5K-706-1	diger	varyant	D5T-706	Saunanız bulunuyor mu?
+D5K-706-2	diger	varyant	D5T-706	Sauna kullanımı mevcut mu?
+D5K-706-3	diger	varyant	D5T-706	Sauna bulunuyor mu?
+D5K-706-4	diger	varyant	D5T-706	tesiste sauna varmi
+D5T-707	diger	tohum	D5T-707	Binanızda tekerlekli sandalye erişimine uygun asansör mevcut mu?
+D5K-707-1	diger	varyant	D5T-707	Asansörünüz var mı?
+D5K-707-2	diger	varyant	D5T-707	Tekerlekli sandalye erişimi uygun mu?
+D5K-707-3	diger	varyant	D5T-707	Binada asansör bulunuyor mu?
+D5K-707-4	diger	varyant	D5T-707	binda asansor varmi
+D5T-708	diger	tohum	D5T-708	Dün akşam soyunma odasındaki bankın üzerinde siyah kulaklık kutumu unutmuşum.
+D5K-708-1	diger	varyant	D5T-708	Dün kulaklığımı unutmuşum, bulundu mu?
+D5K-708-2	diger	varyant	D5T-708	Soyunma odasında siyah kutu kaldı.
+D5K-708-3	diger	varyant	D5T-708	Dün akşam kulaklığımı bıraktım.
+D5K-708-4	diger	varyant	D5T-708	dun aksm kulaklgmi biraktm
+D5T-709	diger	tohum	D5T-709	Beden eğitimi mezunuyum ve pilates sertifikam var, ekibinize katılmak için özgeçmişimi nereye iletebilirim?
+D5K-709-1	diger	varyant	D5T-709	Özgeçmişimi nereye gönderebilirim?
+D5K-709-2	diger	varyant	D5T-709	Pilates sertifikam var, katılabilir miyim?
+D5K-709-3	diger	varyant	D5T-709	Özgeçmişi hangi adrese atacağım?
+D5K-709-4	diger	varyant	D5T-709	cv yi hangi adrese atcam
+D5T-710	diger	tohum	D5T-710	Bugün stüdyodaki matların üzerinde ter lekeleri vardı ve havalandırma pek çalışmıyordu.
+D5K-710-1	diger	varyant	D5T-710	Matlar kirliydi, ilgilenir misiniz?
+D5K-710-2	diger	varyant	D5T-710	Stüdyoda havalandırma çalışmıyordu.
+D5K-710-3	diger	varyant	D5T-710	Matlar temiz değildi bugün.
+D5K-710-4	diger	varyant	D5T-710	studyoda ter lekleri vardi
+D5T-711	diger	tohum	D5T-711	Akşam yedi civarı salonda adım atacak yer kalmıyor, hiçbir alete sıramız gelmiyor.
+D5K-711-1	diger	varyant	D5T-711	Akşamları çok kalabalık oluyor.
+D5K-711-2	diger	varyant	D5T-711	Hiçbir alete sıra gelmiyor.
+D5K-711-3	diger	varyant	D5T-711	Akşam yedide çok kalabalık oluyor.
+D5K-711-4	diger	varyant	D5T-711	aksam 7 de adim atacak yer yok
+D5T-712	diger	tohum	D5T-712	Sabah dersine geldim ama dış kapı hala kapalı olduğu için dışarıda bekliyorum.
+D5K-712-1	diger	varyant	D5T-712	Kapı açılmamış.
+D5K-712-2	diger	varyant	D5T-712	Sabah dersine geldim, açılmamış.
+D5K-712-3	diger	varyant	D5T-712	Dış kapı kapalı, dışarıda bekliyorum.
+D5K-712-4	diger	varyant	D5T-712	dis kapi kapli disrda bekliyom
+D5T-713	diger	tohum	D5T-713	Şehir dışından kuzenim geldi, bugün benimle birlikte içeri girip salonu gezebilir mi?
+D5K-713-1	diger	varyant	D5T-713	Misafirimi getirebilir miyim?
+D5K-713-2	diger	varyant	D5T-713	Misafirim için bilgi alalım.
+D5K-713-3	diger	varyant	D5T-713	Misafir getirmem olur mu?
+D5K-713-4	diger	varyant	D5T-713	sehir disndan kuzenm gelcek girebilr mi
+D5T-714	diger	tohum	D5T-714	Ben ders yaparken beş yaşındaki kızımın güvenle vakit geçirebileceği bir oyun köşeniz var mı?
+D5K-714-1	diger	varyant	D5T-714	Çocuk oyun alanınız var mı?
+D5K-714-2	diger	varyant	D5T-714	Ders sırasında kızım nerede bekler?
+D5K-714-3	diger	varyant	D5T-714	Oyun köşesi bulunuyor mu?
+D5K-714-4	diger	varyant	D5T-714	5 yasndaki kizm icin alan varmi
+D5T-715	diger	tohum	D5T-715	selam kolay gelsin
+D5K-715-1	diger	varyant	D5T-715	Merhaba, iyi günler.
+D5K-715-2	diger	varyant	D5T-715	İyi günler, kolay gelsin.
+D5K-715-3	diger	varyant	D5T-715	Merhaba, nasılsınız bugün?
+D5K-715-4	diger	varyant	D5T-715	slm iyi calismalar
+D5T-716	diger	tohum	D5T-716	salondaki wifinin sifresini yazarmisnz
+D5K-716-1	diger	varyant	D5T-716	Wifi şifreniz nedir?
+D5K-716-2	diger	varyant	D5T-716	İnternet şifresini alabilir miyim?
+D5K-716-3	diger	varyant	D5T-716	Wifi şifresi nedir acaba?
+D5K-716-4	diger	varyant	D5T-716	salondki wifi sifrsni yazr misnz
+D5T-717	diger	tohum	D5T-717	antrenman sonrasi protein bar veya kahve alabilecegimiz bir yer varmi
+D5K-717-1	diger	varyant	D5T-717	Büfeniz var mı?
+D5K-717-2	diger	varyant	D5T-717	Antrenman sonrası kahve bulunur mu?
+D5K-717-3	diger	varyant	D5T-717	Protein bar satıyor musunuz?
+D5K-717-4	diger	varyant	D5T-717	bir sey yiyip icebilcek yer varmi
+D5T-718	diger	tohum	D5T-718	soyunma odasi cok havasiz kalmis bide klimalari acabilir misiniz
+D5K-718-1	diger	varyant	D5T-718	Soyunma odası havasız, klimayı açar mısınız?
+D5K-718-2	diger	varyant	D5T-718	Ortam çok havasız, bir de klima kapalı.
+D5K-718-3	diger	varyant	D5T-718	Havasız kalmış, klimayı açar mısınız?
+D5K-718-4	diger	varyant	D5T-718	soyunma odasi bogucu bir de klimalar kapli
+D5T-719	diger	tohum	D5T-719	yanlis yazdim spor salonu degil dis klinigi ariyordum kusura bakmayin
+D5K-719-1	diger	varyant	D5T-719	Yanlış yazdım, kusura bakmayın.
+D5K-719-2	diger	varyant	D5T-719	Diş kliniği arıyordum, özür dilerim.
+D5K-719-3	diger	varyant	D5T-719	Yanlış numara, kusura bakmayın.
+D5K-719-4	diger	varyant	D5T-719	spor salonu degl dis klinigi aryodum
+D5T-720	diger	tohum	D5T-720	gecen hafta hoca gelmedi benimki yine bosa gitti o gun yasadigimiz sorunun aynisi tekrarlandi
+D5K-720-1	diger	varyant	D5T-720	Hoca gelmedi, dersim boşa gitti.
+D5K-720-2	diger	varyant	D5T-720	Dersim yine boşa gitti bugün.
+D5K-720-3	diger	varyant	D5T-720	Benimki yine boşa gitti.
+D5K-720-4	diger	varyant	D5T-720	gecn hafta hoca gelmdi aynsi tekrr oldu

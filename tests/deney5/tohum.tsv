@@ -53,7 +53,7 @@ D5T-311	uyelik_sorgu	orta	Hangi paketi aldigini hatirlamiyor	Buyuk harfle basla,
 D5T-312	uyelik_sorgu	orta	Uyeligi icinde neler dahil	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Standart salon kaydımla birlikte reformer veya spinning derslerine de ekstra bir işlem yapmadan girebiliyor muyum?
 D5T-313	uyelik_sorgu	orta	Baska subede kullanilabilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	İş yerim Kadıköy'e taşındı, buradaki kaydımla oradaki şubenizdeki eğitmenlerle de çalışabilir miyim?
 D5T-314	uyelik_sorgu	orta	Askiya alma suresi ne kadar	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Ameliyat sonrası doktorum en az kırk beş gün spor yapma dedi, bu süreyi kurtarabilir miyiz?
-D5T-315	uyelik_sorgu	zor	Kalan suresini kisaca soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	kaç günüm kaldı
+D5T-315	uyelik_sorgu	zor	Kalan suresini kisaca soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	kac gun kaldi bana
 D5T-316	uyelik_sorgu	zor	Yenilemeyecegini bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	donem bitince uyeligi yenilemiycem bilgniz olsun
 D5T-317	uyelik_sorgu	zor	Dondurdugu uyeligini tekrar acmak istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim
 D5T-318	uyelik_sorgu	zor	Uyelik durumu ve fiyati ayni mesajda soruyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	kalan seans sayima bakabilir misiniz bir de yeni pt paketleri ne kadar
