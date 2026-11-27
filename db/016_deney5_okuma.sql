@@ -57,58 +57,59 @@ where olay_id like 'D5T-%' or olay_id like 'D5K-%';
 --      geregi), o yuzden son sutunda disarida birakilmistir.
 
 -- B3. Olcum satirlari ve maliyet
--- DIKKAT: canli olcum public.workflow_runs tablosuna yazilir.
--- public.olcum_hafta7_wf03 Hafta 7'den kalma dondurulmus bir anlik
--- goruntudur ve yeni kosulari ICERMEZ.
-select count(*)                        as kosu_satiri,
-       count(distinct olay_id)          as ayri_olay,
-       sum(girdi_token)                 as girdi_token,
-       sum(cikti_token)                 as cikti_token,
-       round(sum(maliyet_usd), 4)       as toplam_usd,
-       round(avg(sure_ms))              as ort_sure_ms,
-       max(sure_ms)                     as en_uzun_ms,
-       count(*) filter (where durum <> 'basarili') as basarisiz_kosu
+--
+-- ONEMLI — OLCUM PARTI BAZLIDIR, MESAJ BAZLI DEGIL
+--   WF-03'teki "Ozetle" dugumu her KOSU icin TEK bir ozet satiri uretir
+--   (adet, toplam jeton, toplam maliyet). "Olcum" dugumu alt akisa
+--   olay_id GONDERMEZ. Dolayisiyla public.workflow_runs'taki WF-03
+--   satirlarinda olay_id NULL'dur ve mesaj basina sure/jeton/maliyet
+--   ELDE EDILEMEZ. Elde edilebilen: parti toplamlari ve bunlardan
+--   turetilen mesaj basina ortalamalar.
+select id,
+       baslangic,
+       bitis,
+       durum,
+       sure_ms,
+       model,
+       girdi_token,
+       cikti_token,
+       maliyet_usd,
+       hata_mesaji
 from public.workflow_runs
 where is_akisi_kodu = 'WF-03'
-  and (olay_id like 'D5T-%' or olay_id like 'D5K-%');
+order by baslangic desc
+limit 25;
+-- Deney 5 partileri jeton buyuklugunden taninir: biri ~50 mesajlik,
+-- biri ~650 mesajlik olmali.
 
--- B4. Birden fazla deneme gerektiren olaylar (teknik hata izi)
-select olay_id, count(*) as deneme, max(deneme_sayisi) as son_deneme,
-       string_agg(distinct durum, ', ') as durumlar,
-       max(hata_mesaji) as ornek_hata
+-- B4. Deney 5 partilerinin toplami
+-- Asagidaki zaman araligini B3'un ciktisina bakarak daraltin.
+select count(*)                         as parti,
+       sum(girdi_token)                  as girdi_token,
+       sum(cikti_token)                  as cikti_token,
+       round(sum(maliyet_usd), 4)        as toplam_usd,
+       round(sum(maliyet_usd) / 700, 6)  as mesaj_basina_usd,
+       sum(sure_ms)                      as toplam_sure_ms,
+       round(sum(sure_ms) / 700.0)       as mesaj_basina_ms,
+       string_agg(distinct durum, ', ')  as durumlar,
+       string_agg(distinct model, ', ')  as modeller
 from public.workflow_runs
 where is_akisi_kodu = 'WF-03'
-  and (olay_id like 'D5T-%' or olay_id like 'D5K-%')
-group by olay_id
-having count(*) > 1 or max(deneme_sayisi) > 1
-order by deneme desc, olay_id;
-
+  and baslangic >= '2026-11-27 00:00:00+00';   -- <- gerekirse daraltin
 
 -- ---------------------------------------------------------------------
 -- C) DISA AKTARMA — ciktiyi TSV olarak kopyalayip gonderin
 -- ---------------------------------------------------------------------
 -- Supabase SQL Editor'de sonucu "Download CSV" ile indirebilir veya
 -- tabloyu secip kopyalayabilirsiniz. Sutun sirasi onemlidir, degistirmeyin.
--- Her mesaj icin EN SON kosu satiri alinir (bir mesaj birden fazla kez
--- denenmis olabilir). Kaynak tablo public.workflow_runs'dir.
+-- Mesaj basina olcum alani YOKTUR (yukaridaki B3 aciklamasina bakiniz),
+-- bu nedenle bu sorgu yalnizca siniflandirma sonucunu disa aktarir.
 select m.olay_id,
        m.niyet                 as model_tahmini,
        m.niyet_guveni          as model_guveni,
        m.insan_incelemesi,
-       w.sure_ms,
-       w.girdi_token,
-       w.cikti_token,
-       w.maliyet_usd,
-       w.model
+       m.siniflama_denemesi
 from public.messages m
-left join lateral (
-  select w2.*
-  from public.workflow_runs w2
-  where w2.olay_id = m.olay_id
-    and w2.is_akisi_kodu = 'WF-03'
-  order by w2.baslangic desc
-  limit 1
-) w on true
 where m.olay_id like 'D5T-%' or m.olay_id like 'D5K-%'
 order by m.olay_id;
 -- beklenen: 700 satir
