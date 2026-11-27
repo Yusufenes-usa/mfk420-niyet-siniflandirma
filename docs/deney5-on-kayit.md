@@ -361,6 +361,40 @@ Katmanlı (sınıf × zorluk) **%70 / %15 / %15**, tohum 42.
 
 Mühürlü test bölmesi **bir kez** çalıştırılır.
 
+### 7.1.1 Bölme birimi GRUPTUR — ön kayıtta belirtilmemişti
+
+Bu ön kayıt bölmenin **birimini** belirtmemişti. Korpus üretildikten sonra
+(Adım 5), herhangi bir model koşusundan önce şu sorun görüldü:
+
+Korpus 140 grup × 5 öğeden oluşur — her grup bir tohum ve ondan türetilmiş
+dört varyant. Varyantlar tohumun yakın yeniden ifadesidir. Rastgele **öğe
+bazlı** bölmede aynı tohumun bir varyantı eğitime, bir başkası teste düşerdi.
+O durumda sınıflandırıcı, test öğesinin yakın bir yeniden ifadesini eğitimde
+görmüş olur; ölçülen başarım genellemeyi değil ezberlemeyi yansıtır. Bu bir
+**sızıntıdır** ve yöntem karşılaştırmasını geçersiz kılar.
+
+Bu nedenle bölme birimi öğe değil **gruptur**: bir tohumun beş öğesi her zaman
+aynı bölmeye gider. Sayılar tam oturmaktadır:
+
+| | Grup | Öğe | Sınıf başına tohum |
+|---|---|---|---|
+| Eğitim | 98 | 490 | 14 |
+| Doğrulama | 21 | 105 | 3 |
+| Test | 21 | 105 | 3 |
+| **Toplam** | **140** | **700** | **20** |
+
+Katmanlama iki yönlüdür: her sınıfın 20 tohumu kendi hedef zorluğuna göre
+üçe ayrılır (7 kolay / 7 orta / 6 zor) ve her bandan ayrı çekilir —
+kolay 5/1/1, orta 5/1/1, zor 4/1/1.
+
+Sonuç (`scripts/deney5_bol.py`, tohum 42): her sınıfta tam 70/15/15 öğe;
+mekanik `zor` payı eğitimde %34,9, doğrulamada %34,3, testte %36,2; 140
+grubun tamamı tek bölmede.
+
+Bu bir **sapma değil**, ön kaydın belirtmediği bir noktanın sıkı yönde
+doldurulmasıdır ve hiçbir model koşusundan **önce** yapılmıştır. Gerekçe
+`docs/deney5-sonuclari.md` içine aynen alınacaktır.
+
 ### 7.2 Karşılaştırılacak yöntemler ve sabitlenmiş hiperparametreler
 
 | # | Yöntem | Hiperparametreler (şimdi sabitlendi) |
@@ -497,12 +531,12 @@ hiperparametreler (§7.2), karar tablosu (§8).
 | 1 | Zorluk cetveli ve kalibrasyonu | `scripts/zorluk_puanla.py` | ✅ tamam |
 | 2 | Bu ön kaydın commit'i | — | ✅ tamam |
 | 3 | Tohum mesajların yazımı (140) | `tests/deney5/tohum.tsv` | ✅ tamam |
-| 4 | Üretim isteminin kaydı | `tests/deney5/uretim-istemi.md` | ⬜ |
-| 5 | Genişletme (700) | `tests/deney5/ham-700.tsv` | ⬜ |
-| 6 | Ayıklama ve kota denetimi | `tests/deney5/korpus-700.tsv` | ⬜ |
+| 4 | Üretim isteminin kaydı | `tests/deney5/uretim-istemi.md` | ✅ tamam |
+| 5 | Genişletme (700) | `tests/deney5/korpus-700.tsv` | ✅ tamam |
+| 6 | Ayıklama ve kota denetimi (11/11 denetim) | `tests/deney5/korpus-700.tsv` | ✅ tamam |
 | 7 | Etiket doğrulaması (105 olay, 2 değerlendirici) | `tests/deney5/dogrulama/` | ⬜ |
 | 8 | Zorluk doğrulaması (60 olay, 1 değerlendirici) | `tests/deney5/dogrulama/` | ⬜ |
-| 9 | Katmanlı bölme | `tests/deney5/bolme.json` | ⬜ |
+| 9 | Katmanlı bölme (grup bazlı, §7.1.1) | `tests/deney5/bolme.json` | ✅ tamam |
 | 10 | Klasik yöntem koşuları | `tests/deney5/ml-sonuclar.json` | ⬜ |
 | 11 | Dil modeli koşusu | `tests/deney5/model-tahminler.tsv` | ⬜ |
 | 12 | Metrik hesabı | `tests/deney5/sonuclar.json` | ⬜ |
