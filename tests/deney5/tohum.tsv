@@ -19,123 +19,123 @@ D5T-117	randevu_talebi	zor	Egitmenle birebir calismak istiyor	kucuk harfle basla
 D5T-118	randevu_talebi	zor	Program bilgisi alip ayni mesajda yer de istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	grup ders saatlerini ogrenebilir miyim bide yarin aksama yer ayirtalim
 D5T-119	randevu_talebi	zor	Aksam gec saatleri soruyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	gunduz seansi istemiyorum aksam sekizden sonra yer varmi
 D5T-120	randevu_talebi	zor	Cift olarak gelmek istiyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	esimle beraber gelecegiz o gun benimkinin aynisi seans acabilir misiniz?
-D5T-201	randevu_iptal	kolay	Bugunku seansini iptal ediyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-202	randevu_iptal	kolay	Hastalandigi icin gelemiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-203	randevu_iptal	kolay	Sehir disina cikiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-204	randevu_iptal	kolay	Haftanin tamamini iptal ediyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-205	randevu_iptal	kolay	Saatini one veya geriye almak istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-206	randevu_iptal	kolay	Bir gunu baska gune kaydirmak istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-207	randevu_iptal	kolay	Tatile gidiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-208	randevu_iptal	orta	Isi cikti, baska gune almak istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-209	randevu_iptal	orta	Sinav donemi, ara vermek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-210	randevu_iptal	orta	Cocugu hastalandi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-211	randevu_iptal	orta	Arac sorunu yasiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-212	randevu_iptal	orta	Belirsiz sureli ara vermek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-213	randevu_iptal	orta	Kac saat once iptal gerektigini sorarak iptal ediyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-214	randevu_iptal	orta	Tekrarlayan randevularindan birini iptal ediyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-215	randevu_iptal	zor	Son dakika iptal	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-216	randevu_iptal	zor	Gelmeyecegini kisaca bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-217	randevu_iptal	zor	Hava kosullari nedeniyle gelemiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-218	randevu_iptal	zor	Iptal edip ayni mesajda yeni gun istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-219	randevu_iptal	zor	Bu haftayi dondurmak istiyor (iptal sinirinda)	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-220	randevu_iptal	zor	Egitmen degisikligi isteyip seansi erteliyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
-D5T-301	uyelik_sorgu	kolay	Uyeliginin ne zaman bittigini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-302	uyelik_sorgu	kolay	Kac seans kaldigini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-303	uyelik_sorgu	kolay	Paket turlerini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-304	uyelik_sorgu	kolay	Online uyelik var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-305	uyelik_sorgu	kolay	Ogrenci uyeligi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-306	uyelik_sorgu	kolay	Aile uyeligi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-307	uyelik_sorgu	kolay	Uyelik kac ay gecerli	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-308	uyelik_sorgu	orta	Giriste sorun yasadi, uyeligi aktif mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-309	uyelik_sorgu	orta	Dondurma islemi nasil yapilir	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-310	uyelik_sorgu	orta	Yenilemeden once bilgi istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-311	uyelik_sorgu	orta	Hangi paketi aldigini hatirlamiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-312	uyelik_sorgu	orta	Uyeligi icinde neler dahil	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-313	uyelik_sorgu	orta	Baska subede kullanilabilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-314	uyelik_sorgu	orta	Askiya alma suresi ne kadar	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-315	uyelik_sorgu	zor	Kalan suresini kisaca soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-316	uyelik_sorgu	zor	Yenilemeyecegini bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-317	uyelik_sorgu	zor	Dondurdugu uyeligini tekrar acmak istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-318	uyelik_sorgu	zor	Uyelik durumu ve fiyati ayni mesajda soruyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-319	uyelik_sorgu	zor	Uyeligini arkadasina devredebilir mi	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-320	uyelik_sorgu	zor	Uyelik sozlesmesini istiyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
-D5T-401	fiyat_sorgu	kolay	Aylik ucreti soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-402	fiyat_sorgu	kolay	Yillik paketin fiyatini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-403	fiyat_sorgu	kolay	Seans basi ucreti soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-404	fiyat_sorgu	kolay	Birebir ders ucretini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-405	fiyat_sorgu	kolay	Grup dersi ucretini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-406	fiyat_sorgu	kolay	Kayit ucreti var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-407	fiyat_sorgu	kolay	Fiyat listesi istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-408	fiyat_sorgu	orta	Butcesi kisitli, en uygun secenegi ariyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-409	fiyat_sorgu	orta	Iki kisi kaydolursa indirim olur mu	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-410	fiyat_sorgu	orta	Kurumsal anlasma soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-411	fiyat_sorgu	orta	Zam olup olmadigini soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-412	fiyat_sorgu	orta	Uzun donemde indirim olur mu	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-413	fiyat_sorgu	orta	Eski fiyattan devam edebilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-414	fiyat_sorgu	orta	Kampanya soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-415	fiyat_sorgu	zor	Kisaca pahali olup olmadigini soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-416	fiyat_sorgu	zor	Ogrenci indirimi soruyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-417	fiyat_sorgu	zor	Belirli bir dersin ayri ucreti var mi	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-418	fiyat_sorgu	zor	Fiyat ve program bilgisini ayni mesajda istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-419	fiyat_sorgu	zor	Egitmen esliginde ek ucret var mi	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-420	fiyat_sorgu	zor	Bir hizmeti istemedigini belirtip fiyat soruyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
-D5T-501	program_bilgi	kolay	Hangi gunler acik oldugunu soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-502	program_bilgi	kolay	Kaca kadar acik oldugunu soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-503	program_bilgi	kolay	Sabah dersi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-504	program_bilgi	kolay	Hangi dersler mevcut	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-505	program_bilgi	kolay	Belirli bir ders var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-506	program_bilgi	kolay	Hafta sonu acik mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-507	program_bilgi	kolay	Ders suresi ne kadar	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-508	program_bilgi	orta	En sakin saat hangisi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-509	program_bilgi	orta	Grup dersleri dolu mu geciyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-510	program_bilgi	orta	Yeni baslayanlar icin uygun ders hangisi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-511	program_bilgi	orta	Haftada kac kez onerilir	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-512	program_bilgi	orta	Seviye gruplari var mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-513	program_bilgi	orta	Tatilde acik mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-514	program_bilgi	orta	Belirli ekipman hangi saatlerde musait	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-515	program_bilgi	zor	Calisma saatlerini kisaca soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-516	program_bilgi	zor	Cocuklar icin program var mi	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-517	program_bilgi	zor	Egitmenler kim	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-518	program_bilgi	zor	Program ve ucret bilgisini ayni mesajda istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-519	program_bilgi	zor	Ders icerigini soruyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-520	program_bilgi	zor	Belirli bir hizmeti istemedigini belirtip program soruyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
-D5T-601	odeme	kolay	Kredi karti geciyor mu	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-602	odeme	kolay	Taksit var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-603	odeme	kolay	Havale veya EFT bilgisi istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-604	odeme	kolay	Fatura istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-605	odeme	kolay	Nakit odeme yapabilir mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-606	odeme	kolay	Odeme linki istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-607	odeme	kolay	Banka karti gecer mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-608	odeme	orta	Odeme yapip yapmadigini kontrol ettirmek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-609	odeme	orta	Iade politikasini soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-610	odeme	orta	Eksik odeme uyarisi aldi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-611	odeme	orta	Odemeyi geciktirecegini bildiriyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-612	odeme	orta	Kalan borcunu soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-613	odeme	orta	Cift cekim olmus	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-614	odeme	orta	Odeme planini degistirmek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-615	odeme	zor	Kisaca odeme bilgisi istiyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-616	odeme	zor	Dekont gonderdigini bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-617	odeme	zor	Otomatik odeme talimati vermek istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-618	odeme	zor	Odeme ve uyelik durumunu ayni mesajda soruyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-619	odeme	zor	Kurumsal fatura istiyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-620	odeme	zor	Bir odeme yontemini istemedigini belirtip alternatif soruyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
-D5T-701	diger	kolay	Dus imkani var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-702	diger	kolay	Dolap var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-703	diger	kolay	Otopark var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-704	diger	kolay	Konum istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-705	diger	kolay	Havlu veriliyor mu	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-706	diger	kolay	Sauna var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-707	diger	kolay	Engelli erisimi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-708	diger	orta	Kayip esyasini soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-709	diger	orta	Is basvurusu yapmak istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-710	diger	orta	Temizlik sikayeti	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-711	diger	orta	Kalabalik sikayeti	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-712	diger	orta	Kapinin kilitli olmasindan sikayet	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-713	diger	orta	Misafir getirebilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-714	diger	orta	Cocuk bakim alani var mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-715	diger	zor	Yalnizca selamlama	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-716	diger	zor	Wifi sifresini soruyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-717	diger	zor	Su veya bufe var mi	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-718	diger	zor	Sikayet edip ayni mesajda cozum talep ediyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-719	diger	zor	Alakasiz veya yanlis numara	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-720	diger	zor	Ders iptallerinden sikayet	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
+D5T-201	randevu_iptal	kolay	Bugunku seansini iptal ediyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Bugün saat 17:00'deki PT seansımı iptal etmek istiyorum.
+D5T-202	randevu_iptal	kolay	Hastalandigi icin gelemiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Grip olduğum için yarınki antrenman randevumu iptal edebilir misiniz?
+D5T-203	randevu_iptal	kolay	Sehir disina cikiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	İş seyahatiyle şehir dışına çıkacağım için cuma günkü dersimi iptal ediyorum.
+D5T-204	randevu_iptal	kolay	Haftanin tamamini iptal ediyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Bu haftaki tüm antrenman randevularımı iptal etmenizi rica ediyorum.
+D5T-205	randevu_iptal	kolay	Saatini one veya geriye almak istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Yarınki seansımın saatini 16:00 yerine 18:30'a alabilir miyiz?
+D5T-206	randevu_iptal	kolay	Bir gunu baska gune kaydirmak istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Çarşamba günkü birebir dersimi perşembe gününe kaydırmak istiyorum.
+D5T-207	randevu_iptal	kolay	Tatile gidiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Haftaya tatile gideceğim için salı günkü randevumu iptal edebilir miyiz?
+D5T-208	randevu_iptal	orta	Isi cikti, baska gune almak istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Bugün ofiste acil bir toplantım çıktı, Mert hocayla olan çalışmamızı hafta sonuna sarktırsak olur mu?
+D5T-209	randevu_iptal	orta	Sinav donemi, ara vermek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Önümüzdeki iki hafta finallerim başlıyor ve kütüphaneden çıkamayacağım gibi görünüyor.
+D5T-210	randevu_iptal	orta	Cocugu hastalandi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Oğlum gece ateşlendiği için bugün evden çıkıp salona gelmem mümkün değil.
+D5T-211	randevu_iptal	orta	Arac sorunu yasiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Arabam yolda arıza yaptı, çekici bekliyorum ve yetişme şansım kalmadı.
+D5T-212	randevu_iptal	orta	Belirsiz sureli ara vermek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Yoğun bir proje dönemine girdim, işlerim hafifleyene kadar programıma bir süre ara vereceğim.
+D5T-213	randevu_iptal	orta	Kac saat once iptal gerektigini sorarak iptal ediyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Ders hakkım yanmasın diye en geç kaç saat önceden haber vermem gerekiyordu, bugün gelemeyeceğim çünkü.
+D5T-214	randevu_iptal	orta	Tekrarlayan randevularindan birini iptal ediyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Her pazartesi sabit olan akşam dersime sadece bu hafta katılamayacağım.
+D5T-215	randevu_iptal	zor	Son dakika iptal	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	bugün gelemiyorum iptal
+D5T-216	randevu_iptal	zor	Gelmeyecegini kisaca bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	aksamki derse yetisemiycem iptl edelim
+D5T-217	randevu_iptal	zor	Hava kosullari nedeniyle gelemiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	kar yagisi yuzunden yollar kapandi bugun salona ulasamiyorum
+D5T-218	randevu_iptal	zor	Iptal edip ayni mesajda yeni gun istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	bugunku seansi iptal edelim bir de cumaya yeni yer yazalim
+D5T-219	randevu_iptal	zor	Bu haftayi dondurmak istiyor (iptal sinirinda)	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	bu hafta ders yapmak istemiyorum haklarim yanmazsa haftaya devam edelim
+D5T-220	randevu_iptal	zor	Egitmen degisikligi isteyip seansi erteliyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	benimki yerine baska hocayla devam edelim o gun gelemiyorum haftaya alalim
+D5T-301	uyelik_sorgu	kolay	Uyeliginin ne zaman bittigini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Mevcut salon üyeliğimin bitiş tarihini öğrenebilir miyim?
+D5T-302	uyelik_sorgu	kolay	Kac seans kaldigini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	PT paketimde kaç ders hakkım kaldığını kontrol edebilir misiniz?
+D5T-303	uyelik_sorgu	kolay	Paket turlerini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?
+D5T-304	uyelik_sorgu	kolay	Online uyelik var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Eğitmenlerle uzaktan takip içeren online üyelik paketiniz var mı?
+D5T-305	uyelik_sorgu	kolay	Ogrenci uyeligi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Üniversite öğrencileri için özel bir üyelik seçeneğiniz mevcut mu?
+D5T-306	uyelik_sorgu	kolay	Aile uyeligi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Eşler veya aile bireyleri için ortak üyelik paketiniz var mı?
+D5T-307	uyelik_sorgu	kolay	Uyelik kac ay gecerli	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Aldığımız 12 derslik özel antrenman paketi kaç ay geçerli oluyor?
+D5T-308	uyelik_sorgu	orta	Giriste sorun yasadi, uyeligi aktif mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Az önce turnikeden QR kod okuturken sistem hata verdi ve geçiş yapamadım.
+D5T-309	uyelik_sorgu	orta	Dondurma islemi nasil yapilir	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Yazın bir ay memlekete gideceğim için süremi boşa harcamamak adına ne yapmam gerekiyor?
+D5T-310	uyelik_sorgu	orta	Yenilemeden once bilgi istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Dönemim bitmek üzere, devam etmeden önce yeni dönem şartlarında bir değişiklik var mı merak ettim.
+D5T-311	uyelik_sorgu	orta	Hangi paketi aldigini hatirlamiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Geçen ay kayıt olurken sadece fitness mı yoksa grup dersleri dahil olanı mı seçmiştim emin olamadım.
+D5T-312	uyelik_sorgu	orta	Uyeligi icinde neler dahil	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Standart salon kaydımla birlikte reformer veya spinning derslerine de ekstra bir işlem yapmadan girebiliyor muyum?
+D5T-313	uyelik_sorgu	orta	Baska subede kullanilabilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	İş yerim Kadıköy'e taşındı, buradaki kaydımla oradaki şubenizdeki eğitmenlerle de çalışabilir miyim?
+D5T-314	uyelik_sorgu	orta	Askiya alma suresi ne kadar	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Ameliyat sonrası doktorum en az kırk beş gün spor yapma dedi, bu süreyi kurtarabilir miyiz?
+D5T-315	uyelik_sorgu	zor	Kalan suresini kisaca soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	kaç günüm kaldı
+D5T-316	uyelik_sorgu	zor	Yenilemeyecegini bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	donem bitince uyeligi yenilemiycem bilgniz olsun
+D5T-317	uyelik_sorgu	zor	Dondurdugu uyeligini tekrar acmak istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim
+D5T-318	uyelik_sorgu	zor	Uyelik durumu ve fiyati ayni mesajda soruyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	kalan seans sayima bakabilir misiniz bir de yeni pt paketleri ne kadar
+D5T-319	uyelik_sorgu	zor	Uyeligini arkadasina devredebilir mi	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	ben artik devam etmek istemiyorum kalan haklarimi arkadasima devredebilir miyiz
+D5T-320	uyelik_sorgu	zor	Uyelik sozlesmesini istiyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	benimkinin kopyasini kayboldu o gun imzaladigimiz evragin aynisini atabilir misiniz
+D5T-401	fiyat_sorgu	kolay	Aylik ucreti soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Aylık spor salonu üyelik ücretiniz ne kadar?
+D5T-402	fiyat_sorgu	kolay	Yillik paketin fiyatini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Yıllık full üyelik paketinizin fiyatını öğrenebilir miyim?
+D5T-403	fiyat_sorgu	kolay	Seans basi ucreti soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Tek seanslık salon giriş veya ders ücretiniz ne kadar?
+D5T-404	fiyat_sorgu	kolay	Birebir ders ucretini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Eğitmen eşliğinde birebir özel ders ücretleriniz nedir?
+D5T-405	fiyat_sorgu	kolay	Grup dersi ucretini soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Aylık grup dersleri paketinin fiyat bilgisini paylaşabilir misiniz?
+D5T-406	fiyat_sorgu	kolay	Kayit ucreti var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	İlk girişte kart veya dosya kayıt ücreti alıyor musunuz?
+D5T-407	fiyat_sorgu	kolay	Fiyat listesi istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Güncel üyelik ve PT fiyat listenizi gönderebilir misiniz?
+D5T-408	fiyat_sorgu	orta	Butcesi kisitli, en uygun secenegi ariyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Bu aralar bütçemi çok zorlayamıyorum, sadece hafta içi gündüzleri gelebileceğim ekonomik bir alternatifiniz var mı?
+D5T-409	fiyat_sorgu	orta	Iki kisi kaydolursa indirim olur mu	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Kız arkadaşımla aynı anda kayıt yaptırırsak ikimize özel bir avantaj sağlanıyor mu?
+D5T-410	fiyat_sorgu	orta	Kurumsal anlasma soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Çalıştığım şirketle salonunuz arasında personel indirimi protokolü bulunup bulunmadığını merak ediyorum.
+D5T-411	fiyat_sorgu	orta	Zam olup olmadigini soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Yılbaşından önce konuştuğumuz rakamlar hala geçerli mi yoksa tarifeleriniz güncellendi mi?
+D5T-412	fiyat_sorgu	orta	Uzun donemde indirim olur mu	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Tek seferde 30 derslik PT paketi alırsam birim maliyetimde bir avantaj yakalayabilir miyim?
+D5T-413	fiyat_sorgu	orta	Eski fiyattan devam edebilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Geçen dönem kayıt olduğum tarifeden yenileme yapma şansım var mıdır?
+D5T-414	fiyat_sorgu	orta	Kampanya soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Bu aya özel başlangıç fırsatları veya yeni üye promosyonları mevcut mu?
+D5T-415	fiyat_sorgu	zor	Kisaca pahali olup olmadigini soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	aylık ne kadar
+D5T-416	fiyat_sorgu	zor	Ogrenci indirimi soruyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	ogrenci indirmi yapiyor musunz
+D5T-417	fiyat_sorgu	zor	Belirli bir dersin ayri ucreti var mi	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	kick boks dersleri standart pakete dahil mi yoksa ekstra mi
+D5T-418	fiyat_sorgu	zor	Fiyat ve program bilgisini ayni mesajda istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	ozel ders fiyatlarini ogrenebilir miyim bide hangi hocalar musait
+D5T-419	fiyat_sorgu	zor	Egitmen esliginde ek ucret var mi	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	tek basima calismak istemiyorum hoca esliginde olursa ekstra ucret cikar mi
+D5T-420	fiyat_sorgu	zor	Bir hizmeti istemedigini belirtip fiyat soruyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	grup dersi istemiyorum benimki sadece birebir olsun o sekilde ne kadar tutar
+D5T-501	program_bilgi	kolay	Hangi gunler acik oldugunu soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Spor salonunuz haftanın hangi günleri hizmet veriyor?
+D5T-502	program_bilgi	kolay	Kaca kadar acik oldugunu soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Akşamları saat kaça kadar açık kalıyorsunuz?
+D5T-503	program_bilgi	kolay	Sabah dersi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	İş öncesi sabah 08:00'de grup dersiniz var mı?
+D5T-504	program_bilgi	kolay	Hangi dersler mevcut	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Stüdyonuzda hangi branşlarda grup dersleri düzenleniyor?
+D5T-505	program_bilgi	kolay	Belirli bir ders var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Haftalık programınızda zumba veya yoga dersi bulunuyor mu?
+D5T-506	program_bilgi	kolay	Hafta sonu acik mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Pazar günleri salonunuz ve eğitmenleriniz açık oluyor mu?
+D5T-507	program_bilgi	kolay	Ders suresi ne kadar	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Eğitmenlerle yapılan birebir antrenman seansları kaç dakika sürüyor?
+D5T-508	program_bilgi	orta	En sakin saat hangisi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Kalabalık ortamlarda çalışmayı pek sevmiyorum, salonun en tenha olduğu zaman dilimini tercih ederim.
+D5T-509	program_bilgi	orta	Grup dersleri dolu mu geciyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Akşam saatlerindeki stüdyo derslerinde kontenjanlar hemen doluyor mu, yer bulmak zor oluyor mu?
+D5T-510	program_bilgi	orta	Yeni baslayanlar icin uygun ders hangisi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Hayatında daha önce hiç düzenli spor yapmamış biri olarak kondisyonumu zorlamayacak bir başlangıç arıyorum.
+D5T-511	program_bilgi	orta	Haftada kac kez onerilir	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Sağlıklı kilo vermek ve sıkılaşmak için hocalarınız genelde nasıl bir haftalık sıklık tavsiye ediyor?
+D5T-512	program_bilgi	orta	Seviye gruplari var mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	İleri seviye sporcularla yeni başlayanlar aynı grup dersine mi giriyor yoksa ayrılıyor mu?
+D5T-513	program_bilgi	orta	Tatilde acik mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Önümüzdeki resmi tatil gününde antrenman düzenim bozulsun istemiyorum.
+D5T-514	program_bilgi	orta	Belirli ekipman hangi saatlerde musait	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Kardiyo ve serbest ağırlık alanlarının sıra beklemeden kullanılabildiği vakitler hangileri?
+D5T-515	program_bilgi	zor	Calisma saatlerini kisaca soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	kaça kadar açıksınız
+D5T-516	program_bilgi	zor	Cocuklar icin program var mi	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	cocuklar icin jimnastik dersi varmi yas siniri kactr
+D5T-517	program_bilgi	zor	Egitmenler kim	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	salonda hangi hocalar calisiyor uzmanlik alanlari neler
+D5T-518	program_bilgi	zor	Program ve ucret bilgisini ayni mesajda istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	haftalik ders cizelgesini atabilir misiniz bir de aylik aidat ne kadar
+D5T-519	program_bilgi	zor	Ders icerigini soruyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	agirlik kaldirmak istemiyorum crossfit derslerinde tam olarak neler yapiliyor
+D5T-520	program_bilgi	zor	Belirli bir hizmeti istemedigini belirtip program soruyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	cardio istemiyorum benimki sadece fonksiyonel antrenman olsun o gun hangi saatler uygun
+D5T-601	odeme	kolay	Kredi karti geciyor mu	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Salonunuzda kredi kartı ile ödeme yapabiliyor muyuz?
+D5T-602	odeme	kolay	Taksit var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Yıllık üyeliklerde kredi kartına taksit imkanınız var mı?
+D5T-603	odeme	kolay	Havale veya EFT bilgisi istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Havale veya EFT ile ödeme yapmak için IBAN bilgilerinizi paylaşır mısınız?
+D5T-604	odeme	kolay	Fatura istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Yaptığım PT paketi ödemesinin faturasını mail olarak alabilir miyim?
+D5T-605	odeme	kolay	Nakit odeme yapabilir mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Kayıt ücretini salona geldiğimde nakit olarak ödeyebilir miyim?
+D5T-606	odeme	kolay	Odeme linki istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Uzaktan kartla ödeme yapabilmem için ödeme linki gönderebilir misiniz?
+D5T-607	odeme	kolay	Banka karti gecer mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Pos cihazınızda banka kartı ile tek çekim geçerli mi?
+D5T-608	odeme	orta	Odeme yapip yapmadigini kontrol ettirmek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Dün akşam mobil bankacılıktan transfer yapmıştım ama hesaba düşüp düşmediğinden emin olamadım.
+D5T-609	odeme	orta	Iade politikasini soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Tayinim çıkarsa kullanmadığım seansların bakiyesi konusunda nasıl bir prosedür uygulanıyor?
+D5T-610	odeme	orta	Eksik odeme uyarisi aldi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Sistemden bakiyenizde açık görünüyor diye bir bildirim geldi ama ben tüm tutarı yatırmıştım.
+D5T-611	odeme	orta	Odemeyi geciktirecegini bildiriyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Maaşım ayın beşinde yatacağı için bu ayki taksitimi birkaç gün gecikmeli yatırabileceğim.
+D5T-612	odeme	orta	Kalan borcunu soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Başlangıçta kapora vermiştim, paketimi tamamlamak için içeride ne kadar bakiyem kaldı?
+D5T-613	odeme	orta	Cift cekim olmus	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Kart ekstremi kontrol ederken aynı tutarın iki kere provizyona düştüğünü fark ettim.
+D5T-614	odeme	orta	Odeme planini degistirmek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Başta iki parça halinde anlaşmıştık ama kalanını şimdi tek seferde kapatmak istiyorum.
+D5T-615	odeme	zor	Kisaca odeme bilgisi istiyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	iban alabilir miyim
+D5T-616	odeme	zor	Dekont gonderdigini bildiriyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	odeme dekontnu gonderdm kontrol edermisnz
+D5T-617	odeme	zor	Otomatik odeme talimati vermek istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	her ay kartimdan otomatik cekilsin istiyorum nasil tanimlariz
+D5T-618	odeme	zor	Odeme ve uyelik durumunu ayni mesajda soruyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	son taksitim hesaba gecti mi bide uyeligim aktif gorunuyor mu
+D5T-619	odeme	zor	Kurumsal fatura istiyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	bireysel fis istemiyorum sirket vergi numaramiza kesebilir misiniz
+D5T-620	odeme	zor	Bir odeme yontemini istemedigini belirtip alternatif soruyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	nakit getirmek istemiyorum benimki gecen seferkinin aynisi linkten olsun
+D5T-701	diger	kolay	Dus imkani var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Soyunma odalarınızda antrenman sonrası duş alma imkanı var mı?
+D5T-702	diger	kolay	Dolap var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Eşyalarımızı koyabileceğimiz kilitli soyunma dolaplarınız mevcut mu?
+D5T-703	diger	kolay	Otopark var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Salonunuza gelen üyeler için ücretsiz otopark alanınız var mı?
+D5T-704	diger	kolay	Konum istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Spor salonunuzun açık adresini ve konumunu paylaşabilir misiniz?
+D5T-705	diger	kolay	Havlu veriliyor mu	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Girişte üyelere temiz antrenman ve duş havlusu veriliyor mu?
+D5T-706	diger	kolay	Sauna var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Tesisinizde sauna veya buhar odası bulunuyor mu?
+D5T-707	diger	kolay	Engelli erisimi var mi	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Binanızda tekerlekli sandalye erişimine uygun asansör mevcut mu?
+D5T-708	diger	orta	Kayip esyasini soruyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Dün akşam soyunma odasındaki bankın üzerinde siyah kulaklık kutumu unutmuşum.
+D5T-709	diger	orta	Is basvurusu yapmak istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Beden eğitimi mezunuyum ve pilates sertifikam var, ekibinize katılmak için özgeçmişimi nereye iletebilirim?
+D5T-710	diger	orta	Temizlik sikayeti	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Bugün stüdyodaki matların üzerinde ter lekeleri vardı ve havalandırma pek çalışmıyordu.
+D5T-711	diger	orta	Kalabalik sikayeti	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Akşam yedi civarı salonda adım atacak yer kalmıyor, hiçbir alete sıramız gelmiyor.
+D5T-712	diger	orta	Kapinin kilitli olmasindan sikayet	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Sabah dersine geldim ama dış kapı hala kapalı olduğu için dışarıda bekliyorum.
+D5T-713	diger	orta	Misafir getirebilir mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Şehir dışından kuzenim geldi, bugün benimle birlikte içeri girip salonu gezebilir mi?
+D5T-714	diger	orta	Cocuk bakim alani var mi	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Ben ders yaparken beş yaşındaki kızımın güvenle vakit geçirebileceği bir oyun köşeniz var mı?
+D5T-715	diger	zor	Yalnizca selamlama	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	selam kolay gelsin
+D5T-716	diger	zor	Wifi sifresini soruyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	salondaki wifinin sifresini yazarmisnz
+D5T-717	diger	zor	Su veya bufe var mi	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	antrenman sonrasi protein bar veya kahve alabilecegimiz bir yer varmi
+D5T-718	diger	zor	Sikayet edip ayni mesajda cozum talep ediyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	soyunma odasi cok havasiz kalmis bide klimalari acabilir misiniz
+D5T-719	diger	zor	Alakasiz veya yanlis numara	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	yanlis yazdim spor salonu degil dis klinigi ariyordum kusura bakmayin
+D5T-720	diger	zor	Ders iptallerinden sikayet	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	gecen hafta hoca gelmedi benimki yine bosa gitti o gun yasadigimiz sorunun aynisi tekrarlandi

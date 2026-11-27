@@ -114,6 +114,32 @@ Sınıf başına hedef:
 Sapma toleransı: her hücrede ±3 olay. Bu toleransın aşıldığı hücre, §10 sapma
 kaydına yazılır.
 
+**Kotanın kapsamı.** Bu kota **700 olaylık korpus** için geçerlidir, 140
+tohum için değil. Tohumların görevi her sınıfta üç bandı da temsil etmektir;
+kota ayıklama adımında (§5.3) sağlanır. Tohum kümesinde mekanik bant dağılımı
+92 standart / 48 zor olup her sınıfta en az 6 zor olay bulunmaktadır, yani
+temsil şartı karşılanmıştır.
+
+### 3.3.1 Uzunluk profili — ayıklamada bağlayıcı
+
+Tohum kümesi ölçüldüğünde mesaj uzunluğunun ön çalışma korpusundan belirgin
+biçimde saptığı görülmüştür:
+
+| Küme | Ortalama | Ortanca | kolay | orta | zor |
+|---|---|---|---|---|---|
+| Ön çalışma (281) | 5,1 sözcük | 5 | 4,7 | 6,7 | 3,8 |
+| Tohum (140) | 9,5 sözcük | 10 | 8,2 | 12,2 | 7,9 |
+
+Ön çalışma korpusu gerçek işletme trafiğinin eldeki en iyi vekilidir ve
+müşteri mesajları tipik olarak kısadır. Uzun mesaj daha fazla sinyal taşır,
+dolayısıyla sınıflandırmayı kolaylaştırır; 700 olaylık korpus tohumların
+uzunluk profilini devralırsa ölçülen başarım gerçek trafiğe göre şişer.
+
+Bu nedenle genişletme adımında (§5.2) uzunluk hedefi **bağlayıcıdır**:
+korpus ortalaması **6,5 sözcüğü aşmayacak** ve her sınıfta 3 sözcük veya
+daha kısa en az 10 olay bulunacaktır. Hedef, tohumları kısaltmakla değil,
+genişletmede kısa varyantlar üretmekle sağlanır.
+
 ### 3.4 Varyasyon eksenleri
 
 Üretimde tek eksende çeşitlilik üretmek yasaktır. Her sınıfta aşağıdaki beş
@@ -253,6 +279,19 @@ eksende dağıtılır. Danışman bu desteğe açıkça izin vermiştir.
 
 Üretimde kullanılacak model ve istem metni `tests/deney5/uretim-istemi.md`
 dosyasına kaydedilir ve sonradan değiştirilmez.
+
+**Genişletmenin iki bağlayıcı hedefi.**
+
+1. **Uzunluk** — §3.3.1'deki profil: korpus ortalaması ≤ 6,5 sözcük, her
+   sınıfta ≥ 10 adet 3 sözcük veya kısa olay.
+2. **Sınıf arası karıştırılabilirlik** — Tohum kümesinde sınıf arası karakter
+   3-gram kosinüs benzerliği 0,60'ı aşan **hiçbir çift yoktur**. Ön çalışma
+   korpusunda ise böyle çiftler mevcuttur ("ne kadar" / "ne kadar kaldi bana",
+   0,694). Sınıfların sözcük düzeyinde tamamen ayrışması sınıflandırmayı
+   kolaylaştırır ve yöntemler arasındaki farkı gizler; Deney 5'in amacı tam
+   olarak o farkı ölçmektir. Genişletmede her sınıf çifti için en az bir
+   karıştırılabilir olay üretilecektir. Bu olaylar §5.3'te **silinmez**
+   (yakın-tekrar temizliği yalnızca sınıf içinde uygulanır).
 
 Çıktı: `tests/deney5/ham-700.tsv`
 
@@ -416,6 +455,25 @@ Sonuç ne olursa olsun aşağıdaki cümleler kurulmayacaktır:
    bunu kısmen dengeler; üslup çeşitliliği gerçek trafiğin altındadır.
 6. **Zorluk kolay/orta ayrımı yargıya dayanır.** §6.2 ile denetlenir, ortadan
    kaldırılmaz.
+7. **O5 ölçütünün kelime listesi kalibre edilmemiştir.** Tohum yazımı
+   sırasında ölçüldü: O5 listesindeki 17 terimden **dokuzu** (`yoksa`,
+   `degil`, `olmazsa`, `olmasin`, `gerekmiyor`, `istemem`, `istemedim`,
+   `almayacagim`, `yenilemeyecegim`) ön çalışma korpusunda **hiç geçmiyor**,
+   yani listeye sezgiyle konmuş ve hiç doğrulanmamıştır. İki terim zayıf
+   ayırt edicidir (`gelemeyecegim` %33 zor, `yerine` %0). Ayrıca
+   `gelemiyorum`, `gelemeyecegim` ve `gelmeyecegim` temel çizgi desen
+   listesinde de bulunduğundan O5 bu mesajları ikinci kez saymaktadır.
+
+   O5, ön çalışmanın 281 olayında yalnızca 11 kez tetiklendiği için bu zayıflık
+   kalibrasyon sırasında görünmemiştir. Daha uzun ve daha doğal yazılmış
+   mesajlarda `degil`, `yoksa`, `sadece` gibi sıradan Türkçe yapılara denk
+   gelerek fazla tetiklenmektedir: tohum kümesinde 6 mesaj bu nedenle
+   `standart` yerine `zor` bandına düşmüştür.
+
+   **Liste düzeltilmemiştir.** Cetvel §4.5'te dondurulmuştur ve veriye bakıp
+   ikinci kez değiştirmek, ön kaydın engellemek için var olduğu davranıştır.
+   Ölçütün tanım gereği bağlayıcı olmasının sonucu kabul edilmiş, zayıflık
+   burada beyan edilmiştir. Makale metnine aynen alınacaktır.
 
 ---
 
@@ -437,8 +495,8 @@ hiperparametreler (§7.2), karar tablosu (§8).
 | # | Adım | Çıktı | Durum |
 |---|---|---|---|
 | 1 | Zorluk cetveli ve kalibrasyonu | `scripts/zorluk_puanla.py` | ✅ tamam |
-| 2 | Bu ön kaydın commit'i | — | ⬜ |
-| 3 | Tohum mesajların yazımı (140) | `tests/deney5/tohum.tsv` | ⬜ |
+| 2 | Bu ön kaydın commit'i | — | ✅ tamam |
+| 3 | Tohum mesajların yazımı (140) | `tests/deney5/tohum.tsv` | ✅ tamam |
 | 4 | Üretim isteminin kaydı | `tests/deney5/uretim-istemi.md` | ⬜ |
 | 5 | Genişletme (700) | `tests/deney5/ham-700.tsv` | ⬜ |
 | 6 | Ayıklama ve kota denetimi | `tests/deney5/korpus-700.tsv` | ⬜ |
