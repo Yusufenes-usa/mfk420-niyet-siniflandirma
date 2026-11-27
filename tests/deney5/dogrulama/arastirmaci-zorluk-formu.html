@@ -1,0 +1,505 @@
+<title>Deney 5 — Araştırmacı Zorluk Ataması</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Tek sutunlu gorev karti; yapiskan ilerleme basligi; tanim her secenegin uzerinde */
+:root{
+  --bg:#f5f7f1;
+  --yuzey:#ffffff;
+  --yuzey2:#eef1e8;
+  --cizgi:#dde2d4;
+  --metin:#191d15;
+  --soluk:#5d6355;
+  --vurgu:#ccff00;
+  --vurgu-metin:#191d15;
+  --vurgu-kenar:#a8d400;
+  --uyari:#b3471c;
+  --display:"Oswald","Arial Narrow",system-ui,sans-serif;
+  --govde:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d0d0d; --yuzey:#1a1a1a; --yuzey2:#232323; --cizgi:#383838;
+    --metin:#f2f4ef; --soluk:#a3a3a3; --vurgu:#ccff00; --vurgu-metin:#0d0d0d;
+    --vurgu-kenar:#ccff00; --uyari:#ff6b5e; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d0d0d; --yuzey:#1a1a1a; --yuzey2:#232323; --cizgi:#383838;
+  --metin:#f2f4ef; --soluk:#a3a3a3; --vurgu:#ccff00; --vurgu-metin:#0d0d0d;
+  --vurgu-kenar:#ccff00; --uyari:#ff6b5e; color-scheme:dark;
+}
+
+body{background:var(--bg);color:var(--metin);font-family:var(--govde);
+     line-height:1.55;-webkit-text-size-adjust:100%}
+.kabuk{max-width:46rem;margin:0 auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:0 3rem}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:.01em;
+  text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:1.6rem}
+h2{font-size:1.15rem}
+p{margin:0}
+.goz{font-family:var(--display);font-weight:500;font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--soluk)}
+
+/* --- yapiskan baslik --- */
+body::before{content:"";position:fixed;inset:0 0 auto;
+  height:env(safe-area-inset-top, 0px);z-index:10;background:var(--bg)}
+.ust{position:sticky;top:env(safe-area-inset-top, 0px);z-index:9;
+  background:var(--bg);border-bottom:1px solid var(--cizgi);
+  padding-block:.6rem .55rem;display:flex;gap:.75rem;align-items:center}
+.ust .sayac{font-family:var(--display);font-weight:600;font-size:.95rem;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.cubuk{flex:1;min-width:0;height:6px;background:var(--yuzey2);
+  border-radius:99px;overflow:hidden}
+.cubuk i{display:block;height:100%;width:0;background:var(--vurgu);
+  transition:width .25s ease}
+.rozet{font-family:var(--display);font-weight:600;font-size:.7rem;
+  letter-spacing:.1em;text-transform:uppercase;padding:.15rem .5rem;
+  border:1px solid var(--cizgi);border-radius:99px;color:var(--soluk);
+  white-space:nowrap}
+
+/* --- kartlar --- */
+.kart{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;
+  padding:1.1rem;display:flex;flex-direction:column;gap:.85rem}
+.mesaj{background:var(--yuzey2);border-left:3px solid var(--vurgu-kenar);
+  border-radius:0 8px 8px 0;padding:.9rem 1rem;font-size:1.12rem;
+  line-height:1.5;min-width:0;overflow-wrap:break-word}
+
+/* --- secenekler --- */
+.secenekler{display:flex;flex-direction:column;gap:.45rem}
+.sec{display:flex;gap:.7rem;align-items:flex-start;width:100%;text-align:left;
+  background:var(--yuzey);color:var(--metin);border:1px solid var(--cizgi);
+  border-radius:9px;padding:.6rem .75rem;cursor:pointer;font:inherit;
+  transition:background .12s ease,border-color .12s ease}
+.sec:hover{border-color:var(--vurgu-kenar);background:var(--yuzey2)}
+.sec:focus-visible{outline:2px solid var(--vurgu-kenar);outline-offset:2px}
+.sec .tus{font-family:var(--display);font-weight:600;font-size:.8rem;
+  min-width:1.3rem;height:1.3rem;display:grid;place-items:center;
+  border:1px solid var(--cizgi);border-radius:5px;color:var(--soluk);
+  flex:0 0 auto;margin-top:.12rem}
+.sec .ad{font-weight:600;font-size:.95rem;display:block}
+.sec .tanim{color:var(--soluk);font-size:.84rem;display:block;line-height:1.4}
+.sec[aria-pressed="true"]{background:var(--vurgu);border-color:var(--vurgu-kenar);
+  color:var(--vurgu-metin)}
+.sec[aria-pressed="true"] .tanim{color:var(--vurgu-metin);opacity:.78}
+.sec[aria-pressed="true"] .tus{border-color:var(--vurgu-metin);color:var(--vurgu-metin)}
+.sec.dogru{background:var(--vurgu);border-color:var(--vurgu-kenar);color:var(--vurgu-metin)}
+.sec.dogru .tanim{color:var(--vurgu-metin);opacity:.78}
+.sec.dogru .tus{border-color:var(--vurgu-metin);color:var(--vurgu-metin)}
+.sec.yanlis{border-color:var(--uyari)}
+
+/* --- dugmeler --- */
+.dugmeler{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+button.d{font-family:var(--display);font-weight:600;font-size:.88rem;
+  letter-spacing:.04em;text-transform:uppercase;border-radius:8px;
+  padding:.55rem 1.1rem;cursor:pointer;border:1px solid var(--cizgi);
+  background:var(--yuzey);color:var(--metin)}
+button.d:hover{border-color:var(--vurgu-kenar)}
+button.d:focus-visible{outline:2px solid var(--vurgu-kenar);outline-offset:2px}
+button.d.birincil{background:var(--vurgu);border-color:var(--vurgu-kenar);
+  color:var(--vurgu-metin)}
+button.d[disabled]{opacity:.45;cursor:not-allowed}
+button.d.birincil[disabled]{background:var(--yuzey);border-color:var(--cizgi);
+  color:var(--soluk);opacity:1}
+.ipucu{color:var(--soluk);font-size:.8rem}
+
+/* --- giris --- */
+.kurallar{display:flex;flex-direction:column;gap:.5rem;margin:0;padding:0;
+  list-style:none;counter-reset:k}
+.kurallar li{display:flex;gap:.6rem;align-items:flex-start;counter-increment:k}
+.kurallar li::before{content:counter(k);font-family:var(--display);font-weight:600;
+  font-size:.75rem;min-width:1.35rem;height:1.35rem;display:grid;place-items:center;
+  background:var(--vurgu);color:var(--vurgu-metin);border-radius:50%;flex:0 0 auto;
+  margin-top:.1rem}
+.k1{background:var(--yuzey2);border:1px dashed var(--vurgu-kenar);border-radius:9px;
+  padding:.8rem .9rem;font-size:.92rem}
+.tablo{width:100%;border-collapse:collapse;font-size:.88rem}
+.tablo th,.tablo td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--cizgi);
+  vertical-align:top}
+.tablo th{font-family:var(--display);font-weight:600;font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+.tablo td:first-child{font-weight:600;white-space:nowrap}
+.sarmal{overflow-x:auto}
+
+/* --- geri bildirim --- */
+.geribildirim{border-radius:9px;padding:.75rem .85rem;font-size:.9rem;
+  background:var(--yuzey2);border:1px solid var(--cizgi)}
+.geribildirim b{font-family:var(--display);font-weight:600;letter-spacing:.03em}
+
+/* --- bitis --- */
+textarea{width:100%;min-height:14rem;font-family:ui-monospace,"SFMono-Regular",
+  "Cascadia Mono",Menlo,monospace;font-size:.78rem;line-height:1.45;
+  background:var(--yuzey2);color:var(--metin);border:1px solid var(--cizgi);
+  border-radius:9px;padding:.7rem;resize:vertical}
+.ozet{display:flex;gap:1.25rem;flex-wrap:wrap}
+.ozet div{min-width:0}
+.ozet .s{font-family:var(--display);font-weight:600;font-size:1.3rem;
+  font-variant-numeric:tabular-nums;display:block}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="kabuk">
+
+  <!-- ================= GIRIS ================= -->
+  <section id="giris">
+    <div style="padding-block:1.4rem .9rem;display:flex;flex-direction:column;gap:.35rem">
+      <span class="goz">MFK420 · Deney 5</span>
+      <h1>Mesaj zorluğu derecelendirme</h1>
+      <p style="color:var(--soluk)">Mekanik katmanda <b>standart</b> çıkan 455 mesajın <b>kolay / orta</b> ayrımını yapacaksın. Ön kayıt §4.3 ölçütü. Yaklaşık 25 dakika sürüyor; yarıda bırakıp devam edebilirsin.</p>
+    </div>
+
+    <div class="kart">
+      <h2>Önce üç şey</h2>
+      <ul class="kurallar">
+        <li><span><b>Model çıktısına bakmadan yap.</b> Bu atama mesaj metnine bakılarak yapılır; modelin ne tahmin ettiğini görmek kararı kirletir.</span></li>
+        <li><span><b>Sezgine güven, uzun düşünme.</b> Mesaj başına birkaç saniye normal. Süre de ölçülüyor.</span></li>
+        <li><span><b>Yarıda bırakırsan kaldığın yerden devam edersin.</b> Yanıtların tarayıcında saklanıyor; sayfayı kapatsan da kaybolmuyor.</span></li>
+      </ul>
+    </div>
+
+    <div class="kart" style="margin-top:.9rem">
+      <h2>İki seçenek</h2>
+      <div class="sarmal">
+        <table class="tablo">
+          <thead><tr><th>Seçenek</th><th>Ne zaman</th></tr></thead>
+          <tbody id="tanim-tablo"></tbody>
+        </table>
+      </div>
+      <div class="k1">
+        <b>Sorulacak tek soru.</b> Müşterinin ne istediğini anlamak için <i>varsayım yapmam gerekti mi?</i> Gerekmediyse <b>kolay</b>, gerektiyse <b>orta</b>. Mesajın yazım hatası taşıyıp taşımaması, kısa veya uzun olması bu kararı ETKİLEMEZ — yalnızca niyetin doğrudan okunup okunmadığına bak.
+      </div>
+    </div>
+
+    <div class="kart" style="margin-top:.9rem">
+      <h2>Kimsin?</h2>
+      <p style="color:var(--soluk);font-size:.9rem">Bu atama senin referansın; Z1'in bağımsız derecelendirmesi buna karşı ölçülecek.</p>
+      <div class="dugmeler">
+        <button class="d" data-kod="A" id="kod-B">Araştırmacı (A)</button>
+        
+      </div>
+      <div class="dugmeler" style="margin-top:.4rem">
+        <button class="d birincil" id="basla" disabled>Alıştırmaya başla</button>
+        <span class="ipucu" id="giris-ipucu">Önce kodunu seç</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GOREV ================= -->
+  <section id="gorev" hidden>
+    <div class="ust">
+      <span class="rozet" id="asama-rozet">Alıştırma</span>
+      <span class="sayac" id="sayac">1 / 5</span>
+      <div class="cubuk"><i id="cubuk"></i></div>
+    </div>
+
+    <div style="padding-block:1rem 0;display:flex;flex-direction:column;gap:.85rem">
+      <div class="kart">
+        <span class="goz">Gelen mesaj</span>
+        <p class="mesaj" id="mesaj"></p>
+        <div class="secenekler" id="secenekler"></div>
+        <div class="geribildirim" id="geribildirim" hidden></div>
+        <div class="dugmeler">
+          <button class="d" id="geri">Geri</button>
+          <button class="d birincil" id="ileri" disabled>Sonraki</button>
+          <span class="ipucu">Klavye: 1–7 seç, Enter ilerle</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BITIS ================= -->
+  <section id="bitis" hidden>
+    <div style="padding-block:1.4rem .9rem;display:flex;flex-direction:column;gap:.35rem">
+      <span class="goz">Tamamlandı</span>
+      <h1>455 mesajın hepsi derecelendirildi</h1>
+      <p style="color:var(--soluk)">Aşağıdaki bloğu kopyalayıp sana bu formu gönderen kişiye ilet.</p>
+    </div>
+
+    <div class="kart">
+      <div class="ozet">
+        <div><span class="goz">Etiketleyici</span><span class="s" id="o-kod">—</span></div>
+        <div><span class="goz">Toplam süre</span><span class="s" id="o-sure">—</span></div>
+        <div><span class="goz">Mesaj başına</span><span class="s" id="o-ortalama">—</span></div>
+      </div>
+      <div class="dugmeler">
+        <button class="d birincil" id="kopyala">Sonucu kopyala</button>
+        <span class="ipucu" id="kopya-durum">Kopyalanmazsa aşağıdaki kutudan elle seç</span>
+      </div>
+      <textarea id="sonuc" readonly spellcheck="false"></textarea>
+      <div class="dugmeler">
+        <button class="d" id="tekrar">Yanıtları gözden geçir</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+    var VERI = {"maddeler":[{"s":1,"id":"D5K-101-1","m":"Yarın akşam altıya yer ayırtmak istiyorum."},{"s":2,"id":"D5K-101-2","m":"Yarın on sekize kayıt yapalım."},{"s":3,"id":"D5K-102-1","m":"Pazartesi tanışma dersine katılabilir miyim?"},{"s":4,"id":"D5K-103-1","m":"Cumartesi müsait saatiniz var mı?"},{"s":5,"id":"D5K-103-2","m":"Hafta sonu çalışma olur mu?"},{"s":6,"id":"D5K-103-3","m":"Cumartesi müsait misiniz acaba?"},{"s":7,"id":"D5K-104-1","m":"Sabah yedi buçuk uygun mudur?"},{"s":8,"id":"D5K-104-2","m":"Sabah dersi için yer alalım."},{"s":9,"id":"D5K-104-3","m":"Sabah müsait misiniz?"},{"s":10,"id":"D5K-105-1","m":"Spinning dersine kayıt olmak istiyorum."},{"s":11,"id":"D5K-105-2","m":"Akşam spinning yeri kaldı mı?"},{"s":12,"id":"D5K-105-3","m":"Spinning dersine yazdırabilir misiniz?"},{"s":13,"id":"D5K-106-1","m":"İlk ölçüm için gün verebilir misiniz?"},{"s":14,"id":"D5K-106-2","m":"Ödeme sonrası gün alalım."},{"s":15,"id":"D5K-106-3","m":"Randevu açalım lütfen."},{"s":16,"id":"D5K-107-1","m":"Reformer yarın müsait mi?"},{"s":17,"id":"D5K-107-2","m":"Reformer için yer ayıralım lütfen."},{"s":18,"id":"D5K-107-3","m":"Yarın reformer boş mudur acaba?"},{"s":19,"id":"D5K-107-4","m":"yarin reformr boş mu"},{"s":20,"id":"D5K-108-1","m":"Hangi gün gelmem uygun olur?"},{"s":21,"id":"D5K-108-2","m":"İlk defa geleceğim, gün önerir misiniz?"},{"s":22,"id":"D5K-108-3","m":"Hangi gün müsaitsiniz?"},{"s":23,"id":"D5K-109-1","m":"Yediden sonra çalışabileceğim saat var mı?"},{"s":24,"id":"D5K-109-2","m":"Mesai sonrası yer bulabilir miyiz?"},{"s":25,"id":"D5K-109-3","m":"Yediden sonra boş yeriniz var mı?"},{"s":26,"id":"D5K-110-1","m":"Fizyoterapi sonrası hafif programla dönmek istiyorum."},{"s":27,"id":"D5K-110-2","m":"Kalan seansım için gün alalım."},{"s":28,"id":"D5K-110-3","m":"Hafif tempoda başlamak istiyorum."},{"s":29,"id":"D5K-111-1","m":"Postür analizi için eğitmenle gün ayarlayalım."},{"s":30,"id":"D5K-111-2","m":"Doktor duruş analizi önerdi."},{"s":31,"id":"D5K-111-3","m":"Postür analizi için gün alalım."},{"s":32,"id":"D5K-112-1","m":"Boş olduğunuz saati siz seçebilirsiniz."},{"s":33,"id":"D5K-112-2","m":"Bu hafta müsaitim, siz ayarlayın."},{"s":34,"id":"D5K-112-3","m":"Siz randevu ayarlayın."},{"s":35,"id":"D5K-113-1","m":"Salı ve perşembe sabitleyebilir miyiz?"},{"s":36,"id":"D5K-113-2","m":"Bu hafta bir gün ayarlayalım."},{"s":37,"id":"D5K-113-3","m":"Salı perşembe yazdırabilir misiniz?"},{"s":38,"id":"D5K-114-1","m":"Cuma günü için gün ayırtmak istiyorum."},{"s":39,"id":"D5K-114-2","m":"Cuma izinliyim, o günü kullanalım."},{"s":40,"id":"D5K-114-3","m":"Cuma için gün verebilir misiniz?"},{"s":41,"id":"D5K-115-1","m":"Bugün boş yeriniz var mı?"},{"s":42,"id":"D5K-115-3","m":"Bugüne bakabilir misiniz acaba?"},{"s":43,"id":"D5K-116-1","m":"İki kişilik yer ayırtabilir miyiz?"},{"s":44,"id":"D5K-116-2","m":"Misafirim için yer alalım."},{"s":45,"id":"D5K-116-3","m":"İki kişilik randevu."},{"s":46,"id":"D5K-117-1","m":"Özel ders için gün alabilir miyim?"},{"s":47,"id":"D5K-117-2","m":"Özel ders için gün alalım."},{"s":48,"id":"D5K-117-3","m":"Özel ders randevusu."},{"s":49,"id":"D5K-118-1","m":"Grup saatlerini öğrenip yarına yer ayırtalım."},{"s":50,"id":"D5K-118-3","m":"Saatleri atın, bir de yer ayıralım."},{"s":51,"id":"D5K-119-1","m":"Yirmi sonrası boş saatiniz var mı?"},{"s":52,"id":"D5K-119-2","m":"Akşam geç saatte yer olur mu?"},{"s":53,"id":"D5K-120-1","m":"Eşimle birlikte aynı seansa girebilir miyiz?"},{"s":54,"id":"D5K-120-2","m":"İkimiz için aynı saate yer açın."},{"s":55,"id":"D5K-201-1","m":"Bugünkü dersimi iptal edebilir miyiz?"},{"s":56,"id":"D5K-201-2","m":"Ödediğim seansı iptal edelim."},{"s":57,"id":"D5K-201-3","m":"Bugünkü seansı iptal edelim."},{"s":58,"id":"D5K-202-1","m":"Hastayım, yarınki dersi alamayacağım."},{"s":59,"id":"D5K-202-2","m":"Grip oldum, yarını iptal edin."},{"s":60,"id":"D5K-203-1","m":"Cuma günü şehirde olmayacağım."},{"s":61,"id":"D5K-203-2","m":"İş seyahati var, cumayı iptal edelim."},{"s":62,"id":"D5K-203-3","m":"Cuma şehir dışında olacağım."},{"s":63,"id":"D5K-204-1","m":"Bu haftanın tamamını iptal edelim."},{"s":64,"id":"D5K-204-2","m":"Bu haftayı şimdilik iptal edelim."},{"s":65,"id":"D5K-204-3","m":"Tüm haftayı iptal edelim."},{"s":66,"id":"D5K-205-2","m":"Yarın on altı yerine on sekiz olsun."},{"s":67,"id":"D5K-205-3","m":"Saati biraz kaydırabilir miyiz?"},{"s":68,"id":"D5K-206-1","m":"Çarşambayı perşembeye alabilir miyiz?"},{"s":69,"id":"D5K-206-2","m":"Birebir dersi bir gün ileri alalım."},{"s":70,"id":"D5K-206-3","m":"Çarşamba yerine perşembe olsun."},{"s":71,"id":"D5K-207-1","m":"Salı günü tatilde olacağım."},{"s":72,"id":"D5K-207-2","m":"Resmi tatilde dersimi iptal edelim."},{"s":73,"id":"D5K-207-3","m":"Salı gelemiyorum, tatilde olacağım."},{"s":74,"id":"D5K-208-1","m":"Mert hocayla dersi hafta sonuna alalım."},{"s":75,"id":"D5K-208-2","m":"Hoca gelmedi, dersi iptal edelim."},{"s":76,"id":"D5K-208-3","m":"Bugün olmaz, hafta sonu olsun."},{"s":77,"id":"D5K-209-1","m":"İki hafta sınavlarım var, ara vermem gerekiyor."},{"s":78,"id":"D5K-209-2","m":"Finaller başlıyor, bir süre gelemem."},{"s":79,"id":"D5K-209-3","m":"Sınavım var, ara verelim."},{"s":80,"id":"D5K-210-1","m":"Çocuğum hasta, bugün çıkamıyorum."},{"s":81,"id":"D5K-210-2","m":"Oğlum ateşlendi, bugünü iptal edelim."},{"s":82,"id":"D5K-211-2","m":"Yolda kaldım, bugünü iptal edin."},{"s":83,"id":"D5K-212-1","m":"İşlerim yoğunlaştı, bir süre ara vereceğim."},{"s":84,"id":"D5K-212-2","m":"Bu hafta bir gün iptal edelim."},{"s":85,"id":"D5K-212-3","m":"Bir süre ara vermek istiyorum."},{"s":86,"id":"D5K-213-1","m":"Kaç saat önceden bildirmem gerekiyordu?"},{"s":87,"id":"D5K-213-3","m":"İptal için süre ne kadar?"},{"s":88,"id":"D5K-214-1","m":"Pazartesi dersime bu hafta katılamayacağım."},{"s":89,"id":"D5K-214-2","m":"Sabit dersimi bu hafta atlayacağım."},{"s":90,"id":"D5K-215-1","m":"Bugün gelemeyeceğim, iptal edin."},{"s":91,"id":"D5K-215-2","m":"Son dakika iptal edelim."},{"s":92,"id":"D5K-215-3","m":"Bugün gelemiyorum, kaydı kaldırın."},{"s":93,"id":"D5K-216-2","m":"Akşamki derse geç kalacağım, iptal edin."},{"s":94,"id":"D5K-217-1","m":"Yollar kapalı, bugün ulaşamıyorum."},{"s":95,"id":"D5K-217-3","m":"Hava kötü, bugün ulaşamıyorum."},{"s":96,"id":"D5K-218-1","m":"Bugünü iptal edip cumaya alalım."},{"s":97,"id":"D5K-218-2","m":"Bugün iptal, bir de cumaya yazalım."},{"s":98,"id":"D5K-218-3","m":"İptal edip cuma günü olsun."},{"s":99,"id":"D5K-219-2","m":"Haklarım yanmazsa haftaya devam edelim."},{"s":100,"id":"D5K-219-3","m":"Bu hafta ara verelim lütfen."},{"s":101,"id":"D5K-220-2","m":"Benimki yerine başka hocayla devam edelim."},{"s":102,"id":"D5K-220-3","m":"O gün gelemiyorum, haftaya alalım."},{"s":103,"id":"D5K-301-1","m":"Üyeliğim ne zaman sona eriyor?"},{"s":104,"id":"D5K-301-2","m":"Paketimin bitiş tarihi nedir?"},{"s":105,"id":"D5K-301-3","m":"Üyelik bitişi ne zaman?"},{"s":106,"id":"D5K-302-1","m":"Kaç dersim kaldı acaba?"},{"s":107,"id":"D5K-302-2","m":"Kalan seansım için bilgi alalım."},{"s":108,"id":"D5K-302-3","m":"Kalan seansım kaç?"},{"s":109,"id":"D5K-303-2","m":"Üyelik seçenekleriniz nelerdir?"},{"s":110,"id":"D5K-303-3","m":"Paket çeşitlerini öğrenebilir miyim?"},{"s":111,"id":"D5K-304-1","m":"Uzaktan takip paketiniz var mı?"},{"s":112,"id":"D5K-304-2","m":"Online üyelik yapıyor musunuz?"},{"s":113,"id":"D5K-304-3","m":"Uzaktan takip seçeneği var mı?"},{"s":114,"id":"D5K-305-1","m":"Öğrencilere özel paket var mı?"},{"s":115,"id":"D5K-305-2","m":"Üniversite öğrencisiyim, seçeneğiniz var mı?"},{"s":116,"id":"D5K-305-3","m":"Öğrenci paketi bulunuyor mu?"},{"s":117,"id":"D5K-306-1","m":"Aile paketiniz mevcut mu?"},{"s":118,"id":"D5K-306-2","m":"Havlu hakkı üyeliğimde var mı?"},{"s":119,"id":"D5K-306-3","m":"Aile paketi bulunuyor mu?"},{"s":120,"id":"D5K-307-1","m":"On iki derslik paket kaç ay geçerli?"},{"s":121,"id":"D5K-307-2","m":"Paketin süresi ne kadardır?"},{"s":122,"id":"D5K-307-3","m":"Paket kaç ay?"},{"s":123,"id":"D5K-308-1","m":"Turnikeden geçemedim, kaydım aktif mi?"},{"s":124,"id":"D5K-308-2","m":"Girişte sorun oldu, kaydım aktif mi?"},{"s":125,"id":"D5K-308-3","m":"Turnike hata verdi, bakar mısınız?"},{"s":126,"id":"D5K-309-1","m":"Bir ay gidiyorum, süremi koruyabilir miyim?"},{"s":127,"id":"D5K-309-2","m":"Bu haftayı şimdilik dondurun."},{"s":128,"id":"D5K-309-3","m":"Bir ay dondurabilir miyiz?"},{"s":129,"id":"D5K-310-1","m":"Yeni dönem şartlarında değişiklik var mı?"},{"s":130,"id":"D5K-310-2","m":"Dönemim bitiyor, koşullar aynı mı?"},{"s":131,"id":"D5K-310-3","m":"Yenilemede bir fark var mı?"},{"s":132,"id":"D5K-311-1","m":"Grup dersleri paketime dahil miydi?"},{"s":133,"id":"D5K-311-2","m":"Kayıtta hangi seçeneği almıştım?"},{"s":134,"id":"D5K-312-1","m":"Reformer derslerine kaydımla girebilir miyim?"},{"s":135,"id":"D5K-312-2","m":"Spinning paketime dahil midir?"},{"s":136,"id":"D5K-312-3","m":"Ekstra işlem gerekiyor mu?"},{"s":137,"id":"D5K-313-1","m":"Kadıköy şubesinde de kullanabilir miyim?"},{"s":138,"id":"D5K-313-2","m":"Kaydım diğer şubede geçerli mi?"},{"s":139,"id":"D5K-313-3","m":"Başka şubede kullanabilir miyim?"},{"s":140,"id":"D5K-314-1","m":"Kırk beş gün donduramaz mıyız?"},{"s":141,"id":"D5K-314-2","m":"Doktor spor yasakladı, süreyi saklayalım."},{"s":142,"id":"D5K-314-3","m":"Ameliyat oldum, dondurabilir miyiz?"},{"s":143,"id":"D5K-315-1","m":"Kalan günümü öğrenebilir miyim?"},{"s":144,"id":"D5K-315-2","m":"Ne kadar sürem var acaba?"},{"s":145,"id":"D5K-315-3","m":"Üyelik süresi ne?"},{"s":146,"id":"D5K-316-2","m":"Bitince devam etmeyeceğim, bilginiz olsun."},{"s":147,"id":"D5K-317-1","m":"Askıya aldığım kaydı açabilir miyiz?"},{"s":148,"id":"D5K-317-3","m":"Dondurduğum kaydı açalım lütfen."},{"s":149,"id":"D5K-318-1","m":"Kalan seansım kaç, yeni fiyatlar ne?"},{"s":150,"id":"D5K-318-2","m":"Kalan hakkım kaç, bir de yeni fiyatlar?"},{"s":151,"id":"D5K-318-3","m":"Seans sayım nedir, bir de ücretler?"},{"s":152,"id":"D5K-319-1","m":"Kalan haklarımı devredebilir miyim?"},{"s":153,"id":"D5K-319-2","m":"Devam etmeyeceğim, arkadaşıma geçsin."},{"s":154,"id":"D5K-320-1","m":"Sözleşmemin aynısını gönderir misiniz?"},{"s":155,"id":"D5K-320-2","m":"O gün imzaladığımız evrağın kopyası lazım."},{"s":156,"id":"D5K-320-3","m":"Sözleşmemin aynısını atar mısınız?"},{"s":157,"id":"D5K-401-1","m":"Aylık tutar ne kadar?"},{"s":158,"id":"D5K-401-2","m":"Bir ay kaça geliyor?"},{"s":159,"id":"D5K-401-3","m":"Aylık ücret nedir?"},{"s":160,"id":"D5K-402-1","m":"Yıllık paketin bedeli nedir?"},{"s":161,"id":"D5K-402-2","m":"Bir yıllık kaça geliyor?"},{"s":162,"id":"D5K-402-3","m":"Yıllık paket ne kadar tutuyor?"},{"s":163,"id":"D5K-403-1","m":"Tek giriş kaç lira?"},{"s":164,"id":"D5K-403-2","m":"Bir seans ücreti nedir?"},{"s":165,"id":"D5K-403-3","m":"Seans ücreti kaç?"},{"s":166,"id":"D5K-404-1","m":"Özel ders bedeli nedir?"},{"s":167,"id":"D5K-404-2","m":"Özel ders için fiyat alalım."},{"s":168,"id":"D5K-404-3","m":"Birebir kaça geliyor?"},{"s":169,"id":"D5K-405-1","m":"Grup dersleri paketi kaça geliyor?"},{"s":170,"id":"D5K-405-2","m":"Aylık stüdyo bedelini paylaşır mısınız?"},{"s":171,"id":"D5K-405-3","m":"Grup paketi ne kadar tutuyor?"},{"s":172,"id":"D5K-406-1","m":"Kayıt bedeli alıyor musunuz?"},{"s":173,"id":"D5K-406-2","m":"Son dakika iptal ücreti?"},{"s":174,"id":"D5K-406-3","m":"Kayıt ücreti alıyor musunuz?"},{"s":175,"id":"D5K-407-1","m":"Güncel tarifenizi paylaşır mısınız?"},{"s":176,"id":"D5K-407-2","m":"Listeyi gönderebilir misiniz lütfen?"},{"s":177,"id":"D5K-407-3","m":"Fiyat listesini atar mısınız?"},{"s":178,"id":"D5K-408-1","m":"Gündüz gelebilirim, uygun seçenek var mı?"},{"s":179,"id":"D5K-408-2","m":"Bütçem kısıtlı, en ekonomik hangisi?"},{"s":180,"id":"D5K-408-3","m":"En uygun seçenek nedir acaba?"},{"s":181,"id":"D5K-409-1","m":"İki kişi kaydolursa indirim olur mu?"},{"s":182,"id":"D5K-409-2","m":"İkimiz birlikte gelirsek avantaj var mı?"},{"s":183,"id":"D5K-409-3","m":"Çift kayıtta indirim oluyor mu?"},{"s":184,"id":"D5K-410-1","m":"Şirketimizle protokolünüz var mı?"},{"s":185,"id":"D5K-410-2","m":"Personel indirimi uyguluyor musunuz?"},{"s":186,"id":"D5K-410-3","m":"Kurumsal anlaşmanız var mı?"},{"s":187,"id":"D5K-411-1","m":"Fiyatlar güncellendi mi?"},{"s":188,"id":"D5K-411-2","m":"Eski rakamlar geçerli mi hâlâ?"},{"s":189,"id":"D5K-411-3","m":"Tarifeleriniz değişti mi acaba?"},{"s":190,"id":"D5K-412-1","m":"Otuz derslik alırsam birim fiyat düşer mi?"},{"s":191,"id":"D5K-412-2","m":"Toptan alımda avantaj var mı?"},{"s":192,"id":"D5K-412-3","m":"Otuz ders kaç tutuyor?"},{"s":193,"id":"D5K-413-1","m":"Eski fiyat geçerli mi?"},{"s":194,"id":"D5K-413-2","m":"Geçen dönem fiyatı geçerli mi?"},{"s":195,"id":"D5K-413-3","m":"Eski tarifeden yenileyebilir miyiz?"},{"s":196,"id":"D5K-414-1","m":"Bu ay kampanyanız var mı?"},{"s":197,"id":"D5K-414-2","m":"Yeni üyelere fırsat sunuyor musunuz?"},{"s":198,"id":"D5K-414-3","m":"Bu ay promosyon var mı?"},{"s":199,"id":"D5K-415-2","m":"Bir ay ne kadar tutuyor?"},{"s":200,"id":"D5K-415-3","m":"Aylık kaç lira?"},{"s":201,"id":"D5K-416-1","m":"Öğrenciye indirim var mı?"},{"s":202,"id":"D5K-416-2","m":"Öğrenci kartıyla avantaj oluyor mu?"},{"s":203,"id":"D5K-416-3","m":"Öğrenci indirimi yapıyor musunuz?"},{"s":204,"id":"D5K-417-1","m":"Kick boks pakete dahil mi?"},{"s":205,"id":"D5K-417-2","m":"Sauna kullanımı ücretli mi?"},{"s":206,"id":"D5K-418-1","m":"Özel ders ücreti?"},{"s":207,"id":"D5K-418-2","m":"Özel ders kaç, hangi hoca müsait?"},{"s":208,"id":"D5K-418-3","m":"Ders ücreti nedir, bir de kim boş?"},{"s":209,"id":"D5K-419-1","m":"Eğitmenle çalışırsam ek ücret çıkar mı?"},{"s":210,"id":"D5K-419-2","m":"Hoca eşliğinde olursa fark var mı?"},{"s":211,"id":"D5K-419-3","m":"Eğitmenle ek ücret çıkıyor mu?"},{"s":212,"id":"D5K-420-1","m":"Birebir ücret nedir?"},{"s":213,"id":"D5K-420-2","m":"Grup dersi istemiyorum, özel ders kaç?"},{"s":214,"id":"D5K-501-1","m":"Hangi günler hizmet veriyorsunuz?"},{"s":215,"id":"D5K-501-2","m":"Haftanın kaç günü açıksınız?"},{"s":216,"id":"D5K-501-3","m":"Hangi günler açıksınız?"},{"s":217,"id":"D5K-502-1","m":"Kapanışı kaça alıyorsunuz?"},{"s":218,"id":"D5K-502-2","m":"Kapanış saatiniz nedir acaba?"},{"s":219,"id":"D5K-502-3","m":"Akşam kaça kadar varsınız?"},{"s":220,"id":"D5K-503-1","m":"Sabah sekizde dersiniz var mı?"},{"s":221,"id":"D5K-503-2","m":"Sabah dersi için bilgi alalım."},{"s":222,"id":"D5K-504-1","m":"Hangi branşlarda ders veriyorsunuz?"},{"s":223,"id":"D5K-504-2","m":"Stüdyoda neler yapılıyor acaba?"},{"s":224,"id":"D5K-505-1","m":"Zumba veya yoga dersiniz var mı?"},{"s":225,"id":"D5K-505-2","m":"Haftalık programda yoga oluyor mu?"},{"s":226,"id":"D5K-505-3","m":"Zumba dersi açıyor musunuz?"},{"s":227,"id":"D5K-506-1","m":"Pazar günleri açık mısınız?"},{"s":228,"id":"D5K-506-2","m":"Hafta sonu eğitmen oluyor mu?"},{"s":229,"id":"D5K-506-3","m":"Pazar günü çalışıyor musunuz?"},{"s":230,"id":"D5K-507-2","m":"Ders süresi ne kadardır?"},{"s":231,"id":"D5K-507-3","m":"Birebir seans kaç dakika?"},{"s":232,"id":"D5K-508-2","m":"Kalabalık olmayan zaman dilimi var mı?"},{"s":233,"id":"D5K-509-1","m":"Akşam derslerinde yer kalıyor mu?"},{"s":234,"id":"D5K-509-2","m":"Stüdyo kontenjanı hemen doluyor mu?"},{"s":235,"id":"D5K-509-3","m":"Akşam program dolu mu?"},{"s":236,"id":"D5K-510-1","m":"Yeni başlayana hangi ders uygun?"},{"s":237,"id":"D5K-510-2","m":"Hiç spor yapmadım, nereden başlasam?"},{"s":238,"id":"D5K-510-3","m":"Başlangıç dersi hangisidir acaba?"},{"s":239,"id":"D5K-511-1","m":"Haftada kaç gün önerirsiniz?"},{"s":240,"id":"D5K-511-2","m":"Hocalar hangi sıklığı tavsiye ediyor?"},{"s":241,"id":"D5K-511-3","m":"Haftada kaç kez gelmeliyim?"},{"s":242,"id":"D5K-512-1","m":"Seviye gruplarınız ayrı mı?"},{"s":243,"id":"D5K-512-2","m":"Ders iptali nasıl oluyor?"},{"s":244,"id":"D5K-512-3","m":"Seviye ayrımı yapıyor musunuz?"},{"s":245,"id":"D5K-513-1","m":"Resmi tatilde açık olacak mısınız?"},{"s":246,"id":"D5K-513-2","m":"Resmi tatilde dersiniz var mı?"},{"s":247,"id":"D5K-513-3","m":"Resmi tatilde çalışıyor musunuz?"},{"s":248,"id":"D5K-514-1","m":"Kardiyo aletleri hangi saatlerde boş?"},{"s":249,"id":"D5K-514-2","m":"Serbest ağırlık ne zaman müsait?"},{"s":250,"id":"D5K-514-3","m":"Sıra beklemeden hangi saatler uygun?"},{"s":251,"id":"D5K-515-1","m":"Kaça kadar hizmet veriyorsunuz?"},{"s":252,"id":"D5K-515-2","m":"Kaçta kapanıyorsunuz acaba?"},{"s":253,"id":"D5K-515-3","m":"Çalışma saatleri nedir?"},{"s":254,"id":"D5K-516-2","m":"Jimnastik kaç yaştan itibaren?"},{"s":255,"id":"D5K-516-3","m":"Çocuk dersi var mı, yaş kaç?"},{"s":256,"id":"D5K-517-1","m":"Eğitmenleriniz kimler?"},{"s":257,"id":"D5K-517-2","m":"Hocaların uzmanlık alanları neler?"},{"s":258,"id":"D5K-517-3","m":"Eğitmen kadronuz kimlerden?"},{"s":259,"id":"D5K-518-1","m":"Çizelgeyi ve aylık aidatı alabilir miyim?"},{"s":260,"id":"D5K-518-2","m":"Ders programı lazım, bir de ücret?"},{"s":261,"id":"D5K-518-3","m":"Haftalık programı atın, bir de aidat?"},{"s":262,"id":"D5K-519-1","m":"Crossfit derslerinde neler yapılıyor?"},{"s":263,"id":"D5K-519-3","m":"Crossfit nasıl geçiyor acaba?"},{"s":264,"id":"D5K-520-1","m":"Fonksiyonel antrenman hangi saatlerde?"},{"s":265,"id":"D5K-520-3","m":"Fonksiyonel antrenman kaçta oluyor?"},{"s":266,"id":"D5K-601-1","m":"Kredi kartı geçerli mi?"},{"s":267,"id":"D5K-601-2","m":"Kartla ödeme alıyor musunuz?"},{"s":268,"id":"D5K-601-3","m":"Kart ödeme geçiyor mu?"},{"s":269,"id":"D5K-602-1","m":"Taksit yapıyor musunuz?"},{"s":270,"id":"D5K-602-2","m":"Yıllıkta bölme imkanı var mı?"},{"s":271,"id":"D5K-602-3","m":"Taksitlendirme yapıyor musunuz?"},{"s":272,"id":"D5K-603-1","m":"Hesap numaranızı paylaşır mısınız?"},{"s":273,"id":"D5K-603-2","m":"Havale için bilgi alabilir miyim?"},{"s":274,"id":"D5K-603-3","m":"Havale bilgisi lütfen."},{"s":275,"id":"D5K-604-1","m":"Fatura gönderir misiniz?"},{"s":276,"id":"D5K-604-2","m":"Ödeme sonrası fatura alalım."},{"s":277,"id":"D5K-604-3","m":"Faturayı mail atabilir misiniz?"},{"s":278,"id":"D5K-605-1","m":"Nakit ödeyebilir miyim?"},{"s":279,"id":"D5K-605-3","m":"Nakit ödeme oluyor mu?"},{"s":280,"id":"D5K-606-1","m":"Ödeme bağlantısı gönderir misiniz?"},{"s":281,"id":"D5K-606-2","m":"Uzaktan kartla ödemek istiyorum."},{"s":282,"id":"D5K-606-3","m":"Ödeme linkini atar mısınız?"},{"s":283,"id":"D5K-607-1","m":"Banka kartı tek çekim geçer mi?"},{"s":284,"id":"D5K-607-3","m":"Banka kartı geçerli midir?"},{"s":285,"id":"D5K-608-1","m":"Dün yaptığım transfer hesaba geçti mi?"},{"s":286,"id":"D5K-608-2","m":"Ödediğim seansı kontrol edelim."},{"s":287,"id":"D5K-608-3","m":"Para hesaba geçti mi?"},{"s":288,"id":"D5K-609-1","m":"Kullanmadığım seansların bakiyesi ne olur?"},{"s":289,"id":"D5K-609-2","m":"Ödeme iptali nasıl oluyor?"},{"s":290,"id":"D5K-610-1","m":"Bakiyemde açık görünüyor ama ödedim."},{"s":291,"id":"D5K-610-2","m":"Bildirim geldi, oysa tutarı yatırmıştım."},{"s":292,"id":"D5K-610-3","m":"Borcum yok ama uyarı geldi."},{"s":293,"id":"D5K-611-1","m":"Taksidimi birkaç gün gecikmeli yatırabilirim."},{"s":294,"id":"D5K-611-2","m":"Maaşım beşinde yatıyor, sonra öderim."},{"s":295,"id":"D5K-611-3","m":"Biraz gecikmeli ödesem olur mu?"},{"s":296,"id":"D5K-612-1","m":"Kaporadan sonra ne kadar kaldı?"},{"s":297,"id":"D5K-612-2","m":"Paketi tamamlamak için bakiyem nedir?"},{"s":298,"id":"D5K-612-3","m":"Kalan borcum ne kadar acaba?"},{"s":299,"id":"D5K-613-2","m":"Ekstremde çift provizyon gördüm."},{"s":300,"id":"D5K-613-3","m":"Aynı tutar iki kere çekilmiş."},{"s":301,"id":"D5K-614-1","m":"Kalanı tek seferde kapatmak istiyorum."},{"s":302,"id":"D5K-614-2","m":"İki parça yerine toptan ödeyeyim."},{"s":303,"id":"D5K-614-3","m":"Kalanı şimdi kapatabilir miyiz?"},{"s":304,"id":"D5K-615-1","m":"IBAN bilgisi alabilir miyim?"},{"s":305,"id":"D5K-615-2","m":"Hesap numarası nedir acaba?"},{"s":306,"id":"D5K-615-3","m":"IBAN gönderir misiniz?"},{"s":307,"id":"D5K-616-1","m":"Dekontu gönderdim, kontrol eder misiniz?"},{"s":308,"id":"D5K-616-2","m":"Makbuzu attım, bakar mısınız?"},{"s":309,"id":"D5K-616-3","m":"Dekontu gönderdim, kontrol edin."},{"s":310,"id":"D5K-617-1","m":"Otomatik ödeme tanımlatabilir miyim?"},{"s":311,"id":"D5K-617-2","m":"Her ay karttan çekilsin istiyorum."},{"s":312,"id":"D5K-617-3","m":"Otomatik ödeme olur mu?"},{"s":313,"id":"D5K-618-1","m":"Taksidim geçti mi, üyeliğim aktif mi?"},{"s":314,"id":"D5K-618-2","m":"Son ödeme düştü mü, bir de kayıt aktif mi?"},{"s":315,"id":"D5K-618-3","m":"Taksit geçti mi, bir de üyelik?"},{"s":316,"id":"D5K-619-1","m":"Şirket adına fatura kesebilir misiniz?"},{"s":317,"id":"D5K-619-3","m":"Kurumsal fatura oluyor mu?"},{"s":318,"id":"D5K-620-1","m":"Nakit yerine bağlantıdan ödeyeyim."},{"s":319,"id":"D5K-620-2","m":"Geçen seferki gibi link gelsin."},{"s":320,"id":"D5K-701-1","m":"Duş imkanınız var mı?"},{"s":321,"id":"D5K-701-2","m":"Antrenman sonrası yıkanabiliyor muyuz?"},{"s":322,"id":"D5K-701-3","m":"Soyunma odasında duş var mı?"},{"s":323,"id":"D5K-702-1","m":"Kilitli dolabınız var mı?"},{"s":324,"id":"D5K-702-3","m":"Eşya için dolap var mı?"},{"s":325,"id":"D5K-703-1","m":"Otopark imkanı var mı?"},{"s":326,"id":"D5K-703-2","m":"Araç park edebilir miyiz?"},{"s":327,"id":"D5K-703-3","m":"Ücretsiz park alanı var mı?"},{"s":328,"id":"D5K-704-1","m":"Açık adresinizi yazar mısınız?"},{"s":329,"id":"D5K-704-2","m":"Konum atabilir misiniz lütfen?"},{"s":330,"id":"D5K-704-3","m":"Açık adresi gönderir misiniz?"},{"s":331,"id":"D5K-705-2","m":"Havlu hakkı girişte var mı?"},{"s":332,"id":"D5K-705-3","m":"Üyelere havlu veriyor musunuz?"},{"s":333,"id":"D5K-706-2","m":"Sauna kullanımı mevcut mu?"},{"s":334,"id":"D5K-707-2","m":"Tekerlekli sandalye erişimi uygun mu?"},{"s":335,"id":"D5K-707-3","m":"Binada asansör bulunuyor mu?"},{"s":336,"id":"D5K-708-1","m":"Dün kulaklığımı unutmuşum, bulundu mu?"},{"s":337,"id":"D5K-708-2","m":"Soyunma odasında siyah kutu kaldı."},{"s":338,"id":"D5K-708-3","m":"Dün akşam kulaklığımı bıraktım."},{"s":339,"id":"D5K-709-2","m":"Pilates sertifikam var, katılabilir miyim?"},{"s":340,"id":"D5K-709-3","m":"Özgeçmişi hangi adrese atacağım?"},{"s":341,"id":"D5K-710-3","m":"Matlar temiz değildi bugün."},{"s":342,"id":"D5K-711-1","m":"Akşamları çok kalabalık oluyor."},{"s":343,"id":"D5K-711-2","m":"Hiçbir alete sıra gelmiyor."},{"s":344,"id":"D5K-711-3","m":"Akşam yedide çok kalabalık oluyor."},{"s":345,"id":"D5K-712-2","m":"Sabah dersine geldim, açılmamış."},{"s":346,"id":"D5K-712-3","m":"Dış kapı kapalı, dışarıda bekliyorum."},{"s":347,"id":"D5K-713-2","m":"Misafirim için bilgi alalım."},{"s":348,"id":"D5K-714-1","m":"Çocuk oyun alanınız var mı?"},{"s":349,"id":"D5K-714-2","m":"Ders sırasında kızım nerede bekler?"},{"s":350,"id":"D5K-714-3","m":"Oyun köşesi bulunuyor mu?"},{"s":351,"id":"D5K-715-2","m":"İyi günler, kolay gelsin."},{"s":352,"id":"D5K-716-2","m":"İnternet şifresini alabilir miyim?"},{"s":353,"id":"D5K-716-3","m":"Wifi şifresi nedir acaba?"},{"s":354,"id":"D5K-717-2","m":"Antrenman sonrası kahve bulunur mu?"},{"s":355,"id":"D5K-717-3","m":"Protein bar satıyor musunuz?"},{"s":356,"id":"D5K-718-1","m":"Soyunma odası havasız, klimayı açar mısınız?"},{"s":357,"id":"D5K-718-3","m":"Havasız kalmış, klimayı açar mısınız?"},{"s":358,"id":"D5K-719-1","m":"Yanlış yazdım, kusura bakmayın."},{"s":359,"id":"D5K-719-2","m":"Diş kliniği arıyordum, özür dilerim."},{"s":360,"id":"D5K-719-3","m":"Yanlış numara, kusura bakmayın."},{"s":361,"id":"D5K-720-1","m":"Hoca gelmedi, dersim boşa gitti."},{"s":362,"id":"D5K-720-2","m":"Dersim yine boşa gitti bugün."},{"s":363,"id":"D5K-720-3","m":"Benimki yine boşa gitti."},{"s":364,"id":"D5T-101","m":"Yarına saat 18:00 için randevu oluşturmak istiyorum."},{"s":365,"id":"D5T-102","m":"Pazartesi deneme dersi için yer var mı?"},{"s":366,"id":"D5T-103","m":"Cumartesi günü antrenman için uygun seansınız var mı?"},{"s":367,"id":"D5T-104","m":"Sabah 07:30 seansı için randevu alabilir miyim?"},{"s":368,"id":"D5T-105","m":"Akşamki spinning dersi için yer ayırtmak istiyorum."},{"s":369,"id":"D5T-106","m":"Yeni kayıt oldum, ilk ölçüm ve antrenman randevumu oluşturabilir miyiz?"},{"s":370,"id":"D5T-107","m":"Reformer cihazı için yarın öğleden sonra yer var mı?"},{"s":371,"id":"D5T-108","m":"Salona ilk defa geleceğim ama hocaların hangi günler daha müsait olduğunu bilmiyorum."},{"s":372,"id":"D5T-109","m":"Mesaim altı buçukta bitiyor ve salona yetişmem yediyi buluyor."},{"s":373,"id":"D5T-110","m":"Bel fıtığı tedavim yeni bitti, fizyoterapist destekli bir hocayla hafif tempoda spora dönmek istiyorum."},{"s":374,"id":"D5T-111","m":"Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi."},{"s":375,"id":"D5T-112","m":"Bu hafta izinliyim ve tüm gün boştayım, hocalarınızın programındaki boşluklara göre ilerleyebiliriz."},{"s":376,"id":"D5T-113","m":"Her hafta salı ve perşembe akşamları aynı eğitmenle düzenli çalışabilirsem düzenim oturacak."},{"s":377,"id":"D5T-114","m":"Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum."},{"s":378,"id":"D5T-201","m":"Bugün saat 17:00'deki PT seansımı iptal etmek istiyorum."},{"s":379,"id":"D5T-202","m":"Grip olduğum için yarınki antrenman randevumu iptal edebilir misiniz?"},{"s":380,"id":"D5T-203","m":"İş seyahatiyle şehir dışına çıkacağım için cuma günkü dersimi iptal ediyorum."},{"s":381,"id":"D5T-204","m":"Bu haftaki tüm antrenman randevularımı iptal etmenizi rica ediyorum."},{"s":382,"id":"D5T-205","m":"Yarınki seansımın saatini 16:00 yerine 18:30'a alabilir miyiz?"},{"s":383,"id":"D5T-206","m":"Çarşamba günkü birebir dersimi perşembe gününe kaydırmak istiyorum."},{"s":384,"id":"D5T-207","m":"Haftaya tatile gideceğim için salı günkü randevumu iptal edebilir miyiz?"},{"s":385,"id":"D5T-208","m":"Bugün ofiste acil bir toplantım çıktı, Mert hocayla olan çalışmamızı hafta sonuna sarktırsak olur mu?"},{"s":386,"id":"D5T-209","m":"Önümüzdeki iki hafta finallerim başlıyor ve kütüphaneden çıkamayacağım gibi görünüyor."},{"s":387,"id":"D5T-211","m":"Arabam yolda arıza yaptı, çekici bekliyorum ve yetişme şansım kalmadı."},{"s":388,"id":"D5T-212","m":"Yoğun bir proje dönemine girdim, işlerim hafifleyene kadar programıma bir süre ara vereceğim."},{"s":389,"id":"D5T-301","m":"Mevcut salon üyeliğimin bitiş tarihini öğrenebilir miyim?"},{"s":390,"id":"D5T-302","m":"PT paketimde kaç ders hakkım kaldığını kontrol edebilir misiniz?"},{"s":391,"id":"D5T-303","m":"Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?"},{"s":392,"id":"D5T-304","m":"Eğitmenlerle uzaktan takip içeren online üyelik paketiniz var mı?"},{"s":393,"id":"D5T-305","m":"Üniversite öğrencileri için özel bir üyelik seçeneğiniz mevcut mu?"},{"s":394,"id":"D5T-306","m":"Eşler veya aile bireyleri için ortak üyelik paketiniz var mı?"},{"s":395,"id":"D5T-307","m":"Aldığımız 12 derslik özel antrenman paketi kaç ay geçerli oluyor?"},{"s":396,"id":"D5T-308","m":"Az önce turnikeden QR kod okuturken sistem hata verdi ve geçiş yapamadım."},{"s":397,"id":"D5T-309","m":"Yazın bir ay memlekete gideceğim için süremi boşa harcamamak adına ne yapmam gerekiyor?"},{"s":398,"id":"D5T-310","m":"Dönemim bitmek üzere, devam etmeden önce yeni dönem şartlarında bir değişiklik var mı merak ettim."},{"s":399,"id":"D5T-312","m":"Standart salon kaydımla birlikte reformer veya spinning derslerine de ekstra bir işlem yapmadan girebiliyor muyum?"},{"s":400,"id":"D5T-313","m":"İş yerim Kadıköy'e taşındı, buradaki kaydımla oradaki şubenizdeki eğitmenlerle de çalışabilir miyim?"},{"s":401,"id":"D5T-314","m":"Ameliyat sonrası doktorum en az kırk beş gün spor yapma dedi, bu süreyi kurtarabilir miyiz?"},{"s":402,"id":"D5T-401","m":"Aylık spor salonu üyelik ücretiniz ne kadar?"},{"s":403,"id":"D5T-402","m":"Yıllık full üyelik paketinizin fiyatını öğrenebilir miyim?"},{"s":404,"id":"D5T-403","m":"Tek seanslık salon giriş veya ders ücretiniz ne kadar?"},{"s":405,"id":"D5T-404","m":"Eğitmen eşliğinde birebir özel ders ücretleriniz nedir?"},{"s":406,"id":"D5T-405","m":"Aylık grup dersleri paketinin fiyat bilgisini paylaşabilir misiniz?"},{"s":407,"id":"D5T-406","m":"İlk girişte kart veya dosya kayıt ücreti alıyor musunuz?"},{"s":408,"id":"D5T-407","m":"Güncel üyelik ve PT fiyat listenizi gönderebilir misiniz?"},{"s":409,"id":"D5T-408","m":"Bu aralar bütçemi çok zorlayamıyorum, sadece hafta içi gündüzleri gelebileceğim ekonomik bir alternatifiniz var mı?"},{"s":410,"id":"D5T-409","m":"Kız arkadaşımla aynı anda kayıt yaptırırsak ikimize özel bir avantaj sağlanıyor mu?"},{"s":411,"id":"D5T-410","m":"Çalıştığım şirketle salonunuz arasında personel indirimi protokolü bulunup bulunmadığını merak ediyorum."},{"s":412,"id":"D5T-412","m":"Tek seferde 30 derslik PT paketi alırsam birim maliyetimde bir avantaj yakalayabilir miyim?"},{"s":413,"id":"D5T-413","m":"Geçen dönem kayıt olduğum tarifeden yenileme yapma şansım var mıdır?"},{"s":414,"id":"D5T-414","m":"Bu aya özel başlangıç fırsatları veya yeni üye promosyonları mevcut mu?"},{"s":415,"id":"D5T-501","m":"Spor salonunuz haftanın hangi günleri hizmet veriyor?"},{"s":416,"id":"D5T-502","m":"Akşamları saat kaça kadar açık kalıyorsunuz?"},{"s":417,"id":"D5T-503","m":"İş öncesi sabah 08:00'de grup dersiniz var mı?"},{"s":418,"id":"D5T-504","m":"Stüdyonuzda hangi branşlarda grup dersleri düzenleniyor?"},{"s":419,"id":"D5T-505","m":"Haftalık programınızda zumba veya yoga dersi bulunuyor mu?"},{"s":420,"id":"D5T-506","m":"Pazar günleri salonunuz ve eğitmenleriniz açık oluyor mu?"},{"s":421,"id":"D5T-507","m":"Eğitmenlerle yapılan birebir antrenman seansları kaç dakika sürüyor?"},{"s":422,"id":"D5T-508","m":"Kalabalık ortamlarda çalışmayı pek sevmiyorum, salonun en tenha olduğu zaman dilimini tercih ederim."},{"s":423,"id":"D5T-509","m":"Akşam saatlerindeki stüdyo derslerinde kontenjanlar hemen doluyor mu, yer bulmak zor oluyor mu?"},{"s":424,"id":"D5T-510","m":"Hayatında daha önce hiç düzenli spor yapmamış biri olarak kondisyonumu zorlamayacak bir başlangıç arıyorum."},{"s":425,"id":"D5T-511","m":"Sağlıklı kilo vermek ve sıkılaşmak için hocalarınız genelde nasıl bir haftalık sıklık tavsiye ediyor?"},{"s":426,"id":"D5T-512","m":"İleri seviye sporcularla yeni başlayanlar aynı grup dersine mi giriyor yoksa ayrılıyor mu?"},{"s":427,"id":"D5T-514","m":"Kardiyo ve serbest ağırlık alanlarının sıra beklemeden kullanılabildiği vakitler hangileri?"},{"s":428,"id":"D5T-601","m":"Salonunuzda kredi kartı ile ödeme yapabiliyor muyuz?"},{"s":429,"id":"D5T-602","m":"Yıllık üyeliklerde kredi kartına taksit imkanınız var mı?"},{"s":430,"id":"D5T-603","m":"Havale veya EFT ile ödeme yapmak için IBAN bilgilerinizi paylaşır mısınız?"},{"s":431,"id":"D5T-604","m":"Yaptığım PT paketi ödemesinin faturasını mail olarak alabilir miyim?"},{"s":432,"id":"D5T-605","m":"Kayıt ücretini salona geldiğimde nakit olarak ödeyebilir miyim?"},{"s":433,"id":"D5T-606","m":"Uzaktan kartla ödeme yapabilmem için ödeme linki gönderebilir misiniz?"},{"s":434,"id":"D5T-607","m":"Pos cihazınızda banka kartı ile tek çekim geçerli mi?"},{"s":435,"id":"D5T-608","m":"Dün akşam mobil bankacılıktan transfer yapmıştım ama hesaba düşüp düşmediğinden emin olamadım."},{"s":436,"id":"D5T-609","m":"Tayinim çıkarsa kullanmadığım seansların bakiyesi konusunda nasıl bir prosedür uygulanıyor?"},{"s":437,"id":"D5T-610","m":"Sistemden bakiyenizde açık görünüyor diye bir bildirim geldi ama ben tüm tutarı yatırmıştım."},{"s":438,"id":"D5T-611","m":"Maaşım ayın beşinde yatacağı için bu ayki taksitimi birkaç gün gecikmeli yatırabileceğim."},{"s":439,"id":"D5T-612","m":"Başlangıçta kapora vermiştim, paketimi tamamlamak için içeride ne kadar bakiyem kaldı?"},{"s":440,"id":"D5T-613","m":"Kart ekstremi kontrol ederken aynı tutarın iki kere provizyona düştüğünü fark ettim."},{"s":441,"id":"D5T-614","m":"Başta iki parça halinde anlaşmıştık ama kalanını şimdi tek seferde kapatmak istiyorum."},{"s":442,"id":"D5T-701","m":"Soyunma odalarınızda antrenman sonrası duş alma imkanı var mı?"},{"s":443,"id":"D5T-702","m":"Eşyalarımızı koyabileceğimiz kilitli soyunma dolaplarınız mevcut mu?"},{"s":444,"id":"D5T-703","m":"Salonunuza gelen üyeler için ücretsiz otopark alanınız var mı?"},{"s":445,"id":"D5T-704","m":"Spor salonunuzun açık adresini ve konumunu paylaşabilir misiniz?"},{"s":446,"id":"D5T-705","m":"Girişte üyelere temiz antrenman ve duş havlusu veriliyor mu?"},{"s":447,"id":"D5T-706","m":"Tesisinizde sauna veya buhar odası bulunuyor mu?"},{"s":448,"id":"D5T-707","m":"Binanızda tekerlekli sandalye erişimine uygun asansör mevcut mu?"},{"s":449,"id":"D5T-708","m":"Dün akşam soyunma odasındaki bankın üzerinde siyah kulaklık kutumu unutmuşum."},{"s":450,"id":"D5T-709","m":"Beden eğitimi mezunuyum ve pilates sertifikam var, ekibinize katılmak için özgeçmişimi nereye iletebilirim?"},{"s":451,"id":"D5T-710","m":"Bugün stüdyodaki matların üzerinde ter lekeleri vardı ve havalandırma pek çalışmıyordu."},{"s":452,"id":"D5T-711","m":"Akşam yedi civarı salonda adım atacak yer kalmıyor, hiçbir alete sıramız gelmiyor."},{"s":453,"id":"D5T-712","m":"Sabah dersine geldim ama dış kapı hala kapalı olduğu için dışarıda bekliyorum."},{"s":454,"id":"D5T-713","m":"Şehir dışından kuzenim geldi, bugün benimle birlikte içeri girip salonu gezebilir mi?"},{"s":455,"id":"D5T-714","m":"Ben ders yaparken beş yaşındaki kızımın güvenle vakit geçirebileceği bir oyun köşeniz var mı?"}],"alistirma":[{"m":"Aylık üyelik ne kadar?","c":"kolay","a":"Ne sorulduğu sözcüklerden doğrudan okunuyor: aylık ücret. Hiçbir varsayım gerekmiyor."},{"m":"Kampanyanız var mı şu sıralar?","c":"orta","a":"Fiyat sorulduğu doğrudan yazılmamış. 'Kampanya' üzerinden fiyat sorgusu olduğu çıkarılıyor."},{"m":"Perşembe akşamı bir seans ayarlayabilir miyiz?","c":"kolay","a":"İstek açıkça yazılı: seans ayarlanması. Doğrudan okunuyor."},{"m":"Sınav haftam başlıyor, iki hafta ara vermek istiyorum.","c":"orta","a":"Önce bir durum anlatılıyor, istek o durumdan türetiliyor. Çıkarım gerekiyor."},{"m":"Mesaim 16:00'da bitiyor, ona göre bir saat bulabilir misiniz?","c":"orta","a":"İstek doğrudan 'randevu' diye yazılmamış; mesai bitişi üzerinden kurulmuş."}],"siniflar":[{"k":"kolay","t":"niyet, mesajdaki sözcüklerden doğrudan okunuyor; varsayım gerekmiyor"},{"k":"orta","t":"niyet çıkarım gerektiriyor: durum/koşul anlatılıyor ve istek ondan türetiliyor, VEYA mesaj birden fazla sınıfa yakın duruyor"}]};
+  var SURUM = 1;
+  // Depo anahtari etiketleyici koduna gore ayrilir: iki gonullu ayni cihazi
+  // kullanirsa ikincisi birincisinin oturumunu devralmasin.
+  var ANAHTAR_ON = "deney3-etiketleme-v1-";
+  function anahtar(k){ return ANAHTAR_ON + k; }
+
+  function yeniDurum(k){
+    return {
+      kod: k,
+      asama: "alistirma",    // alistirma | gorev | bitis
+      i: 0,
+      yanitlar: {},          // sira -> {sinif, ms, id}
+      alistirmaYanit: {},
+      baslangic: null,
+      bitis: null,
+      gosterildi: 0
+    };
+  }
+  var durum = yeniDurum(null);
+
+  // ---- kalici saklama (kisi basina, tarayicida) ----
+  function kaydet(){
+    if(!durum.kod) return;
+    try{ localStorage.setItem(anahtar(durum.kod), JSON.stringify(durum)); }catch(e){}
+  }
+  function yukle(k){
+    try{
+      var h = localStorage.getItem(anahtar(k));
+      if(!h) return null;
+      var d = JSON.parse(h);
+      if(!d || d.kod !== k) return null;
+      return d;
+    }catch(e){ return null; }
+  }
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  // ---- tanim tablosu ----
+  (function(){
+    var g = "";
+    VERI.siniflar.forEach(function(s){
+      g += "<tr><td>" + s.k + "</td><td>" + s.t + "</td></tr>";
+    });
+    $("tanim-tablo").innerHTML = g;
+  })();
+
+  // ---- secenek dugmeleri ----
+  function secenekleriKur(){
+    var g = "";
+    VERI.siniflar.forEach(function(s, n){
+      g += '<button class="sec" type="button" data-sinif="' + s.k + '" aria-pressed="false">' +
+           '<span class="tus">' + (n+1) + '</span>' +
+           '<span><span class="ad">' + s.k + '</span>' +
+           '<span class="tanim">' + s.t + '</span></span></button>';
+    });
+    $("secenekler").innerHTML = g;
+    Array.prototype.forEach.call($("secenekler").children, function(b){
+      b.addEventListener("click", function(){ sec(b.getAttribute("data-sinif")); });
+    });
+  }
+  secenekleriKur();
+
+  function suAnkiListe(){
+    return durum.asama === "alistirma" ? VERI.alistirma : VERI.maddeler;
+  }
+
+  function ciz(){
+    var liste = suAnkiListe();
+    var n = liste.length;
+    var madde = liste[durum.i];
+    var alistirmaMi = durum.asama === "alistirma";
+
+    $("asama-rozet").textContent = alistirmaMi ? "Alıştırma" : "Etiketleme";
+    $("sayac").textContent = (durum.i + 1) + " / " + n;
+    $("cubuk").style.width = ((durum.i) / n * 100) + "%";
+    $("mesaj").textContent = madde.m;
+
+    var secili = alistirmaMi
+      ? durum.alistirmaYanit[durum.i]
+      : (durum.yanitlar[madde.s] || {}).sinif;
+
+    Array.prototype.forEach.call($("secenekler").children, function(b){
+      var k = b.getAttribute("data-sinif");
+      b.setAttribute("aria-pressed", k === secili ? "true" : "false");
+      b.classList.remove("dogru","yanlis");
+      if(alistirmaMi && secili){
+        if(k === madde.c) b.classList.add("dogru");
+        else if(k === secili) b.classList.add("yanlis");
+      }
+    });
+
+    var gb = $("geribildirim");
+    if(alistirmaMi && secili){
+      var dogruMu = secili === madde.c;
+      gb.innerHTML = "<b>" + (dogruMu ? "Doğru." : "Doğrusu " + madde.c + ".") +
+                     "</b> " + madde.a;
+      gb.hidden = false;
+    } else {
+      gb.hidden = true;
+    }
+
+    $("geri").disabled = (durum.i === 0);
+    $("ileri").disabled = !secili;
+    $("ileri").textContent = (durum.i === n - 1)
+      ? (alistirmaMi ? "Etiketlemeye başla" : "Bitir")
+      : "Sonraki";
+    durum.gosterildi = Date.now();
+  }
+
+  function sec(sinif){
+    var liste = suAnkiListe();
+    var madde = liste[durum.i];
+    if(durum.asama === "alistirma"){
+      durum.alistirmaYanit[durum.i] = sinif;
+      kaydet(); ciz();
+      return;
+    }
+    var ms = durum.gosterildi ? (Date.now() - durum.gosterildi) : null;
+    durum.yanitlar[madde.s] = { sinif: sinif, ms: ms, id: madde.id };
+    kaydet();
+    ciz();
+    // kisa bir gecikmeyle ilerle; yanlis dokunus "Geri" ile duzeltilebilir
+    var o = durum.i;
+    setTimeout(function(){
+      if(durum.i === o && durum.asama === "gorev") ileri();
+    }, 320);
+  }
+
+  function ileri(){
+    var liste = suAnkiListe();
+    if(durum.i < liste.length - 1){
+      durum.i++; kaydet(); ciz();
+      window.scrollTo({top:0, behavior:"instant"});
+      return;
+    }
+    if(durum.asama === "alistirma"){
+      durum.asama = "gorev";
+      durum.i = 0;
+      durum.baslangic = durum.baslangic || new Date().toISOString();
+      kaydet(); ciz();
+      window.scrollTo({top:0, behavior:"instant"});
+      return;
+    }
+    bitir();
+  }
+
+  function geri(){
+    if(durum.i > 0){ durum.i--; kaydet(); ciz(); }
+  }
+
+  function sureMetni(sn){
+    var d = Math.floor(sn/60), s = Math.round(sn%60);
+    return d > 0 ? (d + " dk " + s + " sn") : (s + " sn");
+  }
+
+  function sonucMetni(){
+    var bitis = durum.bitis || new Date().toISOString();
+    var sat = [];
+    sat.push("### DENEY5 ARASTIRMACI ZORLUK ATAMASI ###");
+    sat.push("etiketleyici: " + durum.kod);
+    sat.push("surum: " + SURUM);
+    sat.push("baslangic: " + (durum.baslangic || "-"));
+    sat.push("bitis: " + bitis);
+    var tsn = (durum.baslangic)
+      ? (new Date(bitis) - new Date(durum.baslangic)) / 1000 : 0;
+    sat.push("toplam_saniye: " + Math.round(tsn));
+    sat.push("--- yanitlar (sira|olay_id|sinif|ms) ---");
+    VERI.maddeler.forEach(function(m){
+      var y = durum.yanitlar[m.s];
+      sat.push(m.s + "|" + m.id + "|" + (y ? y.sinif : "YOK") +
+               "|" + (y && y.ms != null ? y.ms : ""));
+    });
+    sat.push("### SON ###");
+    return sat.join("\n");
+  }
+
+  function bitir(){
+    durum.asama = "bitis";
+    durum.bitis = durum.bitis || new Date().toISOString();
+    kaydet();
+    $("gorev").hidden = true;
+    $("giris").hidden = true;
+    $("bitis").hidden = false;
+    var tsn = (durum.baslangic)
+      ? (new Date(durum.bitis) - new Date(durum.baslangic)) / 1000 : 0;
+    var sayi = Object.keys(durum.yanitlar).length || 1;
+    $("o-kod").textContent = durum.kod || "—";
+    $("o-sure").textContent = sureMetni(tsn);
+    $("o-ortalama").textContent = Math.round(tsn / sayi) + " sn";
+    $("sonuc").value = sonucMetni();
+    window.scrollTo({top:0, behavior:"instant"});
+  }
+
+  // ---- giris ekrani ----
+  ["B","C"].forEach(function(k){
+    $("kod-" + k).addEventListener("click", function(){
+      var kayitli = yukle(k);
+      durum = kayitli || yeniDurum(k);
+      $("kod-B").classList.toggle("birincil", k === "B");
+      $("kod-C").classList.toggle("birincil", k === "C");
+      $("basla").disabled = false;
+      var sayi = Object.keys(durum.yanitlar || {}).length;
+      if(kayitli && (sayi > 0 || durum.asama !== "alistirma")){
+        $("basla").textContent = "Devam et";
+        $("giris-ipucu").textContent = "Etiketleyici " + k + ", " + sayi +
+          " mesaj etiketlenmiş. Kaldığın yerden devam edeceksin.";
+      } else {
+        $("basla").textContent = "Alıştırmaya başla";
+        $("giris-ipucu").textContent = "Etiketleyici " + k + " olarak başlayacaksın";
+      }
+      kaydet();
+    });
+  });
+
+  $("basla").addEventListener("click", function(){
+    $("giris").hidden = true;
+    if(durum.asama === "bitis"){ bitir(); return; }
+    $("gorev").hidden = false;
+    kaydet(); ciz();
+  });
+
+  $("ileri").addEventListener("click", ileri);
+  $("geri").addEventListener("click", geri);
+  $("tekrar").addEventListener("click", function(){
+    durum.asama = "gorev"; durum.i = 0;
+    $("bitis").hidden = true; $("gorev").hidden = false;
+    kaydet(); ciz();
+  });
+
+  $("kopyala").addEventListener("click", function(){
+    var metin = $("sonuc").value;
+    var bitti = function(){ $("kopya-durum").textContent = "Kopyalandı. Şimdi yapıştır."; };
+    var basarisiz = function(){
+      $("sonuc").focus(); $("sonuc").select();
+      $("kopya-durum").textContent = "Kopyalanamadı — kutu seçildi, elle kopyala.";
+    };
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(metin).then(bitti, basarisiz);
+      } else { basarisiz(); }
+    }catch(e){ basarisiz(); }
+  });
+
+  document.addEventListener("keydown", function(e){
+    if($("gorev").hidden) return;
+    if(e.target && /^(TEXTAREA|INPUT)$/.test(e.target.tagName)) return;
+    if(e.key >= "1" && e.key <= "7"){
+      var n = parseInt(e.key, 10) - 1;
+      if(VERI.siniflar[n]){ e.preventDefault(); sec(VERI.siniflar[n].k); }
+    } else if(e.key === "Enter"){
+      if(!$("ileri").disabled){ e.preventDefault(); ileri(); }
+    } else if(e.key === "Backspace"){
+      e.preventDefault(); geri();
+    }
+  });
+
+  // Yarida kalmis oturum, kod secildiginde geri yuklenir (yukaridaki
+  // dinleyici). Acilista hangi gonullunun oturdugu bilinmedigi icin
+  // otomatik geri yukleme YAPILMAZ.
+})();
+</script>
