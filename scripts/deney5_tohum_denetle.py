@@ -40,8 +40,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from zorluk_puanla import puanla, OLCUTLER, ESIK_ZOR  # noqa: E402
 from anahtar_kelime_temel import sade  # noqa: E402
 
-TEKRAR_ESIGI = 0.85  # on kayit §5.3
+TEKRAR_ESIGI = 0.85      # on kayit §5.3
 SATIR_BASINA_SINIF = 20
+BASKIN_KOK_ORANI = 0.50  # bir kok, sinifin yarisindan fazlasinda gecmemeli
+
+SINIF_SIRASI = ["randevu_talebi", "randevu_iptal", "uyelik_sorgu", "fiyat_sorgu",
+                "program_bilgi", "odeme", "diger"]
 
 
 def ngram(metin, n=3):
@@ -162,11 +166,48 @@ def main():
             print("   %s  ->  %s" % (", ".join(idler), m[:60]))
         print()
 
-    # -------------------------------------------------------- 5. dagilimlar
+    # ------------------------------------------------- 5. sozcuk cesitliligi
+    #
+    # On calismada olculen olcut: mevcut korpusta randevu_talebi sinifinin 54
+    # mesajinda "randevu" kelimesi yalnizca %22'sinde gecmektedir. Bir sinifin
+    # mesajlarinin yarisindan fazlasi ayni kokü tasiyorsa korpus tek bir kalibin
+    # suslemesine donusmus demektir; siniflandirma gorevi kelime aramaya
+    # indirgenir ve olcum bilgi tasimaz.
+    print("SOZCUK CESITLILIGI (bir kok sinifin %d%%'inden fazlasinda gecmemeli)"
+          % int(BASKIN_KOK_ORANI * 100))
+    baskin_var = False
+    for s in SINIF_SIRASI:
+        alt = [r for r in dolu if r["sinif"] == s]
+        if len(alt) < 5:
+            continue
+        kok = collections.Counter()
+        for r in alt:
+            gorulen = {w[:5] for w in __import__("re").findall(r"[a-z]+", sade(r["metin"])) if len(w) >= 4}
+            for k in gorulen:
+                kok[k] += 1
+        asan = [(k, n) for k, n in kok.most_common(6) if n / len(alt) > BASKIN_KOK_ORANI]
+        if asan:
+            baskin_var = True
+            print("   %-16s n=%-3d baskin kok: %s" % (s, len(alt),
+                  ", ".join("%s %d/%d (%%%.0f)" % (k, n, len(alt), 100.0 * n / len(alt))
+                            for k, n in asan)))
+        else:
+            ilk = kok.most_common(1)
+            bilgi = ("en sik: %s %d/%d" % (ilk[0][0], ilk[0][1], len(alt))) if ilk else ""
+            print("   %-16s n=%-3d tamam   %s" % (s, len(alt), bilgi))
+    if baskin_var:
+        sorun += 1
+        print()
+        print("   Baskin kok, mesajlarin tek bir kalibin varyasyonu oldugunu gosterir.")
+        print("   Cozum: musteri_durumu sutunundaki duruma odaklanip o durumu")
+        print("   anlatan farkli bir fiil/isim secin; sinif adindaki kelimeyi")
+        print("   kullanmak zorunda degilsiniz.")
+    print()
+
+    # -------------------------------------------------------- 6. dagilimlar
     print("DAGILIM (yazilan satirlar)")
     print("   %-16s %6s %6s %6s %6s" % ("sinif", "kolay", "orta", "zor", "toplam"))
-    for s in ["randevu_talebi", "randevu_iptal", "uyelik_sorgu", "fiyat_sorgu",
-              "program_bilgi", "odeme", "diger"]:
+    for s in SINIF_SIRASI:
         alt = [r for r in dolu if r["sinif"] == s]
         c = collections.Counter(r["hedef_zorluk"] for r in alt)
         print("   %-16s %6d %6d %6d %6d"
