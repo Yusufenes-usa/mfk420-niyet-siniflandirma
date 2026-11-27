@@ -57,16 +57,31 @@ where olay_id like 'D5T-%' or olay_id like 'D5K-%';
 --      geregi), o yuzden son sutunda disarida birakilmistir.
 
 -- B3. Olcum satirlari ve maliyet
-select count(*)                       as olcum_satiri,
-       count(distinct olay_id)         as ayri_olay,
-       sum(girdi_token)                as girdi_token,
-       sum(cikti_token)                as cikti_token,
-       round(sum(maliyet_usd), 4)      as toplam_usd,
-       round(avg(sure_ms))             as ort_sure_ms,
-       max(sure_ms)                    as en_uzun_ms,
-       count(*) filter (where durum <> 'basarili') as basarisiz
-from public.olcum_hafta7_wf03
-where olay_id like 'D5T-%' or olay_id like 'D5K-%';
+-- DIKKAT: canli olcum public.workflow_runs tablosuna yazilir.
+-- public.olcum_hafta7_wf03 Hafta 7'den kalma dondurulmus bir anlik
+-- goruntudur ve yeni kosulari ICERMEZ.
+select count(*)                        as kosu_satiri,
+       count(distinct olay_id)          as ayri_olay,
+       sum(girdi_token)                 as girdi_token,
+       sum(cikti_token)                 as cikti_token,
+       round(sum(maliyet_usd), 4)       as toplam_usd,
+       round(avg(sure_ms))              as ort_sure_ms,
+       max(sure_ms)                     as en_uzun_ms,
+       count(*) filter (where durum <> 'basarili') as basarisiz_kosu
+from public.workflow_runs
+where is_akisi_kodu = 'WF-03'
+  and (olay_id like 'D5T-%' or olay_id like 'D5K-%');
+
+-- B4. Birden fazla deneme gerektiren olaylar (teknik hata izi)
+select olay_id, count(*) as deneme, max(deneme_sayisi) as son_deneme,
+       string_agg(distinct durum, ', ') as durumlar,
+       max(hata_mesaji) as ornek_hata
+from public.workflow_runs
+where is_akisi_kodu = 'WF-03'
+  and (olay_id like 'D5T-%' or olay_id like 'D5K-%')
+group by olay_id
+having count(*) > 1 or max(deneme_sayisi) > 1
+order by deneme desc, olay_id;
 
 
 -- ---------------------------------------------------------------------
@@ -74,17 +89,26 @@ where olay_id like 'D5T-%' or olay_id like 'D5K-%';
 -- ---------------------------------------------------------------------
 -- Supabase SQL Editor'de sonucu "Download CSV" ile indirebilir veya
 -- tabloyu secip kopyalayabilirsiniz. Sutun sirasi onemlidir, degistirmeyin.
+-- Her mesaj icin EN SON kosu satiri alinir (bir mesaj birden fazla kez
+-- denenmis olabilir). Kaynak tablo public.workflow_runs'dir.
 select m.olay_id,
        m.niyet                 as model_tahmini,
        m.niyet_guveni          as model_guveni,
        m.insan_incelemesi,
-       o.sure_ms,
-       o.girdi_token,
-       o.cikti_token,
-       o.maliyet_usd,
-       o.model
+       w.sure_ms,
+       w.girdi_token,
+       w.cikti_token,
+       w.maliyet_usd,
+       w.model
 from public.messages m
-left join public.olcum_hafta7_wf03 o on o.olay_id = m.olay_id
+left join lateral (
+  select w2.*
+  from public.workflow_runs w2
+  where w2.olay_id = m.olay_id
+    and w2.is_akisi_kodu = 'WF-03'
+  order by w2.baslangic desc
+  limit 1
+) w on true
 where m.olay_id like 'D5T-%' or m.olay_id like 'D5K-%'
 order by m.olay_id;
 -- beklenen: 700 satir
