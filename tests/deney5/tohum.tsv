@@ -1,0 +1,141 @@
+olay_id	sinif	hedef_zorluk	eksen	metin
+D5T-101	randevu_talebi	kolay	resmi, kisa, ciplak soru	
+D5T-102	randevu_talebi	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-103	randevu_talebi	kolay	resmi, gerekce/baglam eklenmis	
+D5T-104	randevu_talebi	kolay	gunluk dil ama kurallı yazim	
+D5T-105	randevu_talebi	kolay	selamlama ile baslayan	
+D5T-106	randevu_talebi	kolay	uzun, iki cumle	
+D5T-107	randevu_talebi	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-108	randevu_talebi	orta	durum anlatip istegi ima eden	
+D5T-109	randevu_talebi	orta	kosullu: '...olursa / ...alirsam'	
+D5T-110	randevu_talebi	orta	iki sinifa yakin duran	
+D5T-111	randevu_talebi	orta	karsilastirma isteyen	
+D5T-112	randevu_talebi	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-113	randevu_talebi	orta	gerekceli istek	
+D5T-114	randevu_talebi	orta	genel / belirsiz sorulmus	
+D5T-115	randevu_talebi	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-116	randevu_talebi	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-117	randevu_talebi	zor	anahtar kelime yok, tamamen dolayli	
+D5T-118	randevu_talebi	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-119	randevu_talebi	zor	olumsuzlama veya kosul iceren	
+D5T-120	randevu_talebi	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
+D5T-201	randevu_iptal	kolay	resmi, kisa, ciplak soru	
+D5T-202	randevu_iptal	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-203	randevu_iptal	kolay	resmi, gerekce/baglam eklenmis	
+D5T-204	randevu_iptal	kolay	gunluk dil ama kurallı yazim	
+D5T-205	randevu_iptal	kolay	selamlama ile baslayan	
+D5T-206	randevu_iptal	kolay	uzun, iki cumle	
+D5T-207	randevu_iptal	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-208	randevu_iptal	orta	durum anlatip istegi ima eden	
+D5T-209	randevu_iptal	orta	kosullu: '...olursa / ...alirsam'	
+D5T-210	randevu_iptal	orta	iki sinifa yakin duran	
+D5T-211	randevu_iptal	orta	karsilastirma isteyen	
+D5T-212	randevu_iptal	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-213	randevu_iptal	orta	gerekceli istek	
+D5T-214	randevu_iptal	orta	genel / belirsiz sorulmus	
+D5T-215	randevu_iptal	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-216	randevu_iptal	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-217	randevu_iptal	zor	anahtar kelime yok, tamamen dolayli	
+D5T-218	randevu_iptal	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-219	randevu_iptal	zor	olumsuzlama veya kosul iceren	
+D5T-220	randevu_iptal	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
+D5T-301	uyelik_sorgu	kolay	resmi, kisa, ciplak soru	
+D5T-302	uyelik_sorgu	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-303	uyelik_sorgu	kolay	resmi, gerekce/baglam eklenmis	
+D5T-304	uyelik_sorgu	kolay	gunluk dil ama kurallı yazim	
+D5T-305	uyelik_sorgu	kolay	selamlama ile baslayan	
+D5T-306	uyelik_sorgu	kolay	uzun, iki cumle	
+D5T-307	uyelik_sorgu	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-308	uyelik_sorgu	orta	durum anlatip istegi ima eden	
+D5T-309	uyelik_sorgu	orta	kosullu: '...olursa / ...alirsam'	
+D5T-310	uyelik_sorgu	orta	iki sinifa yakin duran	
+D5T-311	uyelik_sorgu	orta	karsilastirma isteyen	
+D5T-312	uyelik_sorgu	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-313	uyelik_sorgu	orta	gerekceli istek	
+D5T-314	uyelik_sorgu	orta	genel / belirsiz sorulmus	
+D5T-315	uyelik_sorgu	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-316	uyelik_sorgu	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-317	uyelik_sorgu	zor	anahtar kelime yok, tamamen dolayli	
+D5T-318	uyelik_sorgu	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-319	uyelik_sorgu	zor	olumsuzlama veya kosul iceren	
+D5T-320	uyelik_sorgu	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
+D5T-401	fiyat_sorgu	kolay	resmi, kisa, ciplak soru	
+D5T-402	fiyat_sorgu	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-403	fiyat_sorgu	kolay	resmi, gerekce/baglam eklenmis	
+D5T-404	fiyat_sorgu	kolay	gunluk dil ama kurallı yazim	
+D5T-405	fiyat_sorgu	kolay	selamlama ile baslayan	
+D5T-406	fiyat_sorgu	kolay	uzun, iki cumle	
+D5T-407	fiyat_sorgu	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-408	fiyat_sorgu	orta	durum anlatip istegi ima eden	
+D5T-409	fiyat_sorgu	orta	kosullu: '...olursa / ...alirsam'	
+D5T-410	fiyat_sorgu	orta	iki sinifa yakin duran	
+D5T-411	fiyat_sorgu	orta	karsilastirma isteyen	
+D5T-412	fiyat_sorgu	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-413	fiyat_sorgu	orta	gerekceli istek	
+D5T-414	fiyat_sorgu	orta	genel / belirsiz sorulmus	
+D5T-415	fiyat_sorgu	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-416	fiyat_sorgu	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-417	fiyat_sorgu	zor	anahtar kelime yok, tamamen dolayli	
+D5T-418	fiyat_sorgu	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-419	fiyat_sorgu	zor	olumsuzlama veya kosul iceren	
+D5T-420	fiyat_sorgu	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
+D5T-501	program_bilgi	kolay	resmi, kisa, ciplak soru	
+D5T-502	program_bilgi	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-503	program_bilgi	kolay	resmi, gerekce/baglam eklenmis	
+D5T-504	program_bilgi	kolay	gunluk dil ama kurallı yazim	
+D5T-505	program_bilgi	kolay	selamlama ile baslayan	
+D5T-506	program_bilgi	kolay	uzun, iki cumle	
+D5T-507	program_bilgi	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-508	program_bilgi	orta	durum anlatip istegi ima eden	
+D5T-509	program_bilgi	orta	kosullu: '...olursa / ...alirsam'	
+D5T-510	program_bilgi	orta	iki sinifa yakin duran	
+D5T-511	program_bilgi	orta	karsilastirma isteyen	
+D5T-512	program_bilgi	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-513	program_bilgi	orta	gerekceli istek	
+D5T-514	program_bilgi	orta	genel / belirsiz sorulmus	
+D5T-515	program_bilgi	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-516	program_bilgi	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-517	program_bilgi	zor	anahtar kelime yok, tamamen dolayli	
+D5T-518	program_bilgi	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-519	program_bilgi	zor	olumsuzlama veya kosul iceren	
+D5T-520	program_bilgi	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
+D5T-601	odeme	kolay	resmi, kisa, ciplak soru	
+D5T-602	odeme	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-603	odeme	kolay	resmi, gerekce/baglam eklenmis	
+D5T-604	odeme	kolay	gunluk dil ama kurallı yazim	
+D5T-605	odeme	kolay	selamlama ile baslayan	
+D5T-606	odeme	kolay	uzun, iki cumle	
+D5T-607	odeme	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-608	odeme	orta	durum anlatip istegi ima eden	
+D5T-609	odeme	orta	kosullu: '...olursa / ...alirsam'	
+D5T-610	odeme	orta	iki sinifa yakin duran	
+D5T-611	odeme	orta	karsilastirma isteyen	
+D5T-612	odeme	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-613	odeme	orta	gerekceli istek	
+D5T-614	odeme	orta	genel / belirsiz sorulmus	
+D5T-615	odeme	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-616	odeme	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-617	odeme	zor	anahtar kelime yok, tamamen dolayli	
+D5T-618	odeme	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-619	odeme	zor	olumsuzlama veya kosul iceren	
+D5T-620	odeme	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
+D5T-701	diger	kolay	resmi, kisa, ciplak soru	
+D5T-702	diger	kolay	resmi, kisa, ciplak soru - farkli alt konu	
+D5T-703	diger	kolay	resmi, gerekce/baglam eklenmis	
+D5T-704	diger	kolay	gunluk dil ama kurallı yazim	
+D5T-705	diger	kolay	selamlama ile baslayan	
+D5T-706	diger	kolay	uzun, iki cumle	
+D5T-707	diger	kolay	somut ayrinti iceren (tarih / paket / saat)	
+D5T-708	diger	orta	durum anlatip istegi ima eden	
+D5T-709	diger	orta	kosullu: '...olursa / ...alirsam'	
+D5T-710	diger	orta	iki sinifa yakin duran	
+D5T-711	diger	orta	karsilastirma isteyen	
+D5T-712	diger	orta	dolayli soru: 'acaba ... mumkun mu'	
+D5T-713	diger	orta	gerekceli istek	
+D5T-714	diger	orta	genel / belirsiz sorulmus	
+D5T-715	diger	zor	cok kisa: 3 sozcuk veya daha az, kucuk harf	
+D5T-716	diger	zor	yazim hatali + ASCII indirgenmis (i yerine i, s yerine s)	
+D5T-717	diger	zor	anahtar kelime yok, tamamen dolayli	
+D5T-718	diger	zor	cok niyetli: 'bide / bir de / ayrica' ile ikinci talep	
+D5T-719	diger	zor	olumsuzlama veya kosul iceren	
+D5T-720	diger	zor	baglam gerektiren: 'benimki / o gun / aynisi'	
