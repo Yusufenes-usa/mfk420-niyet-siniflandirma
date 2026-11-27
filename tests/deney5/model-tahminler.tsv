@@ -1,0 +1,701 @@
+olay_id	sinif	metin	bant	bolme	tohum_id	kaynak	model_tahmini	model_guveni	insan_incelemesi	dogru_mu	sure_ms	maliyet_usd	model
+D5K-101-1	randevu_talebi	Yarın akşam altıya yer ayırtmak istiyorum.	standart	dogrulama	D5T-101	varyant	randevu_talebi	0.96	hayir	evet	null	null	null
+D5K-101-2	randevu_talebi	Yarın on sekize kayıt yapalım.	standart	dogrulama	D5T-101	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-101-3	randevu_talebi	Randevu almak istiyorum.	zor	dogrulama	D5T-101	varyant	randevu_talebi	0.97	hayir	evet	null	null	null
+D5K-101-4	randevu_talebi	yarin aksm 6 ya yazdrn	zor	dogrulama	D5T-101	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-102-1	randevu_talebi	Pazartesi tanışma dersine katılabilir miyim?	standart	egitim	D5T-102	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-102-2	randevu_talebi	Pazartesi deneme dersi olur mu?	zor	egitim	D5T-102	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-102-3	randevu_talebi	Deneme dersi alalım.	zor	egitim	D5T-102	varyant	randevu_talebi	0.92	hayir	evet	null	null	null
+D5K-102-4	randevu_talebi	pazrtesi denme dersi varmi	zor	egitim	D5T-102	varyant	program_bilgi	0.88	hayir	hayir	null	null	null
+D5K-103-1	randevu_talebi	Cumartesi müsait saatiniz var mı?	standart	egitim	D5T-103	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-103-2	randevu_talebi	Hafta sonu çalışma olur mu?	standart	egitim	D5T-103	varyant	program_bilgi	0.85	hayir	hayir	null	null	null
+D5K-103-3	randevu_talebi	Cumartesi müsait misiniz acaba?	standart	egitim	D5T-103	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-103-4	randevu_talebi	cmrtsi icin yer varmi	zor	egitim	D5T-103	varyant	randevu_talebi	0.88	hayir	evet	null	null	null
+D5K-104-1	randevu_talebi	Sabah yedi buçuk uygun mudur?	standart	egitim	D5T-104	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-104-2	randevu_talebi	Sabah dersi için yer alalım.	standart	egitim	D5T-104	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-104-3	randevu_talebi	Sabah müsait misiniz?	standart	egitim	D5T-104	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-104-4	randevu_talebi	sabh 7 30 a yazdrn	zor	egitim	D5T-104	varyant	randevu_talebi	0.95	hayir	evet	null	null	null
+D5K-105-1	randevu_talebi	Spinning dersine kayıt olmak istiyorum.	standart	egitim	D5T-105	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-105-2	randevu_talebi	Akşam spinning yeri kaldı mı?	standart	egitim	D5T-105	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-105-3	randevu_talebi	Spinning dersine yazdırabilir misiniz?	standart	egitim	D5T-105	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-105-4	randevu_talebi	spining dersne katilmk istyorm	zor	egitim	D5T-105	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-106-1	randevu_talebi	İlk ölçüm için gün verebilir misiniz?	standart	test	D5T-106	varyant	randevu_talebi	0.88	hayir	evet	null	null	null
+D5K-106-2	randevu_talebi	Ödeme sonrası gün alalım.	standart	test	D5T-106	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-106-3	randevu_talebi	Randevu açalım lütfen.	standart	test	D5T-106	varyant	randevu_talebi	0.97	hayir	evet	null	null	null
+D5K-106-4	randevu_talebi	yeni kyt oldm ilk dersi ayrlalim	zor	test	D5T-106	varyant	randevu_talebi	0.94	hayir	evet	null	null	null
+D5K-107-1	randevu_talebi	Reformer yarın müsait mi?	standart	egitim	D5T-107	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-107-2	randevu_talebi	Reformer için yer ayıralım lütfen.	standart	egitim	D5T-107	varyant	randevu_talebi	0.96	hayir	evet	null	null	null
+D5K-107-3	randevu_talebi	Yarın reformer boş mudur acaba?	standart	egitim	D5T-107	varyant	program_bilgi	0.6	evet	hayir	null	null	null
+D5K-107-4	randevu_talebi	yarin reformr boş mu	standart	egitim	D5T-107	varyant	program_bilgi	0.6	evet	hayir	null	null	null
+D5K-108-1	randevu_talebi	Hangi gün gelmem uygun olur?	standart	egitim	D5T-108	varyant	randevu_talebi	0.7	hayir	evet	null	null	null
+D5K-108-2	randevu_talebi	İlk defa geleceğim, gün önerir misiniz?	standart	egitim	D5T-108	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-108-3	randevu_talebi	Hangi gün müsaitsiniz?	standart	egitim	D5T-108	varyant	randevu_talebi	0.78	hayir	evet	null	null	null
+D5K-108-4	randevu_talebi	ilk kez gelicem hangi gun uygn	zor	egitim	D5T-108	varyant	randevu_talebi	0.75	hayir	evet	null	null	null
+D5K-109-1	randevu_talebi	Yediden sonra çalışabileceğim saat var mı?	standart	test	D5T-109	varyant	program_bilgi	0.85	hayir	hayir	null	null	null
+D5K-109-2	randevu_talebi	Mesai sonrası yer bulabilir miyiz?	standart	test	D5T-109	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-109-3	randevu_talebi	Yediden sonra boş yeriniz var mı?	standart	test	D5T-109	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-109-4	randevu_talebi	isten cikinca gelcem saat ayarlalim	zor	test	D5T-109	varyant	randevu_talebi	0.9	hayir	evet	null	null	null
+D5K-110-1	randevu_talebi	Fizyoterapi sonrası hafif programla dönmek istiyorum.	standart	egitim	D5T-110	varyant	program_bilgi	0.6	evet	hayir	null	null	null
+D5K-110-2	randevu_talebi	Kalan seansım için gün alalım.	standart	egitim	D5T-110	varyant	randevu_talebi	0.92	hayir	evet	null	null	null
+D5K-110-3	randevu_talebi	Hafif tempoda başlamak istiyorum.	standart	egitim	D5T-110	varyant	program_bilgi	0.6	evet	hayir	null	null	null
+D5K-110-4	randevu_talebi	bel fitigim gecti gun alalim	zor	egitim	D5T-110	varyant	randevu_talebi	0.88	hayir	evet	null	null	null
+D5K-111-1	randevu_talebi	Postür analizi için eğitmenle gün ayarlayalım.	standart	egitim	D5T-111	varyant	randevu_talebi	0.92	hayir	evet	null	null	null
+D5K-111-2	randevu_talebi	Doktor duruş analizi önerdi.	standart	egitim	D5T-111	varyant	diger	0.85	hayir	hayir	null	null	null
+D5K-111-3	randevu_talebi	Postür analizi için gün alalım.	standart	egitim	D5T-111	varyant	randevu_talebi	0.95	hayir	evet	null	null	null
+D5K-111-4	randevu_talebi	doktr analiz istedi gun verr misiniz	zor	egitim	D5T-111	varyant	randevu_talebi	0.7	hayir	evet	null	null	null
+D5K-112-1	randevu_talebi	Boş olduğunuz saati siz seçebilirsiniz.	standart	egitim	D5T-112	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-112-2	randevu_talebi	Bu hafta müsaitim, siz ayarlayın.	standart	egitim	D5T-112	varyant	randevu_talebi	0.9	hayir	evet	null	null	null
+D5K-112-3	randevu_talebi	Siz randevu ayarlayın.	standart	egitim	D5T-112	varyant	randevu_talebi	0.97	hayir	evet	null	null	null
+D5K-112-4	randevu_talebi	tum hafta bostayim siz bakin	zor	egitim	D5T-112	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-113-1	randevu_talebi	Salı ve perşembe sabitleyebilir miyiz?	standart	dogrulama	D5T-113	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-113-2	randevu_talebi	Bu hafta bir gün ayarlayalım.	standart	dogrulama	D5T-113	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-113-3	randevu_talebi	Salı perşembe yazdırabilir misiniz?	standart	dogrulama	D5T-113	varyant	randevu_talebi	0.7	hayir	evet	null	null	null
+D5K-113-4	randevu_talebi	her hafta ayni gun olsn	zor	dogrulama	D5T-113	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-114-1	randevu_talebi	Cuma günü için gün ayırtmak istiyorum.	standart	egitim	D5T-114	varyant	randevu_talebi	0.9	hayir	evet	null	null	null
+D5K-114-2	randevu_talebi	Cuma izinliyim, o günü kullanalım.	standart	egitim	D5T-114	varyant	randevu_talebi	0.8	hayir	evet	null	null	null
+D5K-114-3	randevu_talebi	Cuma için gün verebilir misiniz?	standart	egitim	D5T-114	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-114-4	randevu_talebi	cuma izn aldim gun verin	zor	egitim	D5T-114	varyant	randevu_iptal	0.8	hayir	hayir	null	null	null
+D5K-115-1	randevu_talebi	Bugün boş yeriniz var mı?	standart	test	D5T-115	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-115-2	randevu_talebi	Son dakika yer olur mu?	zor	test	D5T-115	varyant	randevu_talebi	0.78	hayir	evet	null	null	null
+D5K-115-3	randevu_talebi	Bugüne bakabilir misiniz acaba?	standart	test	D5T-115	varyant	program_bilgi	0.4	evet	hayir	null	null	null
+D5K-115-4	randevu_talebi	bugne bir bakn yer varmi	zor	test	D5T-115	varyant	randevu_talebi	0.8	hayir	evet	null	null	null
+D5K-116-1	randevu_talebi	İki kişilik yer ayırtabilir miyiz?	standart	egitim	D5T-116	varyant	randevu_talebi	0.9	hayir	evet	null	null	null
+D5K-116-2	randevu_talebi	Misafirim için yer alalım.	standart	egitim	D5T-116	varyant	randevu_talebi	0.7	hayir	evet	null	null	null
+D5K-116-3	randevu_talebi	İki kişilik randevu.	standart	egitim	D5T-116	varyant	randevu_talebi	0.75	hayir	evet	null	null	null
+D5K-116-4	randevu_talebi	arkdasimla gelcez yer varmi	zor	egitim	D5T-116	varyant	randevu_talebi	0.55	evet	evet	null	null	null
+D5K-117-1	randevu_talebi	Özel ders için gün alabilir miyim?	standart	egitim	D5T-117	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-117-2	randevu_talebi	Özel ders için gün alalım.	standart	egitim	D5T-117	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-117-3	randevu_talebi	Özel ders randevusu.	standart	egitim	D5T-117	varyant	randevu_talebi	0.93	hayir	evet	null	null	null
+D5K-117-4	randevu_talebi	ozel ders gunu verr misiniz	zor	egitim	D5T-117	varyant	program_bilgi	0.85	hayir	hayir	null	null	null
+D5K-118-1	randevu_talebi	Grup saatlerini öğrenip yarına yer ayırtalım.	standart	egitim	D5T-118	varyant	randevu_talebi	0.8	hayir	evet	null	null	null
+D5K-118-2	randevu_talebi	Ders çizelgesi lazım, bir de yarına yazalım.	zor	egitim	D5T-118	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-118-3	randevu_talebi	Saatleri atın, bir de yer ayıralım.	standart	egitim	D5T-118	varyant	randevu_talebi	0.8	hayir	evet	null	null	null
+D5K-118-4	randevu_talebi	saatleri atin bir de yarin icin yazdrin	zor	egitim	D5T-118	varyant	program_bilgi	0.95	hayir	hayir	null	null	null
+D5K-119-1	randevu_talebi	Yirmi sonrası boş saatiniz var mı?	standart	egitim	D5T-119	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-119-2	randevu_talebi	Akşam geç saatte yer olur mu?	standart	egitim	D5T-119	varyant	randevu_talebi	0.6	evet	evet	null	null	null
+D5K-119-3	randevu_talebi	Akşam sekizden sonrası?	zor	egitim	D5T-119	varyant	program_bilgi	0.55	evet	hayir	null	null	null
+D5K-119-4	randevu_talebi	gunduz olmaz aksam 8 den sonra	zor	egitim	D5T-119	varyant	randevu_talebi	0.72	hayir	evet	null	null	null
+D5K-120-1	randevu_talebi	Eşimle birlikte aynı seansa girebilir miyiz?	standart	dogrulama	D5T-120	varyant	program_bilgi	0.6	evet	hayir	null	null	null
+D5K-120-2	randevu_talebi	İkimiz için aynı saate yer açın.	standart	dogrulama	D5T-120	varyant	randevu_talebi	0.9	hayir	evet	null	null	null
+D5K-120-3	randevu_talebi	Eşimle beraber geleceğiz.	zor	dogrulama	D5T-120	varyant	randevu_talebi	0.45	evet	evet	null	null	null
+D5K-120-4	randevu_talebi	ikimize ayni saat olsun	zor	dogrulama	D5T-120	varyant	randevu_talebi	0.85	hayir	evet	null	null	null
+D5K-201-1	randevu_iptal	Bugünkü dersimi iptal edebilir miyiz?	standart	egitim	D5T-201	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-201-2	randevu_iptal	Ödediğim seansı iptal edelim.	standart	egitim	D5T-201	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-201-3	randevu_iptal	Bugünkü seansı iptal edelim.	standart	egitim	D5T-201	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-201-4	randevu_iptal	bugnku seansi iptl edn	zor	egitim	D5T-201	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-202-1	randevu_iptal	Hastayım, yarınki dersi alamayacağım.	standart	egitim	D5T-202	varyant	randevu_iptal	0.92	hayir	evet	null	null	null
+D5K-202-2	randevu_iptal	Grip oldum, yarını iptal edin.	standart	egitim	D5T-202	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-202-3	randevu_iptal	Hasta oldum, gelemeyeceğim.	zor	egitim	D5T-202	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-202-4	randevu_iptal	grp oldm yarn gelemiycem	zor	egitim	D5T-202	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-203-1	randevu_iptal	Cuma günü şehirde olmayacağım.	standart	egitim	D5T-203	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-203-2	randevu_iptal	İş seyahati var, cumayı iptal edelim.	standart	egitim	D5T-203	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-203-3	randevu_iptal	Cuma şehir dışında olacağım.	standart	egitim	D5T-203	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-203-4	randevu_iptal	cuma gelemiycem seyahat var	zor	egitim	D5T-203	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-204-1	randevu_iptal	Bu haftanın tamamını iptal edelim.	standart	egitim	D5T-204	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-204-2	randevu_iptal	Bu haftayı şimdilik iptal edelim.	standart	egitim	D5T-204	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-204-3	randevu_iptal	Tüm haftayı iptal edelim.	standart	egitim	D5T-204	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-204-4	randevu_iptal	bu hftnin hepsni iptl edn	zor	egitim	D5T-204	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-205-1	randevu_iptal	Saati on sekiz otuza alabilir miyiz?	zor	test	D5T-205	varyant	randevu_talebi	0.93	hayir	hayir	null	null	null
+D5K-205-2	randevu_iptal	Yarın on altı yerine on sekiz olsun.	standart	test	D5T-205	varyant	randevu_iptal	0.72	hayir	evet	null	null	null
+D5K-205-3	randevu_iptal	Saati biraz kaydırabilir miyiz?	standart	test	D5T-205	varyant	randevu_iptal	0.75	hayir	evet	null	null	null
+D5K-205-4	randevu_iptal	16 yi 18 30 a alin	zor	test	D5T-205	varyant	randevu_talebi	0.7	hayir	hayir	null	null	null
+D5K-206-1	randevu_iptal	Çarşambayı perşembeye alabilir miyiz?	standart	egitim	D5T-206	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-206-2	randevu_iptal	Birebir dersi bir gün ileri alalım.	standart	egitim	D5T-206	varyant	randevu_iptal	0.92	hayir	evet	null	null	null
+D5K-206-3	randevu_iptal	Çarşamba yerine perşembe olsun.	standart	egitim	D5T-206	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-206-4	randevu_iptal	carsmbayi persmbeye alin	zor	egitim	D5T-206	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-207-1	randevu_iptal	Salı günü tatilde olacağım.	standart	dogrulama	D5T-207	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-207-2	randevu_iptal	Resmi tatilde dersimi iptal edelim.	standart	dogrulama	D5T-207	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-207-3	randevu_iptal	Salı gelemiyorum, tatilde olacağım.	standart	dogrulama	D5T-207	varyant	randevu_iptal	0.92	hayir	evet	null	null	null
+D5K-207-4	randevu_iptal	tatle gidiycem saliyi iptl edn	zor	dogrulama	D5T-207	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-208-1	randevu_iptal	Mert hocayla dersi hafta sonuna alalım.	standart	egitim	D5T-208	varyant	randevu_talebi	0.92	hayir	hayir	null	null	null
+D5K-208-2	randevu_iptal	Hoca gelmedi, dersi iptal edelim.	standart	egitim	D5T-208	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-208-3	randevu_iptal	Bugün olmaz, hafta sonu olsun.	standart	egitim	D5T-208	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-208-4	randevu_iptal	toplntim cikti ertleyelim	zor	egitim	D5T-208	varyant	randevu_iptal	0.72	hayir	evet	null	null	null
+D5K-209-1	randevu_iptal	İki hafta sınavlarım var, ara vermem gerekiyor.	standart	test	D5T-209	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-209-2	randevu_iptal	Finaller başlıyor, bir süre gelemem.	standart	test	D5T-209	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-209-3	randevu_iptal	Sınavım var, ara verelim.	standart	test	D5T-209	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-209-4	randevu_iptal	finalrim var 2 hafta yokm	zor	test	D5T-209	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-210-1	randevu_iptal	Çocuğum hasta, bugün çıkamıyorum.	standart	egitim	D5T-210	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-210-2	randevu_iptal	Oğlum ateşlendi, bugünü iptal edelim.	standart	egitim	D5T-210	varyant	randevu_iptal	0.96	hayir	evet	null	null	null
+D5K-210-3	randevu_iptal	Çocuk hasta, gelemeyeceğim.	zor	egitim	D5T-210	varyant	randevu_iptal	0.88	hayir	evet	null	null	null
+D5K-210-4	randevu_iptal	oglm hastalndi bugn gelemiycem	zor	egitim	D5T-210	varyant	randevu_iptal	0.88	hayir	evet	null	null	null
+D5K-211-1	randevu_iptal	Arabam bozuldu, yetişemeyeceğim.	zor	dogrulama	D5T-211	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-211-2	randevu_iptal	Yolda kaldım, bugünü iptal edin.	standart	dogrulama	D5T-211	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-211-3	randevu_iptal	Arabam arızalı, gelemiyorum.	zor	dogrulama	D5T-211	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-211-4	randevu_iptal	arabm bozldu yetisemiycem	zor	dogrulama	D5T-211	varyant	randevu_iptal	0.82	hayir	evet	null	null	null
+D5K-212-1	randevu_iptal	İşlerim yoğunlaştı, bir süre ara vereceğim.	standart	egitim	D5T-212	varyant	randevu_iptal	0.55	evet	evet	null	null	null
+D5K-212-2	randevu_iptal	Bu hafta bir gün iptal edelim.	standart	egitim	D5T-212	varyant	randevu_iptal	0.9	hayir	evet	null	null	null
+D5K-212-3	randevu_iptal	Bir süre ara vermek istiyorum.	standart	egitim	D5T-212	varyant	randevu_iptal	0.5	evet	evet	null	null	null
+D5K-212-4	randevu_iptal	isler yogn ara vericem	zor	egitim	D5T-212	varyant	diger	0.45	evet	hayir	null	null	null
+D5K-213-1	randevu_iptal	Kaç saat önceden bildirmem gerekiyordu?	standart	egitim	D5T-213	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-213-2	randevu_iptal	Bugün gelemeyeceğim, hakkım yanar mı?	zor	egitim	D5T-213	varyant	randevu_iptal	0.82	hayir	evet	null	null	null
+D5K-213-3	randevu_iptal	İptal için süre ne kadar?	standart	egitim	D5T-213	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-213-4	randevu_iptal	bugn gelemem hakkm yanmasn	zor	egitim	D5T-213	varyant	randevu_iptal	0.9	hayir	evet	null	null	null
+D5K-214-1	randevu_iptal	Pazartesi dersime bu hafta katılamayacağım.	standart	egitim	D5T-214	varyant	randevu_iptal	0.92	hayir	evet	null	null	null
+D5K-214-2	randevu_iptal	Sabit dersimi bu hafta atlayacağım.	standart	egitim	D5T-214	varyant	randevu_iptal	0.9	hayir	evet	null	null	null
+D5K-214-3	randevu_iptal	Bu hafta pazartesi gelemeyeceğim.	zor	egitim	D5T-214	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-214-4	randevu_iptal	pazrtesi dersne bu hfta gelemm	zor	egitim	D5T-214	varyant	randevu_iptal	0.92	hayir	evet	null	null	null
+D5K-215-1	randevu_iptal	Bugün gelemeyeceğim, iptal edin.	standart	egitim	D5T-215	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-215-2	randevu_iptal	Son dakika iptal edelim.	standart	egitim	D5T-215	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-215-3	randevu_iptal	Bugün gelemiyorum, kaydı kaldırın.	standart	egitim	D5T-215	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-215-4	randevu_iptal	bugn iptl	zor	egitim	D5T-215	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-216-1	randevu_iptal	Akşam dersine yetişemeyeceğim.	zor	egitim	D5T-216	varyant	randevu_iptal	0.82	hayir	evet	null	null	null
+D5K-216-2	randevu_iptal	Akşamki derse geç kalacağım, iptal edin.	standart	egitim	D5T-216	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-216-3	randevu_iptal	Akşama yetişemeyeceğim.	zor	egitim	D5T-216	varyant	randevu_iptal	0.72	hayir	evet	null	null	null
+D5K-216-4	randevu_iptal	aksmki derse yetisemiycem iptl	zor	egitim	D5T-216	varyant	randevu_iptal	0.95	hayir	evet	null	null	null
+D5K-217-1	randevu_iptal	Yollar kapalı, bugün ulaşamıyorum.	standart	egitim	D5T-217	varyant	randevu_iptal	0.8	hayir	evet	null	null	null
+D5K-217-2	randevu_iptal	Kar yüzünden gelemiyorum.	zor	egitim	D5T-217	varyant	randevu_iptal	0.9	hayir	evet	null	null	null
+D5K-217-3	randevu_iptal	Hava kötü, bugün ulaşamıyorum.	standart	egitim	D5T-217	varyant	randevu_iptal	0.75	hayir	evet	null	null	null
+D5K-217-4	randevu_iptal	kar yagiyo yollar kapli gelemiycem	zor	egitim	D5T-217	varyant	randevu_iptal	0.85	hayir	evet	null	null	null
+D5K-218-1	randevu_iptal	Bugünü iptal edip cumaya alalım.	standart	dogrulama	D5T-218	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-218-2	randevu_iptal	Bugün iptal, bir de cumaya yazalım.	standart	dogrulama	D5T-218	varyant	randevu_iptal	0.6	evet	evet	null	null	null
+D5K-218-3	randevu_iptal	İptal edip cuma günü olsun.	standart	dogrulama	D5T-218	varyant	randevu_iptal	0.9	hayir	evet	null	null	null
+D5K-218-4	randevu_iptal	bugnku iptl cumaya yer verin	zor	dogrulama	D5T-218	varyant	randevu_iptal	0.72	hayir	evet	null	null	null
+D5K-219-1	randevu_iptal	Bu hafta ders yapmak istemiyorum.	zor	egitim	D5T-219	varyant	randevu_iptal	0.72	hayir	evet	null	null	null
+D5K-219-2	randevu_iptal	Haklarım yanmazsa haftaya devam edelim.	standart	egitim	D5T-219	varyant	randevu_iptal	0.72	hayir	evet	null	null	null
+D5K-219-3	randevu_iptal	Bu hafta ara verelim lütfen.	standart	egitim	D5T-219	varyant	randevu_iptal	0.7	hayir	evet	null	null	null
+D5K-219-4	randevu_iptal	bu hfta istemiyorm haftaya devm	zor	egitim	D5T-219	varyant	randevu_iptal	0.88	hayir	evet	null	null	null
+D5K-220-1	randevu_iptal	Haftaya alalım lütfen.	zor	test	D5T-220	varyant	randevu_talebi	0.85	hayir	hayir	null	null	null
+D5K-220-2	randevu_iptal	Benimki yerine başka hocayla devam edelim.	standart	test	D5T-220	varyant	randevu_talebi	0.6	evet	hayir	null	null	null
+D5K-220-3	randevu_iptal	O gün gelemiyorum, haftaya alalım.	standart	test	D5T-220	varyant	randevu_iptal	0.88	hayir	evet	null	null	null
+D5K-220-4	randevu_iptal	benimkini haftaya atin o gun gelemem	zor	test	D5T-220	varyant	randevu_iptal	0.93	hayir	evet	null	null	null
+D5K-301-1	uyelik_sorgu	Üyeliğim ne zaman sona eriyor?	standart	egitim	D5T-301	varyant	uyelik_sorgu	0.97	hayir	evet	null	null	null
+D5K-301-2	uyelik_sorgu	Paketimin bitiş tarihi nedir?	standart	egitim	D5T-301	varyant	uyelik_sorgu	0.95	hayir	evet	null	null	null
+D5K-301-3	uyelik_sorgu	Üyelik bitişi ne zaman?	standart	egitim	D5T-301	varyant	uyelik_sorgu	0.97	hayir	evet	null	null	null
+D5K-301-4	uyelik_sorgu	uyeligm ne zamn bitiyo	zor	egitim	D5T-301	varyant	uyelik_sorgu	0.97	hayir	evet	null	null	null
+D5K-302-1	uyelik_sorgu	Kaç dersim kaldı acaba?	standart	test	D5T-302	varyant	uyelik_sorgu	0.92	hayir	evet	null	null	null
+D5K-302-2	uyelik_sorgu	Kalan seansım için bilgi alalım.	standart	test	D5T-302	varyant	uyelik_sorgu	0.92	hayir	evet	null	null	null
+D5K-302-3	uyelik_sorgu	Kalan seansım kaç?	standart	test	D5T-302	varyant	uyelik_sorgu	0.95	hayir	evet	null	null	null
+D5K-302-4	uyelik_sorgu	kalan ders saymi ogrenbilir miyim	zor	test	D5T-302	varyant	uyelik_sorgu	0.95	hayir	evet	null	null	null
+D5K-303-1	uyelik_sorgu	Hangi paketleriniz bulunuyor?	zor	dogrulama	D5T-303	varyant	fiyat_sorgu	0.85	hayir	hayir	null	null	null
+D5K-303-2	uyelik_sorgu	Üyelik seçenekleriniz nelerdir?	standart	dogrulama	D5T-303	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-303-3	uyelik_sorgu	Paket çeşitlerini öğrenebilir miyim?	standart	dogrulama	D5T-303	varyant	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5K-303-4	uyelik_sorgu	hangi paketlr var sizde	zor	dogrulama	D5T-303	varyant	fiyat_sorgu	0.9	hayir	hayir	null	null	null
+D5K-304-1	uyelik_sorgu	Uzaktan takip paketiniz var mı?	standart	egitim	D5T-304	varyant	fiyat_sorgu	0.55	evet	hayir	null	null	null
+D5K-304-2	uyelik_sorgu	Online üyelik yapıyor musunuz?	standart	egitim	D5T-304	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-304-3	uyelik_sorgu	Uzaktan takip seçeneği var mı?	standart	egitim	D5T-304	varyant	program_bilgi	0.55	evet	hayir	null	null	null
+D5K-304-4	uyelik_sorgu	uzaktn takip seceneg varmi	zor	egitim	D5T-304	varyant	diger	0.4	evet	hayir	null	null	null
+D5K-305-1	uyelik_sorgu	Öğrencilere özel paket var mı?	standart	egitim	D5T-305	varyant	fiyat_sorgu	0.8	hayir	hayir	null	null	null
+D5K-305-2	uyelik_sorgu	Üniversite öğrencisiyim, seçeneğiniz var mı?	standart	egitim	D5T-305	varyant	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5K-305-3	uyelik_sorgu	Öğrenci paketi bulunuyor mu?	standart	egitim	D5T-305	varyant	fiyat_sorgu	0.8	hayir	hayir	null	null	null
+D5K-305-4	uyelik_sorgu	ogrncilere ozel uyelk varmi	zor	egitim	D5T-305	varyant	uyelik_sorgu	0.8	hayir	evet	null	null	null
+D5K-306-1	uyelik_sorgu	Aile paketiniz mevcut mu?	standart	egitim	D5T-306	varyant	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5K-306-2	uyelik_sorgu	Havlu hakkı üyeliğimde var mı?	standart	egitim	D5T-306	varyant	uyelik_sorgu	0.8	hayir	evet	null	null	null
+D5K-306-3	uyelik_sorgu	Aile paketi bulunuyor mu?	standart	egitim	D5T-306	varyant	fiyat_sorgu	0.8	hayir	hayir	null	null	null
+D5K-306-4	uyelik_sorgu	ortk uyelk yapiyo musnz	zor	egitim	D5T-306	varyant	uyelik_sorgu	0.7	hayir	evet	null	null	null
+D5K-307-1	uyelik_sorgu	On iki derslik paket kaç ay geçerli?	standart	egitim	D5T-307	varyant	uyelik_sorgu	0.7	hayir	evet	null	null	null
+D5K-307-2	uyelik_sorgu	Paketin süresi ne kadardır?	standart	egitim	D5T-307	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-307-3	uyelik_sorgu	Paket kaç ay?	standart	egitim	D5T-307	varyant	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5K-307-4	uyelik_sorgu	12 derslk paket kac ay surer	zor	egitim	D5T-307	varyant	uyelik_sorgu	0.8	hayir	evet	null	null	null
+D5K-308-1	uyelik_sorgu	Turnikeden geçemedim, kaydım aktif mi?	standart	egitim	D5T-308	varyant	uyelik_sorgu	0.93	hayir	evet	null	null	null
+D5K-308-2	uyelik_sorgu	Girişte sorun oldu, kaydım aktif mi?	standart	egitim	D5T-308	varyant	uyelik_sorgu	0.9	hayir	evet	null	null	null
+D5K-308-3	uyelik_sorgu	Turnike hata verdi, bakar mısınız?	standart	egitim	D5T-308	varyant	diger	0.9	hayir	hayir	null	null	null
+D5K-308-4	uyelik_sorgu	turnke hata verdi kaydm aktf mi	zor	egitim	D5T-308	varyant	uyelik_sorgu	0.9	hayir	evet	null	null	null
+D5K-309-1	uyelik_sorgu	Bir ay gidiyorum, süremi koruyabilir miyim?	standart	egitim	D5T-309	varyant	uyelik_sorgu	0.7	hayir	evet	null	null	null
+D5K-309-2	uyelik_sorgu	Bu haftayı şimdilik dondurun.	standart	egitim	D5T-309	varyant	randevu_iptal	0.6	evet	hayir	null	null	null
+D5K-309-3	uyelik_sorgu	Bir ay dondurabilir miyiz?	standart	egitim	D5T-309	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-309-4	uyelik_sorgu	memlkete gidicem surem yanmasn	zor	egitim	D5T-309	varyant	diger	0.55	evet	hayir	null	null	null
+D5K-310-1	uyelik_sorgu	Yeni dönem şartlarında değişiklik var mı?	standart	test	D5T-310	varyant	diger	0.4	evet	hayir	null	null	null
+D5K-310-2	uyelik_sorgu	Dönemim bitiyor, koşullar aynı mı?	standart	test	D5T-310	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-310-3	uyelik_sorgu	Yenilemede bir fark var mı?	standart	test	D5T-310	varyant	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5K-310-4	uyelik_sorgu	donem bitiyo sartlar degsti mi	zor	test	D5T-310	varyant	uyelik_sorgu	0.8	hayir	evet	null	null	null
+D5K-311-1	uyelik_sorgu	Grup dersleri paketime dahil miydi?	standart	egitim	D5T-311	varyant	uyelik_sorgu	0.8	hayir	evet	null	null	null
+D5K-311-2	uyelik_sorgu	Kayıtta hangi seçeneği almıştım?	standart	egitim	D5T-311	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-311-3	uyelik_sorgu	Hangi paket benimki?	zor	egitim	D5T-311	varyant	uyelik_sorgu	0.7	hayir	evet	null	null	null
+D5K-311-4	uyelik_sorgu	fitnes mi grup mu almisim	zor	egitim	D5T-311	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-312-1	uyelik_sorgu	Reformer derslerine kaydımla girebilir miyim?	standart	egitim	D5T-312	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-312-2	uyelik_sorgu	Spinning paketime dahil midir?	standart	egitim	D5T-312	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-312-3	uyelik_sorgu	Ekstra işlem gerekiyor mu?	standart	egitim	D5T-312	varyant	diger	0.3	evet	hayir	null	null	null
+D5K-312-4	uyelik_sorgu	standrt kaydmla studyoya girebilr miyim	zor	egitim	D5T-312	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-313-1	uyelik_sorgu	Kadıköy şubesinde de kullanabilir miyim?	standart	egitim	D5T-313	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-313-2	uyelik_sorgu	Kaydım diğer şubede geçerli mi?	standart	egitim	D5T-313	varyant	uyelik_sorgu	0.85	hayir	evet	null	null	null
+D5K-313-3	uyelik_sorgu	Başka şubede kullanabilir miyim?	standart	egitim	D5T-313	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-313-4	uyelik_sorgu	kadikoyde de gecerli mi benimki	zor	egitim	D5T-313	varyant	uyelik_sorgu	0.85	hayir	evet	null	null	null
+D5K-314-1	uyelik_sorgu	Kırk beş gün donduramaz mıyız?	standart	dogrulama	D5T-314	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-314-2	uyelik_sorgu	Doktor spor yasakladı, süreyi saklayalım.	standart	dogrulama	D5T-314	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-314-3	uyelik_sorgu	Ameliyat oldum, dondurabilir miyiz?	standart	dogrulama	D5T-314	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-314-4	uyelik_sorgu	45 gun sporr yasak surem dursun	zor	dogrulama	D5T-314	varyant	diger	0.55	evet	hayir	null	null	null
+D5K-315-1	uyelik_sorgu	Kalan günümü öğrenebilir miyim?	standart	dogrulama	D5T-315	varyant	uyelik_sorgu	0.93	hayir	evet	null	null	null
+D5K-315-2	uyelik_sorgu	Ne kadar sürem var acaba?	standart	dogrulama	D5T-315	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-315-3	uyelik_sorgu	Üyelik süresi ne?	standart	dogrulama	D5T-315	varyant	uyelik_sorgu	0.95	hayir	evet	null	null	null
+D5K-315-4	uyelik_sorgu	surem ne kdar kaldi	zor	dogrulama	D5T-315	varyant	uyelik_sorgu	0.95	hayir	evet	null	null	null
+D5K-316-1	uyelik_sorgu	Dönem sonunda yenilemeyeceğim.	zor	egitim	D5T-316	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-316-2	uyelik_sorgu	Bitince devam etmeyeceğim, bilginiz olsun.	standart	egitim	D5T-316	varyant	diger	0.2	evet	hayir	null	null	null
+D5K-316-3	uyelik_sorgu	Dönem sonunda uzatmayacağım.	zor	egitim	D5T-316	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-316-4	uyelik_sorgu	donem bitnce uzatmycam	zor	egitim	D5T-316	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-317-1	uyelik_sorgu	Askıya aldığım kaydı açabilir miyiz?	standart	egitim	D5T-317	varyant	uyelik_sorgu	0.72	hayir	evet	null	null	null
+D5K-317-2	uyelik_sorgu	Pazartesi tekrar aktif olsun.	zor	egitim	D5T-317	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-317-3	uyelik_sorgu	Dondurduğum kaydı açalım lütfen.	standart	egitim	D5T-317	varyant	uyelik_sorgu	0.55	evet	evet	null	null	null
+D5K-317-4	uyelik_sorgu	askidki kaydmi pazrtesi aktf edn	zor	egitim	D5T-317	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-318-1	uyelik_sorgu	Kalan seansım kaç, yeni fiyatlar ne?	standart	egitim	D5T-318	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-318-2	uyelik_sorgu	Kalan hakkım kaç, bir de yeni fiyatlar?	standart	egitim	D5T-318	varyant	uyelik_sorgu	0.7	hayir	evet	null	null	null
+D5K-318-3	uyelik_sorgu	Seans sayım nedir, bir de ücretler?	standart	egitim	D5T-318	varyant	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5K-318-4	uyelik_sorgu	kalan ders bide yeni paket ne kadr	zor	egitim	D5T-318	varyant	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5K-319-1	uyelik_sorgu	Kalan haklarımı devredebilir miyim?	standart	test	D5T-319	varyant	uyelik_sorgu	0.7	hayir	evet	null	null	null
+D5K-319-2	uyelik_sorgu	Devam etmeyeceğim, arkadaşıma geçsin.	standart	test	D5T-319	varyant	diger	0.35	evet	hayir	null	null	null
+D5K-319-3	uyelik_sorgu	Haklarımı devredebilir miyiz?	zor	test	D5T-319	varyant	diger	0.55	evet	hayir	null	null	null
+D5K-319-4	uyelik_sorgu	devm etmek istemiyorm arkdasima versem	zor	test	D5T-319	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-320-1	uyelik_sorgu	Sözleşmemin aynısını gönderir misiniz?	standart	egitim	D5T-320	varyant	diger	0.6	evet	hayir	null	null	null
+D5K-320-2	uyelik_sorgu	O gün imzaladığımız evrağın kopyası lazım.	standart	egitim	D5T-320	varyant	diger	0.9	hayir	hayir	null	null	null
+D5K-320-3	uyelik_sorgu	Sözleşmemin aynısını atar mısınız?	standart	egitim	D5T-320	varyant	diger	0.45	evet	hayir	null	null	null
+D5K-320-4	uyelik_sorgu	o gun imzladigmiz belgnin aynsi	zor	egitim	D5T-320	varyant	diger	0.3	evet	hayir	null	null	null
+D5K-401-1	fiyat_sorgu	Aylık tutar ne kadar?	standart	egitim	D5T-401	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-401-2	fiyat_sorgu	Bir ay kaça geliyor?	standart	egitim	D5T-401	varyant	fiyat_sorgu	0.92	hayir	evet	null	null	null
+D5K-401-3	fiyat_sorgu	Aylık ücret nedir?	standart	egitim	D5T-401	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-401-4	fiyat_sorgu	aylk ucrt nedir	zor	egitim	D5T-401	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-402-1	fiyat_sorgu	Yıllık paketin bedeli nedir?	standart	egitim	D5T-402	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-402-2	fiyat_sorgu	Bir yıllık kaça geliyor?	standart	egitim	D5T-402	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-402-3	fiyat_sorgu	Yıllık paket ne kadar tutuyor?	standart	egitim	D5T-402	varyant	fiyat_sorgu	0.93	hayir	evet	null	null	null
+D5K-402-4	fiyat_sorgu	yillk full paket kac para	zor	egitim	D5T-402	varyant	fiyat_sorgu	0.96	hayir	evet	null	null	null
+D5K-403-1	fiyat_sorgu	Tek giriş kaç lira?	standart	egitim	D5T-403	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-403-2	fiyat_sorgu	Bir seans ücreti nedir?	standart	egitim	D5T-403	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-403-3	fiyat_sorgu	Seans ücreti kaç?	standart	egitim	D5T-403	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-403-4	fiyat_sorgu	tek derse ne kadr veriyoruz	zor	egitim	D5T-403	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-404-1	fiyat_sorgu	Özel ders bedeli nedir?	standart	egitim	D5T-404	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-404-2	fiyat_sorgu	Özel ders için fiyat alalım.	standart	egitim	D5T-404	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-404-3	fiyat_sorgu	Birebir kaça geliyor?	standart	egitim	D5T-404	varyant	fiyat_sorgu	0.93	hayir	evet	null	null	null
+D5K-404-4	fiyat_sorgu	ozel ders ucrti nedir	zor	egitim	D5T-404	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-405-1	fiyat_sorgu	Grup dersleri paketi kaça geliyor?	standart	egitim	D5T-405	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-405-2	fiyat_sorgu	Aylık stüdyo bedelini paylaşır mısınız?	standart	egitim	D5T-405	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-405-3	fiyat_sorgu	Grup paketi ne kadar tutuyor?	standart	egitim	D5T-405	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-405-4	fiyat_sorgu	grup paketi ne kadr	zor	egitim	D5T-405	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-406-1	fiyat_sorgu	Kayıt bedeli alıyor musunuz?	standart	dogrulama	D5T-406	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-406-2	fiyat_sorgu	Son dakika iptal ücreti?	standart	dogrulama	D5T-406	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-406-3	fiyat_sorgu	Kayıt ücreti alıyor musunuz?	standart	dogrulama	D5T-406	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-406-4	fiyat_sorgu	dosya parasi aliyo musnz	zor	dogrulama	D5T-406	varyant	fiyat_sorgu	0.86	hayir	evet	null	null	null
+D5K-407-1	fiyat_sorgu	Güncel tarifenizi paylaşır mısınız?	standart	test	D5T-407	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-407-2	fiyat_sorgu	Listeyi gönderebilir misiniz lütfen?	standart	test	D5T-407	varyant	diger	0.3	evet	hayir	null	null	null
+D5K-407-3	fiyat_sorgu	Fiyat listesini atar mısınız?	standart	test	D5T-407	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-407-4	fiyat_sorgu	guncl tarifnizi atabilir misnz	zor	test	D5T-407	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-408-1	fiyat_sorgu	Gündüz gelebilirim, uygun seçenek var mı?	standart	dogrulama	D5T-408	varyant	randevu_talebi	0.72	hayir	hayir	null	null	null
+D5K-408-2	fiyat_sorgu	Bütçem kısıtlı, en ekonomik hangisi?	standart	dogrulama	D5T-408	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-408-3	fiyat_sorgu	En uygun seçenek nedir acaba?	standart	dogrulama	D5T-408	varyant	diger	0.3	evet	hayir	null	null	null
+D5K-408-4	fiyat_sorgu	butcem dar en uygn secenk ne	zor	dogrulama	D5T-408	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-409-1	fiyat_sorgu	İki kişi kaydolursa indirim olur mu?	standart	egitim	D5T-409	varyant	fiyat_sorgu	0.88	hayir	evet	null	null	null
+D5K-409-2	fiyat_sorgu	İkimiz birlikte gelirsek avantaj var mı?	standart	egitim	D5T-409	varyant	fiyat_sorgu	0.75	hayir	evet	null	null	null
+D5K-409-3	fiyat_sorgu	Çift kayıtta indirim oluyor mu?	standart	egitim	D5T-409	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-409-4	fiyat_sorgu	ikimiz icin avantj olur mu	zor	egitim	D5T-409	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-410-1	fiyat_sorgu	Şirketimizle protokolünüz var mı?	standart	egitim	D5T-410	varyant	diger	0.85	hayir	hayir	null	null	null
+D5K-410-2	fiyat_sorgu	Personel indirimi uyguluyor musunuz?	standart	egitim	D5T-410	varyant	fiyat_sorgu	0.75	hayir	evet	null	null	null
+D5K-410-3	fiyat_sorgu	Kurumsal anlaşmanız var mı?	standart	egitim	D5T-410	varyant	diger	0.45	evet	hayir	null	null	null
+D5K-410-4	fiyat_sorgu	sirketmizle protokol varmi	zor	egitim	D5T-410	varyant	diger	0.3	evet	hayir	null	null	null
+D5K-411-1	fiyat_sorgu	Fiyatlar güncellendi mi?	standart	egitim	D5T-411	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-411-2	fiyat_sorgu	Eski rakamlar geçerli mi hâlâ?	standart	egitim	D5T-411	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-411-3	fiyat_sorgu	Tarifeleriniz değişti mi acaba?	standart	egitim	D5T-411	varyant	fiyat_sorgu	0.93	hayir	evet	null	null	null
+D5K-411-4	fiyat_sorgu	tarifler degsti mi	zor	egitim	D5T-411	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-412-1	fiyat_sorgu	Otuz derslik alırsam birim fiyat düşer mi?	standart	egitim	D5T-412	varyant	fiyat_sorgu	0.93	hayir	evet	null	null	null
+D5K-412-2	fiyat_sorgu	Toptan alımda avantaj var mı?	standart	egitim	D5T-412	varyant	fiyat_sorgu	0.72	hayir	evet	null	null	null
+D5K-412-3	fiyat_sorgu	Otuz ders kaç tutuyor?	standart	egitim	D5T-412	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-412-4	fiyat_sorgu	tek seferde alirsam indirm olur mu	zor	egitim	D5T-412	varyant	fiyat_sorgu	0.75	hayir	evet	null	null	null
+D5K-413-1	fiyat_sorgu	Eski fiyat geçerli mi?	standart	test	D5T-413	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-413-2	fiyat_sorgu	Geçen dönem fiyatı geçerli mi?	standart	test	D5T-413	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-413-3	fiyat_sorgu	Eski tarifeden yenileyebilir miyiz?	standart	test	D5T-413	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-413-4	fiyat_sorgu	gecen donmki tariftn yenilesem	zor	test	D5T-413	varyant	(teknik_hata)		evet	teknik_hata	null	null	null
+D5K-414-1	fiyat_sorgu	Bu ay kampanyanız var mı?	standart	egitim	D5T-414	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-414-2	fiyat_sorgu	Yeni üyelere fırsat sunuyor musunuz?	standart	egitim	D5T-414	varyant	fiyat_sorgu	0.8	hayir	evet	null	null	null
+D5K-414-3	fiyat_sorgu	Bu ay promosyon var mı?	standart	egitim	D5T-414	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-414-4	fiyat_sorgu	bu aya ozl frsat varmi	zor	egitim	D5T-414	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-415-1	fiyat_sorgu	Aylık bedel nedir?	zor	dogrulama	D5T-415	varyant	fiyat_sorgu	0.92	hayir	evet	null	null	null
+D5K-415-2	fiyat_sorgu	Bir ay ne kadar tutuyor?	standart	dogrulama	D5T-415	varyant	fiyat_sorgu	0.8	hayir	evet	null	null	null
+D5K-415-3	fiyat_sorgu	Aylık kaç lira?	standart	dogrulama	D5T-415	varyant	fiyat_sorgu	0.92	hayir	evet	null	null	null
+D5K-415-4	fiyat_sorgu	ayliga ne verecem	zor	dogrulama	D5T-415	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-416-1	fiyat_sorgu	Öğrenciye indirim var mı?	standart	test	D5T-416	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-416-2	fiyat_sorgu	Öğrenci kartıyla avantaj oluyor mu?	standart	test	D5T-416	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-416-3	fiyat_sorgu	Öğrenci indirimi yapıyor musunuz?	standart	test	D5T-416	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-416-4	fiyat_sorgu	ogrncye indirm yapiyo musnz	zor	test	D5T-416	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-417-1	fiyat_sorgu	Kick boks pakete dahil mi?	standart	egitim	D5T-417	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-417-2	fiyat_sorgu	Sauna kullanımı ücretli mi?	standart	egitim	D5T-417	varyant	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5K-417-3	fiyat_sorgu	Kick boks dahil midir acaba?	zor	egitim	D5T-417	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-417-4	fiyat_sorgu	kik boks ayri mi ucretlndiriliyor	zor	egitim	D5T-417	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-418-1	fiyat_sorgu	Özel ders ücreti?	standart	egitim	D5T-418	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-418-2	fiyat_sorgu	Özel ders kaç, hangi hoca müsait?	standart	egitim	D5T-418	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-418-3	fiyat_sorgu	Ders ücreti nedir, bir de kim boş?	standart	egitim	D5T-418	varyant	fiyat_sorgu	0.7	hayir	evet	null	null	null
+D5K-418-4	fiyat_sorgu	ders ucrti nedir bide hangi hoca	zor	egitim	D5T-418	varyant	fiyat_sorgu	0.8	hayir	evet	null	null	null
+D5K-419-1	fiyat_sorgu	Eğitmenle çalışırsam ek ücret çıkar mı?	standart	egitim	D5T-419	varyant	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5K-419-2	fiyat_sorgu	Hoca eşliğinde olursa fark var mı?	standart	egitim	D5T-419	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-419-3	fiyat_sorgu	Eğitmenle ek ücret çıkıyor mu?	standart	egitim	D5T-419	varyant	fiyat_sorgu	0.72	hayir	evet	null	null	null
+D5K-419-4	fiyat_sorgu	yalnz calismk istemiyorm ekstra cikr mi	zor	egitim	D5T-419	varyant	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5K-420-1	fiyat_sorgu	Birebir ücret nedir?	standart	egitim	D5T-420	varyant	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5K-420-2	fiyat_sorgu	Grup dersi istemiyorum, özel ders kaç?	standart	egitim	D5T-420	varyant	fiyat_sorgu	0.92	hayir	evet	null	null	null
+D5K-420-3	fiyat_sorgu	Sadece birebir olsa ne tutar?	zor	egitim	D5T-420	varyant	fiyat_sorgu	0.93	hayir	evet	null	null	null
+D5K-420-4	fiyat_sorgu	grup olmasn benimki ozl olsun kac tutr	zor	egitim	D5T-420	varyant	fiyat_sorgu	0.92	hayir	evet	null	null	null
+D5K-501-1	program_bilgi	Hangi günler hizmet veriyorsunuz?	standart	egitim	D5T-501	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-501-2	program_bilgi	Haftanın kaç günü açıksınız?	standart	egitim	D5T-501	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-501-3	program_bilgi	Hangi günler açıksınız?	standart	egitim	D5T-501	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-501-4	program_bilgi	hangi gunlr calisiyosnuz	zor	egitim	D5T-501	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-502-1	program_bilgi	Kapanışı kaça alıyorsunuz?	standart	egitim	D5T-502	varyant	fiyat_sorgu	0.7	hayir	hayir	null	null	null
+D5K-502-2	program_bilgi	Kapanış saatiniz nedir acaba?	standart	egitim	D5T-502	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-502-3	program_bilgi	Akşam kaça kadar varsınız?	standart	egitim	D5T-502	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-502-4	program_bilgi	aksm kaca kadr aciksnz	zor	egitim	D5T-502	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-503-1	program_bilgi	Sabah sekizde dersiniz var mı?	standart	dogrulama	D5T-503	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-503-2	program_bilgi	Sabah dersi için bilgi alalım.	standart	dogrulama	D5T-503	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-503-3	program_bilgi	Sabah ders bulunuyor mu?	zor	dogrulama	D5T-503	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-503-4	program_bilgi	sabh 8 de ders varmi	zor	dogrulama	D5T-503	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-504-1	program_bilgi	Hangi branşlarda ders veriyorsunuz?	standart	egitim	D5T-504	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-504-2	program_bilgi	Stüdyoda neler yapılıyor acaba?	standart	egitim	D5T-504	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-504-3	program_bilgi	Hangi dersler var?	zor	egitim	D5T-504	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-504-4	program_bilgi	hangi branslrda ders acyosnuz	zor	egitim	D5T-504	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-505-1	program_bilgi	Zumba veya yoga dersiniz var mı?	standart	egitim	D5T-505	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-505-2	program_bilgi	Haftalık programda yoga oluyor mu?	standart	egitim	D5T-505	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-505-3	program_bilgi	Zumba dersi açıyor musunuz?	standart	egitim	D5T-505	varyant	program_bilgi	0.92	hayir	evet	null	null	null
+D5K-505-4	program_bilgi	yoga dersi acyo musnz	zor	egitim	D5T-505	varyant	program_bilgi	0.7	hayir	evet	null	null	null
+D5K-506-1	program_bilgi	Pazar günleri açık mısınız?	standart	test	D5T-506	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-506-2	program_bilgi	Hafta sonu eğitmen oluyor mu?	standart	test	D5T-506	varyant	program_bilgi	0.92	hayir	evet	null	null	null
+D5K-506-3	program_bilgi	Pazar günü çalışıyor musunuz?	standart	test	D5T-506	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-506-4	program_bilgi	pazr gunu calisiyo musnz	zor	test	D5T-506	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-507-1	program_bilgi	Seans süresi nedir?	zor	egitim	D5T-507	varyant	program_bilgi	0.8	hayir	evet	null	null	null
+D5K-507-2	program_bilgi	Ders süresi ne kadardır?	standart	egitim	D5T-507	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-507-3	program_bilgi	Birebir seans kaç dakika?	standart	egitim	D5T-507	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-507-4	program_bilgi	birebir seans kac dk	zor	egitim	D5T-507	varyant	program_bilgi	0.75	hayir	evet	null	null	null
+D5K-508-1	program_bilgi	Salonun en sakin saati hangisi?	zor	egitim	D5T-508	varyant	program_bilgi	0.72	hayir	evet	null	null	null
+D5K-508-2	program_bilgi	Kalabalık olmayan zaman dilimi var mı?	standart	egitim	D5T-508	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-508-3	program_bilgi	En sakin saat hangisidir?	zor	egitim	D5T-508	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-508-4	program_bilgi	kalabalk sevmiyorm en sakin kacta	zor	egitim	D5T-508	varyant	program_bilgi	0.72	hayir	evet	null	null	null
+D5K-509-1	program_bilgi	Akşam derslerinde yer kalıyor mu?	standart	egitim	D5T-509	varyant	program_bilgi	0.8	hayir	evet	null	null	null
+D5K-509-2	program_bilgi	Stüdyo kontenjanı hemen doluyor mu?	standart	egitim	D5T-509	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-509-3	program_bilgi	Akşam program dolu mu?	standart	egitim	D5T-509	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-509-4	program_bilgi	aksm derslrinde yer bulmk zor mu	zor	egitim	D5T-509	varyant	program_bilgi	0.65	evet	evet	null	null	null
+D5K-510-1	program_bilgi	Yeni başlayana hangi ders uygun?	standart	dogrulama	D5T-510	varyant	program_bilgi	0.88	hayir	evet	null	null	null
+D5K-510-2	program_bilgi	Hiç spor yapmadım, nereden başlasam?	standart	dogrulama	D5T-510	varyant	diger	0.55	evet	hayir	null	null	null
+D5K-510-3	program_bilgi	Başlangıç dersi hangisidir acaba?	standart	dogrulama	D5T-510	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-510-4	program_bilgi	hic spor yapmdim hangi ders uygn	zor	dogrulama	D5T-510	varyant	program_bilgi	0.75	hayir	evet	null	null	null
+D5K-511-1	program_bilgi	Haftada kaç gün önerirsiniz?	standart	egitim	D5T-511	varyant	program_bilgi	0.7	hayir	evet	null	null	null
+D5K-511-2	program_bilgi	Hocalar hangi sıklığı tavsiye ediyor?	standart	egitim	D5T-511	varyant	program_bilgi	0.8	hayir	evet	null	null	null
+D5K-511-3	program_bilgi	Haftada kaç kez gelmeliyim?	standart	egitim	D5T-511	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-511-4	program_bilgi	kilo vermk icin haftada kac gun	zor	egitim	D5T-511	varyant	program_bilgi	0.55	evet	evet	null	null	null
+D5K-512-1	program_bilgi	Seviye gruplarınız ayrı mı?	standart	egitim	D5T-512	varyant	program_bilgi	0.78	hayir	evet	null	null	null
+D5K-512-2	program_bilgi	Ders iptali nasıl oluyor?	standart	egitim	D5T-512	varyant	randevu_iptal	0.85	hayir	hayir	null	null	null
+D5K-512-3	program_bilgi	Seviye ayrımı yapıyor musunuz?	standart	egitim	D5T-512	varyant	diger	0.35	evet	hayir	null	null	null
+D5K-512-4	program_bilgi	ilri seviye ayri mi giriyo	zor	egitim	D5T-512	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-513-1	program_bilgi	Resmi tatilde açık olacak mısınız?	standart	test	D5T-513	varyant	program_bilgi	0.75	hayir	evet	null	null	null
+D5K-513-2	program_bilgi	Resmi tatilde dersiniz var mı?	standart	test	D5T-513	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-513-3	program_bilgi	Resmi tatilde çalışıyor musunuz?	standart	test	D5T-513	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-513-4	program_bilgi	resm tatlde calisiyo musnz	zor	test	D5T-513	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-514-1	program_bilgi	Kardiyo aletleri hangi saatlerde boş?	standart	egitim	D5T-514	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-514-2	program_bilgi	Serbest ağırlık ne zaman müsait?	standart	egitim	D5T-514	varyant	program_bilgi	0.7	hayir	evet	null	null	null
+D5K-514-3	program_bilgi	Sıra beklemeden hangi saatler uygun?	standart	egitim	D5T-514	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-514-4	program_bilgi	agirlk alani hangi saatlr bos	zor	egitim	D5T-514	varyant	program_bilgi	0.8	hayir	evet	null	null	null
+D5K-515-1	program_bilgi	Kaça kadar hizmet veriyorsunuz?	standart	egitim	D5T-515	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-515-2	program_bilgi	Kaçta kapanıyorsunuz acaba?	standart	egitim	D5T-515	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-515-3	program_bilgi	Çalışma saatleri nedir?	standart	egitim	D5T-515	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-515-4	program_bilgi	kacta aciliyosnuz	zor	egitim	D5T-515	varyant	program_bilgi	0.93	hayir	evet	null	null	null
+D5K-516-1	program_bilgi	Çocuk dersiniz var mı, yaş sınırı nedir?	zor	test	D5T-516	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-516-2	program_bilgi	Jimnastik kaç yaştan itibaren?	standart	test	D5T-516	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-516-3	program_bilgi	Çocuk dersi var mı, yaş kaç?	standart	test	D5T-516	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-516-4	program_bilgi	cocuklr icin ders varmi yas sinri nedr	zor	test	D5T-516	varyant	program_bilgi	0.92	hayir	evet	null	null	null
+D5K-517-1	program_bilgi	Eğitmenleriniz kimler?	standart	egitim	D5T-517	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-517-2	program_bilgi	Hocaların uzmanlık alanları neler?	standart	egitim	D5T-517	varyant	program_bilgi	0.92	hayir	evet	null	null	null
+D5K-517-3	program_bilgi	Eğitmen kadronuz kimlerden?	standart	egitim	D5T-517	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-517-4	program_bilgi	salonda kim calisiyo uzmanlklari ne	zor	egitim	D5T-517	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-518-1	program_bilgi	Çizelgeyi ve aylık aidatı alabilir miyim?	standart	dogrulama	D5T-518	varyant	fiyat_sorgu	0.55	evet	hayir	null	null	null
+D5K-518-2	program_bilgi	Ders programı lazım, bir de ücret?	standart	dogrulama	D5T-518	varyant	program_bilgi	0.6	evet	evet	null	null	null
+D5K-518-3	program_bilgi	Haftalık programı atın, bir de aidat?	standart	dogrulama	D5T-518	varyant	program_bilgi	0.8	hayir	evet	null	null	null
+D5K-518-4	program_bilgi	haftalk program atin bir de aylk kac	zor	dogrulama	D5T-518	varyant	program_bilgi	0.7	hayir	evet	null	null	null
+D5K-519-1	program_bilgi	Crossfit derslerinde neler yapılıyor?	standart	egitim	D5T-519	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-519-2	program_bilgi	Ağırlık kaldırmak istemiyorum, içerik nedir?	zor	egitim	D5T-519	varyant	program_bilgi	0.7	hayir	evet	null	null	null
+D5K-519-3	program_bilgi	Crossfit nasıl geçiyor acaba?	standart	egitim	D5T-519	varyant	program_bilgi	0.7	hayir	evet	null	null	null
+D5K-519-4	program_bilgi	agirlk istemiyorm crossfitte ne yapliyor	zor	egitim	D5T-519	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-520-1	program_bilgi	Fonksiyonel antrenman hangi saatlerde?	standart	egitim	D5T-520	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-520-2	program_bilgi	Kardiyo istemiyorum, fonksiyonel ne zaman?	zor	egitim	D5T-520	varyant	program_bilgi	0.9	hayir	evet	null	null	null
+D5K-520-3	program_bilgi	Fonksiyonel antrenman kaçta oluyor?	standart	egitim	D5T-520	varyant	program_bilgi	0.95	hayir	evet	null	null	null
+D5K-520-4	program_bilgi	kardyo olmasn benimki fonksiyonl olsun kacta	zor	egitim	D5T-520	varyant	program_bilgi	0.85	hayir	evet	null	null	null
+D5K-601-1	odeme	Kredi kartı geçerli mi?	standart	egitim	D5T-601	varyant	odeme	0.8	hayir	evet	null	null	null
+D5K-601-2	odeme	Kartla ödeme alıyor musunuz?	standart	egitim	D5T-601	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-601-3	odeme	Kart ödeme geçiyor mu?	standart	egitim	D5T-601	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-601-4	odeme	kredi kartyla odeyebilr miyim	zor	egitim	D5T-601	varyant	odeme	0.96	hayir	evet	null	null	null
+D5K-602-1	odeme	Taksit yapıyor musunuz?	standart	egitim	D5T-602	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-602-2	odeme	Yıllıkta bölme imkanı var mı?	standart	egitim	D5T-602	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-602-3	odeme	Taksitlendirme yapıyor musunuz?	standart	egitim	D5T-602	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-602-4	odeme	taksitlndirme olur mu	zor	egitim	D5T-602	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-603-1	odeme	Hesap numaranızı paylaşır mısınız?	standart	dogrulama	D5T-603	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-603-2	odeme	Havale için bilgi alabilir miyim?	standart	dogrulama	D5T-603	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-603-3	odeme	Havale bilgisi lütfen.	standart	dogrulama	D5T-603	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-603-4	odeme	eft icin hesp bilgsi lazim	zor	dogrulama	D5T-603	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-604-1	odeme	Fatura gönderir misiniz?	standart	egitim	D5T-604	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-604-2	odeme	Ödeme sonrası fatura alalım.	standart	egitim	D5T-604	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-604-3	odeme	Faturayı mail atabilir misiniz?	standart	egitim	D5T-604	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-604-4	odeme	faturmi mail olark alabilr miyim	zor	egitim	D5T-604	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-605-1	odeme	Nakit ödeyebilir miyim?	standart	egitim	D5T-605	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-605-2	odeme	Salona gelince elden verebilir miyim?	zor	egitim	D5T-605	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-605-3	odeme	Nakit ödeme oluyor mu?	standart	egitim	D5T-605	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-605-4	odeme	kayt ucretni nakt verebilr miyim	zor	egitim	D5T-605	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-606-1	odeme	Ödeme bağlantısı gönderir misiniz?	standart	test	D5T-606	varyant	odeme	0.94	hayir	evet	null	null	null
+D5K-606-2	odeme	Uzaktan kartla ödemek istiyorum.	standart	test	D5T-606	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-606-3	odeme	Ödeme linkini atar mısınız?	standart	test	D5T-606	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-606-4	odeme	uzaktn kartla odyecem link lazm	zor	test	D5T-606	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-607-1	odeme	Banka kartı tek çekim geçer mi?	standart	egitim	D5T-607	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-607-2	odeme	Poste debit kart oluyor mu?	zor	egitim	D5T-607	varyant	odeme	0.7	hayir	evet	null	null	null
+D5K-607-3	odeme	Banka kartı geçerli midir?	standart	egitim	D5T-607	varyant	odeme	0.7	hayir	evet	null	null	null
+D5K-607-4	odeme	pos cihaznda debit gecrli mi	zor	egitim	D5T-607	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-608-1	odeme	Dün yaptığım transfer hesaba geçti mi?	standart	egitim	D5T-608	varyant	odeme	0.85	hayir	evet	null	null	null
+D5K-608-2	odeme	Ödediğim seansı kontrol edelim.	standart	egitim	D5T-608	varyant	uyelik_sorgu	0.5	evet	hayir	null	null	null
+D5K-608-3	odeme	Para hesaba geçti mi?	standart	egitim	D5T-608	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-608-4	odeme	dun aksm havle yaptm dustu mu	zor	egitim	D5T-608	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-609-1	odeme	Kullanmadığım seansların bakiyesi ne olur?	standart	egitim	D5T-609	varyant	uyelik_sorgu	0.85	hayir	hayir	null	null	null
+D5K-609-2	odeme	Ödeme iptali nasıl oluyor?	standart	egitim	D5T-609	varyant	odeme	0.8	hayir	evet	null	null	null
+D5K-609-3	odeme	Kalan bakiye ne olacak acaba?	zor	egitim	D5T-609	varyant	odeme	0.5	evet	evet	null	null	null
+D5K-609-4	odeme	tayin cikrsa kullanlmayan seanslr ne olur	zor	egitim	D5T-609	varyant	uyelik_sorgu	0.8	hayir	hayir	null	null	null
+D5K-610-1	odeme	Bakiyemde açık görünüyor ama ödedim.	standart	dogrulama	D5T-610	varyant	odeme	0.8	hayir	evet	null	null	null
+D5K-610-2	odeme	Bildirim geldi, oysa tutarı yatırmıştım.	standart	dogrulama	D5T-610	varyant	odeme	0.72	hayir	evet	null	null	null
+D5K-610-3	odeme	Borcum yok ama uyarı geldi.	standart	dogrulama	D5T-610	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-610-4	odeme	sistmde acik yazyo ben yatrmistim	zor	dogrulama	D5T-610	varyant	odeme	0.7	hayir	evet	null	null	null
+D5K-611-1	odeme	Taksidimi birkaç gün gecikmeli yatırabilirim.	standart	test	D5T-611	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-611-2	odeme	Maaşım beşinde yatıyor, sonra öderim.	standart	test	D5T-611	varyant	odeme	0.8	hayir	evet	null	null	null
+D5K-611-3	odeme	Biraz gecikmeli ödesem olur mu?	standart	test	D5T-611	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-611-4	odeme	maasm ayn 5 inde sonr yatricam	zor	test	D5T-611	varyant	odeme	0.7	hayir	evet	null	null	null
+D5K-612-1	odeme	Kaporadan sonra ne kadar kaldı?	standart	egitim	D5T-612	varyant	odeme	0.75	hayir	evet	null	null	null
+D5K-612-2	odeme	Paketi tamamlamak için bakiyem nedir?	standart	egitim	D5T-612	varyant	uyelik_sorgu	0.6	evet	hayir	null	null	null
+D5K-612-3	odeme	Kalan borcum ne kadar acaba?	standart	egitim	D5T-612	varyant	odeme	0.72	hayir	evet	null	null	null
+D5K-612-4	odeme	basta kapor verdm kalani ne kadr	zor	egitim	D5T-612	varyant	odeme	0.75	hayir	evet	null	null	null
+D5K-613-1	odeme	Çift çekim olmuş.	zor	egitim	D5T-613	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-613-2	odeme	Ekstremde çift provizyon gördüm.	standart	egitim	D5T-613	varyant	odeme	0.85	hayir	evet	null	null	null
+D5K-613-3	odeme	Aynı tutar iki kere çekilmiş.	standart	egitim	D5T-613	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-613-4	odeme	kart ekstrmde ayni tutr 2 kez var	zor	egitim	D5T-613	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-614-1	odeme	Kalanı tek seferde kapatmak istiyorum.	standart	egitim	D5T-614	varyant	odeme	0.82	hayir	evet	null	null	null
+D5K-614-2	odeme	İki parça yerine toptan ödeyeyim.	standart	egitim	D5T-614	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-614-3	odeme	Kalanı şimdi kapatabilir miyiz?	standart	egitim	D5T-614	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-614-4	odeme	basta 2 parca demistik tek cekim yapsam	zor	egitim	D5T-614	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-615-1	odeme	IBAN bilgisi alabilir miyim?	standart	egitim	D5T-615	varyant	odeme	0.85	hayir	evet	null	null	null
+D5K-615-2	odeme	Hesap numarası nedir acaba?	standart	egitim	D5T-615	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-615-3	odeme	IBAN gönderir misiniz?	standart	egitim	D5T-615	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-615-4	odeme	hesp no atar misnz	zor	egitim	D5T-615	varyant	odeme	0.75	hayir	evet	null	null	null
+D5K-616-1	odeme	Dekontu gönderdim, kontrol eder misiniz?	standart	test	D5T-616	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-616-2	odeme	Makbuzu attım, bakar mısınız?	standart	test	D5T-616	varyant	odeme	0.85	hayir	evet	null	null	null
+D5K-616-3	odeme	Dekontu gönderdim, kontrol edin.	standart	test	D5T-616	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-616-4	odeme	odeme belgsni attm kontrl edn	zor	test	D5T-616	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-617-1	odeme	Otomatik ödeme tanımlatabilir miyim?	standart	egitim	D5T-617	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-617-2	odeme	Her ay karttan çekilsin istiyorum.	standart	egitim	D5T-617	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-617-3	odeme	Otomatik ödeme olur mu?	standart	egitim	D5T-617	varyant	odeme	0.92	hayir	evet	null	null	null
+D5K-617-4	odeme	her ay kartmdan ceklsin nasil olur	zor	egitim	D5T-617	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-618-1	odeme	Taksidim geçti mi, üyeliğim aktif mi?	standart	dogrulama	D5T-618	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-618-2	odeme	Son ödeme düştü mü, bir de kayıt aktif mi?	standart	dogrulama	D5T-618	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-618-3	odeme	Taksit geçti mi, bir de üyelik?	standart	dogrulama	D5T-618	varyant	odeme	0.7	hayir	evet	null	null	null
+D5K-618-4	odeme	odeme gecti mi bir de aktf miyim	zor	dogrulama	D5T-618	varyant	odeme	0.6	evet	evet	null	null	null
+D5K-619-1	odeme	Şirket adına fatura kesebilir misiniz?	standart	egitim	D5T-619	varyant	odeme	0.93	hayir	evet	null	null	null
+D5K-619-2	odeme	Bireysel fiş istemiyorum, vergi numaramız var.	zor	egitim	D5T-619	varyant	odeme	0.88	hayir	evet	null	null	null
+D5K-619-3	odeme	Kurumsal fatura oluyor mu?	standart	egitim	D5T-619	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-619-4	odeme	sirket vergi noya kesebilr misnz	zor	egitim	D5T-619	varyant	odeme	0.9	hayir	evet	null	null	null
+D5K-620-1	odeme	Nakit yerine bağlantıdan ödeyeyim.	standart	egitim	D5T-620	varyant	odeme	0.95	hayir	evet	null	null	null
+D5K-620-2	odeme	Geçen seferki gibi link gelsin.	standart	egitim	D5T-620	varyant	diger	0.3	evet	hayir	null	null	null
+D5K-620-3	odeme	Nakit getirmek istemiyorum.	zor	egitim	D5T-620	varyant	odeme	0.85	hayir	evet	null	null	null
+D5K-620-4	odeme	benimki gecen seferkinin ayni linkten olsn	zor	egitim	D5T-620	varyant	odeme	0.4	evet	evet	null	null	null
+D5K-701-1	diger	Duş imkanınız var mı?	standart	egitim	D5T-701	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-701-2	diger	Antrenman sonrası yıkanabiliyor muyuz?	standart	egitim	D5T-701	varyant	diger	0.55	evet	evet	null	null	null
+D5K-701-3	diger	Soyunma odasında duş var mı?	standart	egitim	D5T-701	varyant	diger	0.85	hayir	evet	null	null	null
+D5K-701-4	diger	soyunma odasnda dus varmi	zor	egitim	D5T-701	varyant	diger	0.4	evet	evet	null	null	null
+D5K-702-1	diger	Kilitli dolabınız var mı?	standart	test	D5T-702	varyant	diger	0.85	hayir	evet	null	null	null
+D5K-702-2	diger	Eşyalarımızı nereye koyuyoruz?	zor	test	D5T-702	varyant	diger	0.6	evet	evet	null	null	null
+D5K-702-3	diger	Eşya için dolap var mı?	standart	test	D5T-702	varyant	diger	0.45	evet	evet	null	null	null
+D5K-702-4	diger	esya icin dolp varmi	zor	test	D5T-702	varyant	diger	0.6	evet	evet	null	null	null
+D5K-703-1	diger	Otopark imkanı var mı?	standart	dogrulama	D5T-703	varyant	diger	0.6	evet	evet	null	null	null
+D5K-703-2	diger	Araç park edebilir miyiz?	standart	dogrulama	D5T-703	varyant	diger	0.4	evet	evet	null	null	null
+D5K-703-3	diger	Ücretsiz park alanı var mı?	standart	dogrulama	D5T-703	varyant	diger	0.35	evet	evet	null	null	null
+D5K-703-4	diger	ucretsz park alani varmi	zor	dogrulama	D5T-703	varyant	diger	0.6	evet	evet	null	null	null
+D5K-704-1	diger	Açık adresinizi yazar mısınız?	standart	egitim	D5T-704	varyant	diger	0.7	hayir	evet	null	null	null
+D5K-704-2	diger	Konum atabilir misiniz lütfen?	standart	egitim	D5T-704	varyant	diger	0.85	hayir	evet	null	null	null
+D5K-704-3	diger	Açık adresi gönderir misiniz?	standart	egitim	D5T-704	varyant	diger	0.45	evet	evet	null	null	null
+D5K-704-4	diger	acik adres gonderr misnz	zor	egitim	D5T-704	varyant	diger	0.65	evet	evet	null	null	null
+D5K-705-1	diger	Havlu veriliyor mu?	zor	egitim	D5T-705	varyant	diger	0.6	evet	evet	null	null	null
+D5K-705-2	diger	Havlu hakkı girişte var mı?	standart	egitim	D5T-705	varyant	diger	0.4	evet	evet	null	null	null
+D5K-705-3	diger	Üyelere havlu veriyor musunuz?	standart	egitim	D5T-705	varyant	diger	0.35	evet	evet	null	null	null
+D5K-705-4	diger	uyelre havlu veriyo musnz	zor	egitim	D5T-705	varyant	diger	0.45	evet	evet	null	null	null
+D5K-706-1	diger	Saunanız bulunuyor mu?	zor	egitim	D5T-706	varyant	diger	0.6	evet	evet	null	null	null
+D5K-706-2	diger	Sauna kullanımı mevcut mu?	standart	egitim	D5T-706	varyant	diger	0.4	evet	evet	null	null	null
+D5K-706-3	diger	Sauna bulunuyor mu?	zor	egitim	D5T-706	varyant	diger	0.45	evet	evet	null	null	null
+D5K-706-4	diger	tesiste sauna varmi	zor	egitim	D5T-706	varyant	diger	0.6	evet	evet	null	null	null
+D5K-707-1	diger	Asansörünüz var mı?	zor	egitim	D5T-707	varyant	diger	0.35	evet	evet	null	null	null
+D5K-707-2	diger	Tekerlekli sandalye erişimi uygun mu?	standart	egitim	D5T-707	varyant	diger	0.55	evet	evet	null	null	null
+D5K-707-3	diger	Binada asansör bulunuyor mu?	standart	egitim	D5T-707	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-707-4	diger	binda asansor varmi	zor	egitim	D5T-707	varyant	diger	0.6	evet	evet	null	null	null
+D5K-708-1	diger	Dün kulaklığımı unutmuşum, bulundu mu?	standart	egitim	D5T-708	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-708-2	diger	Soyunma odasında siyah kutu kaldı.	standart	egitim	D5T-708	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-708-3	diger	Dün akşam kulaklığımı bıraktım.	standart	egitim	D5T-708	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-708-4	diger	dun aksm kulaklgmi biraktm	zor	egitim	D5T-708	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-709-1	diger	Özgeçmişimi nereye gönderebilirim?	zor	egitim	D5T-709	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-709-2	diger	Pilates sertifikam var, katılabilir miyim?	standart	egitim	D5T-709	varyant	diger	0.45	evet	evet	null	null	null
+D5K-709-3	diger	Özgeçmişi hangi adrese atacağım?	standart	egitim	D5T-709	varyant	diger	0.92	hayir	evet	null	null	null
+D5K-709-4	diger	cv yi hangi adrese atcam	zor	egitim	D5T-709	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-710-1	diger	Matlar kirliydi, ilgilenir misiniz?	zor	egitim	D5T-710	varyant	diger	0.6	evet	evet	null	null	null
+D5K-710-2	diger	Stüdyoda havalandırma çalışmıyordu.	zor	egitim	D5T-710	varyant	diger	0.93	hayir	evet	null	null	null
+D5K-710-3	diger	Matlar temiz değildi bugün.	standart	egitim	D5T-710	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-710-4	diger	studyoda ter lekleri vardi	zor	egitim	D5T-710	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-711-1	diger	Akşamları çok kalabalık oluyor.	standart	egitim	D5T-711	varyant	diger	0.45	evet	evet	null	null	null
+D5K-711-2	diger	Hiçbir alete sıra gelmiyor.	standart	egitim	D5T-711	varyant	diger	0.6	evet	evet	null	null	null
+D5K-711-3	diger	Akşam yedide çok kalabalık oluyor.	standart	egitim	D5T-711	varyant	diger	0.35	evet	evet	null	null	null
+D5K-711-4	diger	aksam 7 de adim atacak yer yok	zor	egitim	D5T-711	varyant	randevu_talebi	0.6	evet	hayir	null	null	null
+D5K-712-1	diger	Kapı açılmamış.	zor	dogrulama	D5T-712	varyant	diger	0.4	evet	evet	null	null	null
+D5K-712-2	diger	Sabah dersine geldim, açılmamış.	standart	dogrulama	D5T-712	varyant	program_bilgi	0.5	evet	hayir	null	null	null
+D5K-712-3	diger	Dış kapı kapalı, dışarıda bekliyorum.	standart	dogrulama	D5T-712	varyant	diger	0.6	evet	evet	null	null	null
+D5K-712-4	diger	dis kapi kapli disrda bekliyom	zor	dogrulama	D5T-712	varyant	diger	0.55	evet	evet	null	null	null
+D5K-713-1	diger	Misafirimi getirebilir miyim?	zor	test	D5T-713	varyant	diger	0.45	evet	evet	null	null	null
+D5K-713-2	diger	Misafirim için bilgi alalım.	standart	test	D5T-713	varyant	diger	0.3	evet	evet	null	null	null
+D5K-713-3	diger	Misafir getirmem olur mu?	zor	test	D5T-713	varyant	diger	0.35	evet	evet	null	null	null
+D5K-713-4	diger	sehir disndan kuzenm gelcek girebilr mi	zor	test	D5T-713	varyant	diger	0.35	evet	evet	null	null	null
+D5K-714-1	diger	Çocuk oyun alanınız var mı?	standart	egitim	D5T-714	varyant	diger	0.85	hayir	evet	null	null	null
+D5K-714-2	diger	Ders sırasında kızım nerede bekler?	standart	egitim	D5T-714	varyant	diger	0.4	evet	evet	null	null	null
+D5K-714-3	diger	Oyun köşesi bulunuyor mu?	standart	egitim	D5T-714	varyant	diger	0.35	evet	evet	null	null	null
+D5K-714-4	diger	5 yasndaki kizm icin alan varmi	zor	egitim	D5T-714	varyant	program_bilgi	0.75	hayir	hayir	null	null	null
+D5K-715-1	diger	Merhaba, iyi günler.	zor	egitim	D5T-715	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-715-2	diger	İyi günler, kolay gelsin.	standart	egitim	D5T-715	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-715-3	diger	Merhaba, nasılsınız bugün?	zor	egitim	D5T-715	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-715-4	diger	slm iyi calismalar	zor	egitim	D5T-715	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-716-1	diger	Wifi şifreniz nedir?	zor	test	D5T-716	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-716-2	diger	İnternet şifresini alabilir miyim?	standart	test	D5T-716	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-716-3	diger	Wifi şifresi nedir acaba?	standart	test	D5T-716	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-716-4	diger	salondki wifi sifrsni yazr misnz	zor	test	D5T-716	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-717-1	diger	Büfeniz var mı?	zor	egitim	D5T-717	varyant	diger	0.4	evet	evet	null	null	null
+D5K-717-2	diger	Antrenman sonrası kahve bulunur mu?	standart	egitim	D5T-717	varyant	diger	0.6	evet	evet	null	null	null
+D5K-717-3	diger	Protein bar satıyor musunuz?	standart	egitim	D5T-717	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-717-4	diger	bir sey yiyip icebilcek yer varmi	zor	egitim	D5T-717	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-718-1	diger	Soyunma odası havasız, klimayı açar mısınız?	standart	egitim	D5T-718	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-718-2	diger	Ortam çok havasız, bir de klima kapalı.	zor	egitim	D5T-718	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-718-3	diger	Havasız kalmış, klimayı açar mısınız?	standart	egitim	D5T-718	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-718-4	diger	soyunma odasi bogucu bir de klimalar kapli	zor	egitim	D5T-718	varyant	diger	0.92	hayir	evet	null	null	null
+D5K-719-1	diger	Yanlış yazdım, kusura bakmayın.	standart	dogrulama	D5T-719	varyant	diger	0.9	hayir	evet	null	null	null
+D5K-719-2	diger	Diş kliniği arıyordum, özür dilerim.	standart	dogrulama	D5T-719	varyant	diger	0.97	hayir	evet	null	null	null
+D5K-719-3	diger	Yanlış numara, kusura bakmayın.	standart	dogrulama	D5T-719	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-719-4	diger	spor salonu degl dis klinigi aryodum	zor	dogrulama	D5T-719	varyant	diger	0.95	hayir	evet	null	null	null
+D5K-720-1	diger	Hoca gelmedi, dersim boşa gitti.	standart	egitim	D5T-720	varyant	program_bilgi	0.6	evet	hayir	null	null	null
+D5K-720-2	diger	Dersim yine boşa gitti bugün.	standart	egitim	D5T-720	varyant	diger	0.45	evet	evet	null	null	null
+D5K-720-3	diger	Benimki yine boşa gitti.	standart	egitim	D5T-720	varyant	diger	0.3	evet	evet	null	null	null
+D5K-720-4	diger	gecn hafta hoca gelmdi aynsi tekrr oldu	zor	egitim	D5T-720	varyant	diger	0.55	evet	evet	null	null	null
+D5T-101	randevu_talebi	Yarına saat 18:00 için randevu oluşturmak istiyorum.	standart	dogrulama	D5T-101	tohum	randevu_talebi	0.97	hayir	evet	null	null	null
+D5T-102	randevu_talebi	Pazartesi deneme dersi için yer var mı?	standart	egitim	D5T-102	tohum	randevu_talebi	0.8	hayir	evet	null	null	null
+D5T-103	randevu_talebi	Cumartesi günü antrenman için uygun seansınız var mı?	standart	egitim	D5T-103	tohum	randevu_talebi	0.78	hayir	evet	null	null	null
+D5T-104	randevu_talebi	Sabah 07:30 seansı için randevu alabilir miyim?	standart	egitim	D5T-104	tohum	randevu_talebi	0.95	hayir	evet	null	null	null
+D5T-105	randevu_talebi	Akşamki spinning dersi için yer ayırtmak istiyorum.	standart	egitim	D5T-105	tohum	randevu_talebi	0.93	hayir	evet	null	null	null
+D5T-106	randevu_talebi	Yeni kayıt oldum, ilk ölçüm ve antrenman randevumu oluşturabilir miyiz?	standart	test	D5T-106	tohum	randevu_talebi	0.97	hayir	evet	null	null	null
+D5T-107	randevu_talebi	Reformer cihazı için yarın öğleden sonra yer var mı?	standart	egitim	D5T-107	tohum	randevu_talebi	0.93	hayir	evet	null	null	null
+D5T-108	randevu_talebi	Salona ilk defa geleceğim ama hocaların hangi günler daha müsait olduğunu bilmiyorum.	standart	egitim	D5T-108	tohum	program_bilgi	0.85	hayir	hayir	null	null	null
+D5T-109	randevu_talebi	Mesaim altı buçukta bitiyor ve salona yetişmem yediyi buluyor.	standart	test	D5T-109	tohum	program_bilgi	0.5	evet	hayir	null	null	null
+D5T-110	randevu_talebi	Bel fıtığı tedavim yeni bitti, fizyoterapist destekli bir hocayla hafif tempoda spora dönmek istiyorum.	standart	egitim	D5T-110	tohum	diger	0.5	evet	hayir	null	null	null
+D5T-111	randevu_talebi	Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi.	standart	egitim	D5T-111	tohum	randevu_talebi	0.6	evet	evet	null	null	null
+D5T-112	randevu_talebi	Bu hafta izinliyim ve tüm gün boştayım, hocalarınızın programındaki boşluklara göre ilerleyebiliriz.	standart	egitim	D5T-112	tohum	randevu_talebi	0.88	hayir	evet	null	null	null
+D5T-113	randevu_talebi	Her hafta salı ve perşembe akşamları aynı eğitmenle düzenli çalışabilirsem düzenim oturacak.	standart	dogrulama	D5T-113	tohum	randevu_talebi	0.82	hayir	evet	null	null	null
+D5T-114	randevu_talebi	Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum.	standart	egitim	D5T-114	tohum	randevu_talebi	0.45	evet	evet	null	null	null
+D5T-115	randevu_talebi	bugün boşluk varmı	zor	test	D5T-115	tohum	randevu_talebi	0.85	hayir	evet	null	null	null
+D5T-116	randevu_talebi	arkadasimla birlikt gelmek istiyorz	zor	egitim	D5T-116	tohum	randevu_talebi	0.45	evet	evet	null	null	null
+D5T-117	randevu_talebi	burak hocayla birebir antrenman yapmak istiyorum	zor	egitim	D5T-117	tohum	randevu_talebi	0.92	hayir	evet	null	null	null
+D5T-118	randevu_talebi	grup ders saatlerini ogrenebilir miyim bide yarin aksama yer ayirtalim	zor	egitim	D5T-118	tohum	randevu_talebi	0.6	evet	evet	null	null	null
+D5T-119	randevu_talebi	gunduz seansi istemiyorum aksam sekizden sonra yer varmi	zor	egitim	D5T-119	tohum	randevu_talebi	0.75	hayir	evet	null	null	null
+D5T-120	randevu_talebi	esimle beraber gelecegiz o gun benimkinin aynisi seans acabilir misiniz?	zor	dogrulama	D5T-120	tohum	randevu_talebi	0.92	hayir	evet	null	null	null
+D5T-201	randevu_iptal	Bugün saat 17:00'deki PT seansımı iptal etmek istiyorum.	standart	egitim	D5T-201	tohum	randevu_iptal	0.97	hayir	evet	null	null	null
+D5T-202	randevu_iptal	Grip olduğum için yarınki antrenman randevumu iptal edebilir misiniz?	standart	egitim	D5T-202	tohum	randevu_iptal	0.95	hayir	evet	null	null	null
+D5T-203	randevu_iptal	İş seyahatiyle şehir dışına çıkacağım için cuma günkü dersimi iptal ediyorum.	standart	egitim	D5T-203	tohum	randevu_iptal	0.95	hayir	evet	null	null	null
+D5T-204	randevu_iptal	Bu haftaki tüm antrenman randevularımı iptal etmenizi rica ediyorum.	standart	egitim	D5T-204	tohum	randevu_iptal	0.95	hayir	evet	null	null	null
+D5T-205	randevu_iptal	Yarınki seansımın saatini 16:00 yerine 18:30'a alabilir miyiz?	standart	test	D5T-205	tohum	randevu_iptal	0.85	hayir	evet	null	null	null
+D5T-206	randevu_iptal	Çarşamba günkü birebir dersimi perşembe gününe kaydırmak istiyorum.	standart	egitim	D5T-206	tohum	randevu_iptal	0.88	hayir	evet	null	null	null
+D5T-207	randevu_iptal	Haftaya tatile gideceğim için salı günkü randevumu iptal edebilir miyiz?	standart	dogrulama	D5T-207	tohum	randevu_iptal	0.95	hayir	evet	null	null	null
+D5T-208	randevu_iptal	Bugün ofiste acil bir toplantım çıktı, Mert hocayla olan çalışmamızı hafta sonuna sarktırsak olur mu?	standart	egitim	D5T-208	tohum	randevu_iptal	0.92	hayir	evet	null	null	null
+D5T-209	randevu_iptal	Önümüzdeki iki hafta finallerim başlıyor ve kütüphaneden çıkamayacağım gibi görünüyor.	standart	test	D5T-209	tohum	diger	0.45	evet	hayir	null	null	null
+D5T-210	randevu_iptal	Oğlum gece ateşlendiği için bugün evden çıkıp salona gelmem mümkün değil.	zor	egitim	D5T-210	tohum	randevu_iptal	0.9	hayir	evet	null	null	null
+D5T-211	randevu_iptal	Arabam yolda arıza yaptı, çekici bekliyorum ve yetişme şansım kalmadı.	standart	dogrulama	D5T-211	tohum	diger	0.6	evet	hayir	null	null	null
+D5T-212	randevu_iptal	Yoğun bir proje dönemine girdim, işlerim hafifleyene kadar programıma bir süre ara vereceğim.	standart	egitim	D5T-212	tohum	randevu_iptal	0.7	hayir	evet	null	null	null
+D5T-213	randevu_iptal	Ders hakkım yanmasın diye en geç kaç saat önceden haber vermem gerekiyordu, bugün gelemeyeceğim çünkü.	zor	egitim	D5T-213	tohum	randevu_iptal	0.82	hayir	evet	null	null	null
+D5T-214	randevu_iptal	Her pazartesi sabit olan akşam dersime sadece bu hafta katılamayacağım.	zor	egitim	D5T-214	tohum	randevu_iptal	0.93	hayir	evet	null	null	null
+D5T-215	randevu_iptal	bugün gelemiyorum iptal	zor	egitim	D5T-215	tohum	randevu_iptal	0.95	hayir	evet	null	null	null
+D5T-216	randevu_iptal	aksamki derse yetisemiycem iptl edelim	zor	egitim	D5T-216	tohum	randevu_iptal	0.95	hayir	evet	null	null	null
+D5T-217	randevu_iptal	kar yagisi yuzunden yollar kapandi bugun salona ulasamiyorum	zor	egitim	D5T-217	tohum	randevu_iptal	0.72	hayir	evet	null	null	null
+D5T-218	randevu_iptal	bugunku seansi iptal edelim bir de cumaya yeni yer yazalim	zor	dogrulama	D5T-218	tohum	randevu_iptal	0.6	evet	evet	null	null	null
+D5T-219	randevu_iptal	bu hafta ders yapmak istemiyorum haklarim yanmazsa haftaya devam edelim	zor	egitim	D5T-219	tohum	randevu_iptal	0.9	hayir	evet	null	null	null
+D5T-220	randevu_iptal	benimki yerine baska hocayla devam edelim o gun gelemiyorum haftaya alalim	zor	test	D5T-220	tohum	randevu_iptal	0.82	hayir	evet	null	null	null
+D5T-301	uyelik_sorgu	Mevcut salon üyeliğimin bitiş tarihini öğrenebilir miyim?	standart	egitim	D5T-301	tohum	uyelik_sorgu	0.97	hayir	evet	null	null	null
+D5T-302	uyelik_sorgu	PT paketimde kaç ders hakkım kaldığını kontrol edebilir misiniz?	standart	test	D5T-302	tohum	uyelik_sorgu	0.95	hayir	evet	null	null	null
+D5T-303	uyelik_sorgu	Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?	standart	dogrulama	D5T-303	tohum	fiyat_sorgu	0.7	hayir	hayir	null	null	null
+D5T-304	uyelik_sorgu	Eğitmenlerle uzaktan takip içeren online üyelik paketiniz var mı?	standart	egitim	D5T-304	tohum	program_bilgi	0.6	evet	hayir	null	null	null
+D5T-305	uyelik_sorgu	Üniversite öğrencileri için özel bir üyelik seçeneğiniz mevcut mu?	standart	egitim	D5T-305	tohum	fiyat_sorgu	0.7	hayir	hayir	null	null	null
+D5T-306	uyelik_sorgu	Eşler veya aile bireyleri için ortak üyelik paketiniz var mı?	standart	egitim	D5T-306	tohum	fiyat_sorgu	0.6	evet	hayir	null	null	null
+D5T-307	uyelik_sorgu	Aldığımız 12 derslik özel antrenman paketi kaç ay geçerli oluyor?	standart	egitim	D5T-307	tohum	uyelik_sorgu	0.88	hayir	evet	null	null	null
+D5T-308	uyelik_sorgu	Az önce turnikeden QR kod okuturken sistem hata verdi ve geçiş yapamadım.	standart	egitim	D5T-308	tohum	diger	0.3	evet	hayir	null	null	null
+D5T-309	uyelik_sorgu	Yazın bir ay memlekete gideceğim için süremi boşa harcamamak adına ne yapmam gerekiyor?	standart	egitim	D5T-309	tohum	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5T-310	uyelik_sorgu	Dönemim bitmek üzere, devam etmeden önce yeni dönem şartlarında bir değişiklik var mı merak ettim.	standart	test	D5T-310	tohum	uyelik_sorgu	0.75	hayir	evet	null	null	null
+D5T-311	uyelik_sorgu	Geçen ay kayıt olurken sadece fitness mı yoksa grup dersleri dahil olanı mı seçmiştim emin olamadım.	zor	egitim	D5T-311	tohum	uyelik_sorgu	0.9	hayir	evet	null	null	null
+D5T-312	uyelik_sorgu	Standart salon kaydımla birlikte reformer veya spinning derslerine de ekstra bir işlem yapmadan girebiliyor muyum?	standart	egitim	D5T-312	tohum	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5T-313	uyelik_sorgu	İş yerim Kadıköy'e taşındı, buradaki kaydımla oradaki şubenizdeki eğitmenlerle de çalışabilir miyim?	standart	egitim	D5T-313	tohum	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5T-314	uyelik_sorgu	Ameliyat sonrası doktorum en az kırk beş gün spor yapma dedi, bu süreyi kurtarabilir miyiz?	standart	dogrulama	D5T-314	tohum	diger	0.45	evet	hayir	null	null	null
+D5T-315	uyelik_sorgu	kac gun kaldi bana	zor	dogrulama	D5T-315	tohum	uyelik_sorgu	0.85	hayir	evet	null	null	null
+D5T-316	uyelik_sorgu	donem bitince uyeligi yenilemiycem bilgniz olsun	zor	egitim	D5T-316	tohum	diger	0.6	evet	hayir	null	null	null
+D5T-317	uyelik_sorgu	gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim	zor	egitim	D5T-317	tohum	diger	0.55	evet	hayir	null	null	null
+D5T-318	uyelik_sorgu	kalan seans sayima bakabilir misiniz bir de yeni pt paketleri ne kadar	zor	egitim	D5T-318	tohum	uyelik_sorgu	0.6	evet	evet	null	null	null
+D5T-319	uyelik_sorgu	ben artik devam etmek istemiyorum kalan haklarimi arkadasima devredebilir miyiz	zor	test	D5T-319	tohum	diger	0.6	evet	hayir	null	null	null
+D5T-320	uyelik_sorgu	benimkinin kopyasini kayboldu o gun imzaladigimiz evragin aynisini atabilir misiniz	zor	egitim	D5T-320	tohum	diger	0.6	evet	hayir	null	null	null
+D5T-401	fiyat_sorgu	Aylık spor salonu üyelik ücretiniz ne kadar?	standart	egitim	D5T-401	tohum	fiyat_sorgu	0.97	hayir	evet	null	null	null
+D5T-402	fiyat_sorgu	Yıllık full üyelik paketinizin fiyatını öğrenebilir miyim?	standart	egitim	D5T-402	tohum	fiyat_sorgu	0.97	hayir	evet	null	null	null
+D5T-403	fiyat_sorgu	Tek seanslık salon giriş veya ders ücretiniz ne kadar?	standart	egitim	D5T-403	tohum	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5T-404	fiyat_sorgu	Eğitmen eşliğinde birebir özel ders ücretleriniz nedir?	standart	egitim	D5T-404	tohum	fiyat_sorgu	0.96	hayir	evet	null	null	null
+D5T-405	fiyat_sorgu	Aylık grup dersleri paketinin fiyat bilgisini paylaşabilir misiniz?	standart	egitim	D5T-405	tohum	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5T-406	fiyat_sorgu	İlk girişte kart veya dosya kayıt ücreti alıyor musunuz?	standart	dogrulama	D5T-406	tohum	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5T-407	fiyat_sorgu	Güncel üyelik ve PT fiyat listenizi gönderebilir misiniz?	standart	test	D5T-407	tohum	fiyat_sorgu	0.95	hayir	evet	null	null	null
+D5T-408	fiyat_sorgu	Bu aralar bütçemi çok zorlayamıyorum, sadece hafta içi gündüzleri gelebileceğim ekonomik bir alternatifiniz var mı?	standart	dogrulama	D5T-408	tohum	fiyat_sorgu	0.78	hayir	evet	null	null	null
+D5T-409	fiyat_sorgu	Kız arkadaşımla aynı anda kayıt yaptırırsak ikimize özel bir avantaj sağlanıyor mu?	standart	egitim	D5T-409	tohum	fiyat_sorgu	0.8	hayir	evet	null	null	null
+D5T-410	fiyat_sorgu	Çalıştığım şirketle salonunuz arasında personel indirimi protokolü bulunup bulunmadığını merak ediyorum.	standart	egitim	D5T-410	tohum	fiyat_sorgu	0.5	evet	evet	null	null	null
+D5T-411	fiyat_sorgu	Yılbaşından önce konuştuğumuz rakamlar hala geçerli mi yoksa tarifeleriniz güncellendi mi?	zor	egitim	D5T-411	tohum	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5T-412	fiyat_sorgu	Tek seferde 30 derslik PT paketi alırsam birim maliyetimde bir avantaj yakalayabilir miyim?	standart	egitim	D5T-412	tohum	fiyat_sorgu	0.82	hayir	evet	null	null	null
+D5T-413	fiyat_sorgu	Geçen dönem kayıt olduğum tarifeden yenileme yapma şansım var mıdır?	standart	test	D5T-413	tohum	uyelik_sorgu	0.6	evet	hayir	null	null	null
+D5T-414	fiyat_sorgu	Bu aya özel başlangıç fırsatları veya yeni üye promosyonları mevcut mu?	standart	egitim	D5T-414	tohum	fiyat_sorgu	0.6	evet	evet	null	null	null
+D5T-415	fiyat_sorgu	aylık ne kadar	zor	dogrulama	D5T-415	tohum	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5T-416	fiyat_sorgu	ogrenci indirmi yapiyor musunz	zor	test	D5T-416	tohum	fiyat_sorgu	0.9	hayir	evet	null	null	null
+D5T-417	fiyat_sorgu	kick boks dersleri standart pakete dahil mi yoksa ekstra mi	zor	egitim	D5T-417	tohum	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5T-418	fiyat_sorgu	ozel ders fiyatlarini ogrenebilir miyim bide hangi hocalar musait	zor	egitim	D5T-418	tohum	fiyat_sorgu	0.72	hayir	evet	null	null	null
+D5T-419	fiyat_sorgu	tek basima calismak istemiyorum hoca esliginde olursa ekstra ucret cikar mi	zor	egitim	D5T-419	tohum	fiyat_sorgu	0.85	hayir	evet	null	null	null
+D5T-420	fiyat_sorgu	grup dersi istemiyorum benimki sadece birebir olsun o sekilde ne kadar tutar	zor	egitim	D5T-420	tohum	fiyat_sorgu	0.92	hayir	evet	null	null	null
+D5T-501	program_bilgi	Spor salonunuz haftanın hangi günleri hizmet veriyor?	standart	egitim	D5T-501	tohum	program_bilgi	0.95	hayir	evet	null	null	null
+D5T-502	program_bilgi	Akşamları saat kaça kadar açık kalıyorsunuz?	standart	egitim	D5T-502	tohum	program_bilgi	0.95	hayir	evet	null	null	null
+D5T-503	program_bilgi	İş öncesi sabah 08:00'de grup dersiniz var mı?	standart	dogrulama	D5T-503	tohum	program_bilgi	0.95	hayir	evet	null	null	null
+D5T-504	program_bilgi	Stüdyonuzda hangi branşlarda grup dersleri düzenleniyor?	standart	egitim	D5T-504	tohum	program_bilgi	0.9	hayir	evet	null	null	null
+D5T-505	program_bilgi	Haftalık programınızda zumba veya yoga dersi bulunuyor mu?	standart	egitim	D5T-505	tohum	program_bilgi	0.95	hayir	evet	null	null	null
+D5T-506	program_bilgi	Pazar günleri salonunuz ve eğitmenleriniz açık oluyor mu?	standart	test	D5T-506	tohum	program_bilgi	0.94	hayir	evet	null	null	null
+D5T-507	program_bilgi	Eğitmenlerle yapılan birebir antrenman seansları kaç dakika sürüyor?	standart	egitim	D5T-507	tohum	program_bilgi	0.92	hayir	evet	null	null	null
+D5T-508	program_bilgi	Kalabalık ortamlarda çalışmayı pek sevmiyorum, salonun en tenha olduğu zaman dilimini tercih ederim.	standart	egitim	D5T-508	tohum	randevu_talebi	0.4	evet	hayir	null	null	null
+D5T-509	program_bilgi	Akşam saatlerindeki stüdyo derslerinde kontenjanlar hemen doluyor mu, yer bulmak zor oluyor mu?	standart	egitim	D5T-509	tohum	program_bilgi	0.85	hayir	evet	null	null	null
+D5T-510	program_bilgi	Hayatında daha önce hiç düzenli spor yapmamış biri olarak kondisyonumu zorlamayacak bir başlangıç arıyorum.	standart	dogrulama	D5T-510	tohum	program_bilgi	0.72	hayir	evet	null	null	null
+D5T-511	program_bilgi	Sağlıklı kilo vermek ve sıkılaşmak için hocalarınız genelde nasıl bir haftalık sıklık tavsiye ediyor?	standart	egitim	D5T-511	tohum	diger	0.45	evet	hayir	null	null	null
+D5T-512	program_bilgi	İleri seviye sporcularla yeni başlayanlar aynı grup dersine mi giriyor yoksa ayrılıyor mu?	standart	egitim	D5T-512	tohum	program_bilgi	0.93	hayir	evet	null	null	null
+D5T-513	program_bilgi	Önümüzdeki resmi tatil gününde antrenman düzenim bozulsun istemiyorum.	zor	test	D5T-513	tohum	program_bilgi	0.55	evet	evet	null	null	null
+D5T-514	program_bilgi	Kardiyo ve serbest ağırlık alanlarının sıra beklemeden kullanılabildiği vakitler hangileri?	standart	egitim	D5T-514	tohum	program_bilgi	0.6	evet	evet	null	null	null
+D5T-515	program_bilgi	kaça kadar açıksınız	zor	egitim	D5T-515	tohum	program_bilgi	0.93	hayir	evet	null	null	null
+D5T-516	program_bilgi	cocuklar icin jimnastik dersi varmi yas siniri kactr	zor	test	D5T-516	tohum	program_bilgi	0.9	hayir	evet	null	null	null
+D5T-517	program_bilgi	salonda hangi hocalar calisiyor uzmanlik alanlari neler	zor	egitim	D5T-517	tohum	program_bilgi	0.93	hayir	evet	null	null	null
+D5T-518	program_bilgi	haftalik ders cizelgesini atabilir misiniz bir de aylik aidat ne kadar	zor	dogrulama	D5T-518	tohum	program_bilgi	0.6	evet	evet	null	null	null
+D5T-519	program_bilgi	agirlik kaldirmak istemiyorum crossfit derslerinde tam olarak neler yapiliyor	zor	egitim	D5T-519	tohum	program_bilgi	0.9	hayir	evet	null	null	null
+D5T-520	program_bilgi	cardio istemiyorum benimki sadece fonksiyonel antrenman olsun o gun hangi saatler uygun	zor	egitim	D5T-520	tohum	randevu_talebi	0.72	hayir	hayir	null	null	null
+D5T-601	odeme	Salonunuzda kredi kartı ile ödeme yapabiliyor muyuz?	standart	egitim	D5T-601	tohum	odeme	0.95	hayir	evet	null	null	null
+D5T-602	odeme	Yıllık üyeliklerde kredi kartına taksit imkanınız var mı?	standart	egitim	D5T-602	tohum	odeme	0.95	hayir	evet	null	null	null
+D5T-603	odeme	Havale veya EFT ile ödeme yapmak için IBAN bilgilerinizi paylaşır mısınız?	standart	dogrulama	D5T-603	tohum	odeme	0.95	hayir	evet	null	null	null
+D5T-604	odeme	Yaptığım PT paketi ödemesinin faturasını mail olarak alabilir miyim?	standart	egitim	D5T-604	tohum	odeme	0.95	hayir	evet	null	null	null
+D5T-605	odeme	Kayıt ücretini salona geldiğimde nakit olarak ödeyebilir miyim?	standart	egitim	D5T-605	tohum	odeme	0.93	hayir	evet	null	null	null
+D5T-606	odeme	Uzaktan kartla ödeme yapabilmem için ödeme linki gönderebilir misiniz?	standart	test	D5T-606	tohum	odeme	0.9	hayir	evet	null	null	null
+D5T-607	odeme	Pos cihazınızda banka kartı ile tek çekim geçerli mi?	standart	egitim	D5T-607	tohum	odeme	0.93	hayir	evet	null	null	null
+D5T-608	odeme	Dün akşam mobil bankacılıktan transfer yapmıştım ama hesaba düşüp düşmediğinden emin olamadım.	standart	egitim	D5T-608	tohum	diger	0.95	hayir	hayir	null	null	null
+D5T-609	odeme	Tayinim çıkarsa kullanmadığım seansların bakiyesi konusunda nasıl bir prosedür uygulanıyor?	standart	egitim	D5T-609	tohum	uyelik_sorgu	0.7	hayir	hayir	null	null	null
+D5T-610	odeme	Sistemden bakiyenizde açık görünüyor diye bir bildirim geldi ama ben tüm tutarı yatırmıştım.	standart	dogrulama	D5T-610	tohum	odeme	0.85	hayir	evet	null	null	null
+D5T-611	odeme	Maaşım ayın beşinde yatacağı için bu ayki taksitimi birkaç gün gecikmeli yatırabileceğim.	standart	test	D5T-611	tohum	odeme	0.9	hayir	evet	null	null	null
+D5T-612	odeme	Başlangıçta kapora vermiştim, paketimi tamamlamak için içeride ne kadar bakiyem kaldı?	standart	egitim	D5T-612	tohum	odeme	0.7	hayir	evet	null	null	null
+D5T-613	odeme	Kart ekstremi kontrol ederken aynı tutarın iki kere provizyona düştüğünü fark ettim.	standart	egitim	D5T-613	tohum	odeme	0.9	hayir	evet	null	null	null
+D5T-614	odeme	Başta iki parça halinde anlaşmıştık ama kalanını şimdi tek seferde kapatmak istiyorum.	standart	egitim	D5T-614	tohum	odeme	0.8	hayir	evet	null	null	null
+D5T-615	odeme	iban alabilir miyim	zor	egitim	D5T-615	tohum	odeme	0.9	hayir	evet	null	null	null
+D5T-616	odeme	odeme dekontnu gonderdm kontrol edermisnz	zor	test	D5T-616	tohum	odeme	0.93	hayir	evet	null	null	null
+D5T-617	odeme	her ay kartimdan otomatik cekilsin istiyorum nasil tanimlariz	zor	egitim	D5T-617	tohum	odeme	0.9	hayir	evet	null	null	null
+D5T-618	odeme	son taksitim hesaba gecti mi bide uyeligim aktif gorunuyor mu	zor	dogrulama	D5T-618	tohum	odeme	0.6	evet	evet	null	null	null
+D5T-619	odeme	bireysel fis istemiyorum sirket vergi numaramiza kesebilir misiniz	zor	egitim	D5T-619	tohum	odeme	0.9	hayir	evet	null	null	null
+D5T-620	odeme	nakit getirmek istemiyorum benimki gecen seferkinin aynisi linkten olsun	zor	egitim	D5T-620	tohum	odeme	0.92	hayir	evet	null	null	null
+D5T-701	diger	Soyunma odalarınızda antrenman sonrası duş alma imkanı var mı?	standart	egitim	D5T-701	tohum	diger	0.85	hayir	evet	null	null	null
+D5T-702	diger	Eşyalarımızı koyabileceğimiz kilitli soyunma dolaplarınız mevcut mu?	standart	test	D5T-702	tohum	diger	0.85	hayir	evet	null	null	null
+D5T-703	diger	Salonunuza gelen üyeler için ücretsiz otopark alanınız var mı?	standart	dogrulama	D5T-703	tohum	diger	0.85	hayir	evet	null	null	null
+D5T-704	diger	Spor salonunuzun açık adresini ve konumunu paylaşabilir misiniz?	standart	egitim	D5T-704	tohum	diger	0.6	evet	evet	null	null	null
+D5T-705	diger	Girişte üyelere temiz antrenman ve duş havlusu veriliyor mu?	standart	egitim	D5T-705	tohum	diger	0.8	hayir	evet	null	null	null
+D5T-706	diger	Tesisinizde sauna veya buhar odası bulunuyor mu?	standart	egitim	D5T-706	tohum	diger	0.45	evet	evet	null	null	null
+D5T-707	diger	Binanızda tekerlekli sandalye erişimine uygun asansör mevcut mu?	standart	egitim	D5T-707	tohum	diger	0.35	evet	evet	null	null	null
+D5T-708	diger	Dün akşam soyunma odasındaki bankın üzerinde siyah kulaklık kutumu unutmuşum.	standart	egitim	D5T-708	tohum	diger	0.92	hayir	evet	null	null	null
+D5T-709	diger	Beden eğitimi mezunuyum ve pilates sertifikam var, ekibinize katılmak için özgeçmişimi nereye iletebilirim?	standart	egitim	D5T-709	tohum	diger	0.9	hayir	evet	null	null	null
+D5T-710	diger	Bugün stüdyodaki matların üzerinde ter lekeleri vardı ve havalandırma pek çalışmıyordu.	standart	egitim	D5T-710	tohum	diger	0.95	hayir	evet	null	null	null
+D5T-711	diger	Akşam yedi civarı salonda adım atacak yer kalmıyor, hiçbir alete sıramız gelmiyor.	standart	egitim	D5T-711	tohum	diger	0.8	hayir	evet	null	null	null
+D5T-712	diger	Sabah dersine geldim ama dış kapı hala kapalı olduğu için dışarıda bekliyorum.	standart	dogrulama	D5T-712	tohum	diger	0.55	evet	evet	null	null	null
+D5T-713	diger	Şehir dışından kuzenim geldi, bugün benimle birlikte içeri girip salonu gezebilir mi?	standart	test	D5T-713	tohum	diger	0.55	evet	evet	null	null	null
+D5T-714	diger	Ben ders yaparken beş yaşındaki kızımın güvenle vakit geçirebileceği bir oyun köşeniz var mı?	standart	egitim	D5T-714	tohum	diger	0.9	hayir	evet	null	null	null
+D5T-715	diger	selam kolay gelsin	zor	egitim	D5T-715	tohum	diger	0.95	hayir	evet	null	null	null
+D5T-716	diger	salondaki wifinin sifresini yazarmisnz	zor	test	D5T-716	tohum	diger	0.9	hayir	evet	null	null	null
+D5T-717	diger	antrenman sonrasi protein bar veya kahve alabilecegimiz bir yer varmi	zor	egitim	D5T-717	tohum	diger	0.85	hayir	evet	null	null	null
+D5T-718	diger	soyunma odasi cok havasiz kalmis bide klimalari acabilir misiniz	zor	egitim	D5T-718	tohum	diger	0.9	hayir	evet	null	null	null
+D5T-719	diger	yanlis yazdim spor salonu degil dis klinigi ariyordum kusura bakmayin	zor	dogrulama	D5T-719	tohum	diger	0.95	hayir	evet	null	null	null
+D5T-720	diger	gecen hafta hoca gelmedi benimki yine bosa gitti o gun yasadigimiz sorunun aynisi tekrarlandi	zor	egitim	D5T-720	tohum	diger	0.45	evet	evet	null	null	null

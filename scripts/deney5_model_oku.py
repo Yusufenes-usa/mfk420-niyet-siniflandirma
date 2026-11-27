@@ -152,7 +152,19 @@ def main():
         print("          fazla ornek: %s" % ", ".join(fazla[:6]))
 
     # 3-5-6 alan denetimleri
-    bos, gecersiz_sinif, gecersiz_guven, esik_tutarsiz = [], [], [], []
+    #
+    # TEKNIK HATA AYRIMI
+    #   Siniflandirilamayan mesaj bir bicim hatasi degildir: WF-03 uc kez
+    #   dener, Dogrula dugumunden gecemezse kaydi insan_incelemesi = true
+    #   ile isaretler ve birakir. Sistemin sozlesmesi "siniflandir VEYA
+    #   personele yonlendir"dir; ikincisi gerceklestiginde sistem dogru
+    #   davranmistir. Bu nedenle bos tahmin, kaydi engellemek yerine
+    #   TEKNIK HATA olarak ayri sayilir ve raporlanir.
+    #   Tek sart: boyle bir kayit insan incelemesine isaretlenmis olmali.
+    #   Isaretlenmemisse sessiz kayip demektir ve denetim BASARISIZ olur.
+    BOS = ("", "null", "none", "nan")
+    teknik_hata, sessiz_kayip = [], []
+    gecersiz_sinif, gecersiz_guven, esik_tutarsiz = [], [], []
     birlesik = []
     for r in gelen:
         oid = r.get("olay_id", "").strip()
@@ -161,16 +173,28 @@ def main():
         tahmin = (r.get("model_tahmini") or "").strip()
         guven = sayi_coz(r.get("model_guveni"))
         inceleme = bool_coz(r.get("insan_incelemesi"))
-        if not tahmin:
-            bos.append(oid)
+        k = korpus[oid]
+
+        if tahmin.lower() in BOS:
+            (teknik_hata if inceleme else sessiz_kayip).append(oid)
+            birlesik.append({
+                "olay_id": oid, "sinif": k["sinif"], "metin": k["metin"],
+                "bant": k["bant"], "bolme": bolme[oid], "tohum_id": k["tohum_id"],
+                "kaynak": k["kaynak"], "model_tahmini": "(teknik_hata)",
+                "model_guveni": "", "insan_incelemesi": "evet" if inceleme else "hayir",
+                "dogru_mu": "teknik_hata",
+                "sure_ms": (r.get("sure_ms") or "").strip(),
+                "maliyet_usd": (r.get("maliyet_usd") or "").strip(),
+                "model": (r.get("model") or "").strip(),
+            })
             continue
+
         if tahmin not in SINIFLAR:
             gecersiz_sinif.append((oid, tahmin))
         if guven is None or not (0.0 <= guven <= 1.0):
             gecersiz_guven.append((oid, r.get("model_guveni")))
         elif guven < ESIK and not inceleme:
             esik_tutarsiz.append((oid, guven))
-        k = korpus[oid]
         birlesik.append({
             "olay_id": oid, "sinif": k["sinif"], "metin": k["metin"],
             "bant": k["bant"], "bolme": bolme[oid], "tohum_id": k["tohum_id"],
@@ -183,7 +207,12 @@ def main():
             "model": (r.get("model") or "").strip(),
         })
 
-    bildir(3, "Bos tahmin yok", not bos, "" if not bos else "%d olay" % len(bos))
+    bildir(3, "Siniflandirilamayan kayit insan incelemesinde", not sessiz_kayip,
+           ("%d teknik hata, hepsi isaretli" % len(teknik_hata)) if teknik_hata and not sessiz_kayip
+           else ("%d SESSIZ KAYIP" % len(sessiz_kayip)) if sessiz_kayip else "teknik hata yok")
+    if teknik_hata:
+        for oid in teknik_hata:
+            print("          %s  %s" % (oid, korpus[oid]["metin"][:56]))
     bildir(4, "Tahminler izinli yedi siniftan", not gecersiz_sinif,
            "" if not gecersiz_sinif else "%d olay" % len(gecersiz_sinif))
     if gecersiz_sinif:
@@ -211,11 +240,18 @@ def main():
             f.write("\t".join(str(r[k]) for k in alanlar) + "\n")
 
     # ------------------------------------------------- yalnizca betimsel ozet
-    d = sum(1 for r in birlesik if r["dogru_mu"] == "evet")
+    th = [r for r in birlesik if r["dogru_mu"] == "teknik_hata"]
+    siniflanan = [r for r in birlesik if r["dogru_mu"] != "teknik_hata"]
+    d = sum(1 for r in siniflanan if r["dogru_mu"] == "evet")
     print("ON GORUNUM (betimsel; metrikler ayri betikte hesaplanacak)")
-    print("   genel dogruluk       : %d/%d = %%%.1f" % (d, len(birlesik), 100.0 * d / len(birlesik)))
+    print("   teknik hata          : %d/%d (%%%.2f)" % (len(th), len(birlesik),
+                                                        100.0 * len(th) / len(birlesik)))
+    print("   dogruluk (siniflanan): %d/%d = %%%.1f" % (d, len(siniflanan),
+                                                        100.0 * d / len(siniflanan)))
+    print("   dogruluk (hepsi, teknik hata yanlis sayilarak): %d/%d = %%%.1f"
+          % (d, len(birlesik), 100.0 * d / len(birlesik)))
     for b in ("egitim", "dogrulama", "test"):
-        alt = [r for r in birlesik if r["bolme"] == b]
+        alt = [r for r in siniflanan if r["bolme"] == b]
         if alt:
             dd = sum(1 for r in alt if r["dogru_mu"] == "evet")
             print("   %-20s : %d/%d = %%%.1f" % (b, dd, len(alt), 100.0 * dd / len(alt)))
