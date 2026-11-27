@@ -1,0 +1,505 @@
+<title>Deney 5 Etiketleme Formu</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Tek sutunlu gorev karti; yapiskan ilerleme basligi; tanim her secenegin uzerinde */
+:root{
+  --bg:#f5f7f1;
+  --yuzey:#ffffff;
+  --yuzey2:#eef1e8;
+  --cizgi:#dde2d4;
+  --metin:#191d15;
+  --soluk:#5d6355;
+  --vurgu:#ccff00;
+  --vurgu-metin:#191d15;
+  --vurgu-kenar:#a8d400;
+  --uyari:#b3471c;
+  --display:"Oswald","Arial Narrow",system-ui,sans-serif;
+  --govde:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d0d0d; --yuzey:#1a1a1a; --yuzey2:#232323; --cizgi:#383838;
+    --metin:#f2f4ef; --soluk:#a3a3a3; --vurgu:#ccff00; --vurgu-metin:#0d0d0d;
+    --vurgu-kenar:#ccff00; --uyari:#ff6b5e; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d0d0d; --yuzey:#1a1a1a; --yuzey2:#232323; --cizgi:#383838;
+  --metin:#f2f4ef; --soluk:#a3a3a3; --vurgu:#ccff00; --vurgu-metin:#0d0d0d;
+  --vurgu-kenar:#ccff00; --uyari:#ff6b5e; color-scheme:dark;
+}
+
+body{background:var(--bg);color:var(--metin);font-family:var(--govde);
+     line-height:1.55;-webkit-text-size-adjust:100%}
+.kabuk{max-width:46rem;margin:0 auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:0 3rem}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:.01em;
+  text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:1.6rem}
+h2{font-size:1.15rem}
+p{margin:0}
+.goz{font-family:var(--display);font-weight:500;font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--soluk)}
+
+/* --- yapiskan baslik --- */
+body::before{content:"";position:fixed;inset:0 0 auto;
+  height:env(safe-area-inset-top, 0px);z-index:10;background:var(--bg)}
+.ust{position:sticky;top:env(safe-area-inset-top, 0px);z-index:9;
+  background:var(--bg);border-bottom:1px solid var(--cizgi);
+  padding-block:.6rem .55rem;display:flex;gap:.75rem;align-items:center}
+.ust .sayac{font-family:var(--display);font-weight:600;font-size:.95rem;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.cubuk{flex:1;min-width:0;height:6px;background:var(--yuzey2);
+  border-radius:99px;overflow:hidden}
+.cubuk i{display:block;height:100%;width:0;background:var(--vurgu);
+  transition:width .25s ease}
+.rozet{font-family:var(--display);font-weight:600;font-size:.7rem;
+  letter-spacing:.1em;text-transform:uppercase;padding:.15rem .5rem;
+  border:1px solid var(--cizgi);border-radius:99px;color:var(--soluk);
+  white-space:nowrap}
+
+/* --- kartlar --- */
+.kart{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;
+  padding:1.1rem;display:flex;flex-direction:column;gap:.85rem}
+.mesaj{background:var(--yuzey2);border-left:3px solid var(--vurgu-kenar);
+  border-radius:0 8px 8px 0;padding:.9rem 1rem;font-size:1.12rem;
+  line-height:1.5;min-width:0;overflow-wrap:break-word}
+
+/* --- secenekler --- */
+.secenekler{display:flex;flex-direction:column;gap:.45rem}
+.sec{display:flex;gap:.7rem;align-items:flex-start;width:100%;text-align:left;
+  background:var(--yuzey);color:var(--metin);border:1px solid var(--cizgi);
+  border-radius:9px;padding:.6rem .75rem;cursor:pointer;font:inherit;
+  transition:background .12s ease,border-color .12s ease}
+.sec:hover{border-color:var(--vurgu-kenar);background:var(--yuzey2)}
+.sec:focus-visible{outline:2px solid var(--vurgu-kenar);outline-offset:2px}
+.sec .tus{font-family:var(--display);font-weight:600;font-size:.8rem;
+  min-width:1.3rem;height:1.3rem;display:grid;place-items:center;
+  border:1px solid var(--cizgi);border-radius:5px;color:var(--soluk);
+  flex:0 0 auto;margin-top:.12rem}
+.sec .ad{font-weight:600;font-size:.95rem;display:block}
+.sec .tanim{color:var(--soluk);font-size:.84rem;display:block;line-height:1.4}
+.sec[aria-pressed="true"]{background:var(--vurgu);border-color:var(--vurgu-kenar);
+  color:var(--vurgu-metin)}
+.sec[aria-pressed="true"] .tanim{color:var(--vurgu-metin);opacity:.78}
+.sec[aria-pressed="true"] .tus{border-color:var(--vurgu-metin);color:var(--vurgu-metin)}
+.sec.dogru{background:var(--vurgu);border-color:var(--vurgu-kenar);color:var(--vurgu-metin)}
+.sec.dogru .tanim{color:var(--vurgu-metin);opacity:.78}
+.sec.dogru .tus{border-color:var(--vurgu-metin);color:var(--vurgu-metin)}
+.sec.yanlis{border-color:var(--uyari)}
+
+/* --- dugmeler --- */
+.dugmeler{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+button.d{font-family:var(--display);font-weight:600;font-size:.88rem;
+  letter-spacing:.04em;text-transform:uppercase;border-radius:8px;
+  padding:.55rem 1.1rem;cursor:pointer;border:1px solid var(--cizgi);
+  background:var(--yuzey);color:var(--metin)}
+button.d:hover{border-color:var(--vurgu-kenar)}
+button.d:focus-visible{outline:2px solid var(--vurgu-kenar);outline-offset:2px}
+button.d.birincil{background:var(--vurgu);border-color:var(--vurgu-kenar);
+  color:var(--vurgu-metin)}
+button.d[disabled]{opacity:.45;cursor:not-allowed}
+button.d.birincil[disabled]{background:var(--yuzey);border-color:var(--cizgi);
+  color:var(--soluk);opacity:1}
+.ipucu{color:var(--soluk);font-size:.8rem}
+
+/* --- giris --- */
+.kurallar{display:flex;flex-direction:column;gap:.5rem;margin:0;padding:0;
+  list-style:none;counter-reset:k}
+.kurallar li{display:flex;gap:.6rem;align-items:flex-start;counter-increment:k}
+.kurallar li::before{content:counter(k);font-family:var(--display);font-weight:600;
+  font-size:.75rem;min-width:1.35rem;height:1.35rem;display:grid;place-items:center;
+  background:var(--vurgu);color:var(--vurgu-metin);border-radius:50%;flex:0 0 auto;
+  margin-top:.1rem}
+.k1{background:var(--yuzey2);border:1px dashed var(--vurgu-kenar);border-radius:9px;
+  padding:.8rem .9rem;font-size:.92rem}
+.tablo{width:100%;border-collapse:collapse;font-size:.88rem}
+.tablo th,.tablo td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--cizgi);
+  vertical-align:top}
+.tablo th{font-family:var(--display);font-weight:600;font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+.tablo td:first-child{font-weight:600;white-space:nowrap}
+.sarmal{overflow-x:auto}
+
+/* --- geri bildirim --- */
+.geribildirim{border-radius:9px;padding:.75rem .85rem;font-size:.9rem;
+  background:var(--yuzey2);border:1px solid var(--cizgi)}
+.geribildirim b{font-family:var(--display);font-weight:600;letter-spacing:.03em}
+
+/* --- bitis --- */
+textarea{width:100%;min-height:14rem;font-family:ui-monospace,"SFMono-Regular",
+  "Cascadia Mono",Menlo,monospace;font-size:.78rem;line-height:1.45;
+  background:var(--yuzey2);color:var(--metin);border:1px solid var(--cizgi);
+  border-radius:9px;padding:.7rem;resize:vertical}
+.ozet{display:flex;gap:1.25rem;flex-wrap:wrap}
+.ozet div{min-width:0}
+.ozet .s{font-family:var(--display);font-weight:600;font-size:1.3rem;
+  font-variant-numeric:tabular-nums;display:block}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="kabuk">
+
+  <!-- ================= GIRIS ================= -->
+  <section id="giris">
+    <div style="padding-block:1.4rem .9rem;display:flex;flex-direction:column;gap:.35rem">
+      <span class="goz">MFK420 · Deney 5</span>
+      <h1>Mesaj niyeti etiketleme</h1>
+      <p style="color:var(--soluk)">Bir spor salonuna gelen 105 müşteri mesajını yedi sınıftan birine atayacaksın. Yaklaşık 30–40 dakika sürüyor.</p>
+    </div>
+
+    <div class="kart">
+      <h2>Önce üç şey</h2>
+      <ul class="kurallar">
+        <li><span><b>Tek başına çalış.</b> Bu ölçüm iki kişinin birbirinden bağımsız karar vermesine dayanıyor. Başkasıyla konuşursan ölçüm hiçbir şey ifade etmez.</span></li>
+        <li><span><b>Sezgine güven, uzun düşünme.</b> Mesaj başına birkaç saniye normal. Süre de ölçülüyor.</span></li>
+        <li><span><b>Yarıda bırakırsan kaldığın yerden devam edersin.</b> Yanıtların tarayıcında saklanıyor; sayfayı kapatsan da kaybolmuyor.</span></li>
+      </ul>
+    </div>
+
+    <div class="kart" style="margin-top:.9rem">
+      <h2>Yedi sınıf</h2>
+      <div class="sarmal">
+        <table class="tablo">
+          <thead><tr><th>Sınıf</th><th>Tanım</th></tr></thead>
+          <tbody id="tanim-tablo"></tbody>
+        </table>
+      </div>
+      <div class="k1">
+        <b>Çok niyetlilik kuralı.</b> Bir mesajda birden fazla niyet varsa <b>eylem gerektiren</b> niyet seçilir. Yani salonun bir şey <i>yapmasını</i> isteyen niyet. İkisi de bilgi sorgusuysa <b>mesajda ilk geçen</b> seçilir.
+      </div>
+    </div>
+
+    <div class="kart" style="margin-top:.9rem">
+      <h2>Kimsin?</h2>
+      <p style="color:var(--soluk);font-size:.9rem">Sana hangi kodun verildiğini soran kişiye sor. İki kişi aynı kodu seçmemeli.</p>
+      <div class="dugmeler">
+        <button class="d" data-kod="B" id="kod-B">Etiketleyici B</button>
+        <button class="d" data-kod="C" id="kod-C">Etiketleyici C</button>
+      </div>
+      <div class="dugmeler" style="margin-top:.4rem">
+        <button class="d birincil" id="basla" disabled>Alıştırmaya başla</button>
+        <span class="ipucu" id="giris-ipucu">Önce kodunu seç</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GOREV ================= -->
+  <section id="gorev" hidden>
+    <div class="ust">
+      <span class="rozet" id="asama-rozet">Alıştırma</span>
+      <span class="sayac" id="sayac">1 / 5</span>
+      <div class="cubuk"><i id="cubuk"></i></div>
+    </div>
+
+    <div style="padding-block:1rem 0;display:flex;flex-direction:column;gap:.85rem">
+      <div class="kart">
+        <span class="goz">Gelen mesaj</span>
+        <p class="mesaj" id="mesaj"></p>
+        <div class="secenekler" id="secenekler"></div>
+        <div class="geribildirim" id="geribildirim" hidden></div>
+        <div class="dugmeler">
+          <button class="d" id="geri">Geri</button>
+          <button class="d birincil" id="ileri" disabled>Sonraki</button>
+          <span class="ipucu">Klavye: 1–7 seç, Enter ilerle</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BITIS ================= -->
+  <section id="bitis" hidden>
+    <div style="padding-block:1.4rem .9rem;display:flex;flex-direction:column;gap:.35rem">
+      <span class="goz">Tamamlandı</span>
+      <h1>105 mesajın hepsi etiketlendi</h1>
+      <p style="color:var(--soluk)">Aşağıdaki bloğu kopyalayıp sana bu formu gönderen kişiye ilet.</p>
+    </div>
+
+    <div class="kart">
+      <div class="ozet">
+        <div><span class="goz">Etiketleyici</span><span class="s" id="o-kod">—</span></div>
+        <div><span class="goz">Toplam süre</span><span class="s" id="o-sure">—</span></div>
+        <div><span class="goz">Mesaj başına</span><span class="s" id="o-ortalama">—</span></div>
+      </div>
+      <div class="dugmeler">
+        <button class="d birincil" id="kopyala">Sonucu kopyala</button>
+        <span class="ipucu" id="kopya-durum">Kopyalanmazsa aşağıdaki kutudan elle seç</span>
+      </div>
+      <textarea id="sonuc" readonly spellcheck="false"></textarea>
+      <div class="dugmeler">
+        <button class="d" id="tekrar">Yanıtları gözden geçir</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+    var VERI = {"maddeler":[{"s":1,"id":"D5K-218-3","m":"İptal edip cuma günü olsun."},{"s":2,"id":"D5K-207-1","m":"Salı günü tatilde olacağım."},{"s":3,"id":"D5T-317","m":"gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim"},{"s":4,"id":"D5K-401-3","m":"Aylık ücret nedir?"},{"s":5,"id":"D5K-213-3","m":"İptal için süre ne kadar?"},{"s":6,"id":"D5K-707-3","m":"Binada asansör bulunuyor mu?"},{"s":7,"id":"D5T-303","m":"Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?"},{"s":8,"id":"D5K-516-2","m":"Jimnastik kaç yaştan itibaren?"},{"s":9,"id":"D5K-415-2","m":"Bir ay ne kadar tutuyor?"},{"s":10,"id":"D5K-608-4","m":"dun aksm havle yaptm dustu mu"},{"s":11,"id":"D5K-109-3","m":"Yediden sonra boş yeriniz var mı?"},{"s":12,"id":"D5K-510-3","m":"Başlangıç dersi hangisidir acaba?"},{"s":13,"id":"D5K-701-4","m":"soyunma odasnda dus varmi"},{"s":14,"id":"D5K-511-1","m":"Haftada kaç gün önerirsiniz?"},{"s":15,"id":"D5K-404-4","m":"ozel ders ucrti nedir"},{"s":16,"id":"D5K-316-2","m":"Bitince devam etmeyeceğim, bilginiz olsun."},{"s":17,"id":"D5K-617-3","m":"Otomatik ödeme olur mu?"},{"s":18,"id":"D5T-719","m":"yanlis yazdim spor salonu degil dis klinigi ariyordum kusura bakmayin"},{"s":19,"id":"D5K-118-1","m":"Grup saatlerini öğrenip yarına yer ayırtalım."},{"s":20,"id":"D5K-108-4","m":"ilk kez gelicem hangi gun uygn"},{"s":21,"id":"D5T-518","m":"haftalik ders cizelgesini atabilir misiniz bir de aylik aidat ne kadar"},{"s":22,"id":"D5K-407-2","m":"Listeyi gönderebilir misiniz lütfen?"},{"s":23,"id":"D5K-112-4","m":"tum hafta bostayim siz bakin"},{"s":24,"id":"D5K-302-2","m":"Kalan seansım için bilgi alalım."},{"s":25,"id":"D5K-210-2","m":"Oğlum ateşlendi, bugünü iptal edelim."},{"s":26,"id":"D5K-408-1","m":"Gündüz gelebilirim, uygun seçenek var mı?"},{"s":27,"id":"D5K-709-4","m":"cv yi hangi adrese atcam"},{"s":28,"id":"D5K-214-1","m":"Pazartesi dersime bu hafta katılamayacağım."},{"s":29,"id":"D5T-315","m":"kac gun kaldi bana"},{"s":30,"id":"D5K-220-2","m":"Benimki yerine başka hocayla devam edelim."},{"s":31,"id":"D5T-403","m":"Tek seanslık salon giriş veya ders ücretiniz ne kadar?"},{"s":32,"id":"D5K-420-1","m":"Birebir ücret nedir?"},{"s":33,"id":"D5K-506-1","m":"Pazar günleri açık mısınız?"},{"s":34,"id":"D5K-710-3","m":"Matlar temiz değildi bugün."},{"s":35,"id":"D5T-603","m":"Havale veya EFT ile ödeme yapmak için IBAN bilgilerinizi paylaşır mısınız?"},{"s":36,"id":"D5K-115-3","m":"Bugüne bakabilir misiniz acaba?"},{"s":37,"id":"D5K-513-4","m":"resm tatlde calisiyo musnz"},{"s":38,"id":"D5K-410-4","m":"sirketmizle protokol varmi"},{"s":39,"id":"D5K-718-3","m":"Havasız kalmış, klimayı açar mısınız?"},{"s":40,"id":"D5K-411-4","m":"tarifler degsti mi"},{"s":41,"id":"D5K-606-4","m":"uzaktn kartla odyecem link lazm"},{"s":42,"id":"D5K-616-1","m":"Dekontu gönderdim, kontrol eder misiniz?"},{"s":43,"id":"D5T-203","m":"İş seyahatiyle şehir dışına çıkacağım için cuma günkü dersimi iptal ediyorum."},{"s":44,"id":"D5K-702-3","m":"Eşya için dolap var mı?"},{"s":45,"id":"D5K-211-3","m":"Arabam arızalı, gelemiyorum."},{"s":46,"id":"D5K-406-4","m":"dosya parasi aliyo musnz"},{"s":47,"id":"D5K-507-1","m":"Seans süresi nedir?"},{"s":48,"id":"D5T-619","m":"bireysel fis istemiyorum sirket vergi numaramiza kesebilir misiniz"},{"s":49,"id":"D5T-502","m":"Akşamları saat kaça kadar açık kalıyorsunuz?"},{"s":50,"id":"D5K-113-4","m":"her hafta ayni gun olsn"},{"s":51,"id":"D5K-217-3","m":"Hava kötü, bugün ulaşamıyorum."},{"s":52,"id":"D5T-418","m":"ozel ders fiyatlarini ogrenebilir miyim bide hangi hocalar musait"},{"s":53,"id":"D5K-519-3","m":"Crossfit nasıl geçiyor acaba?"},{"s":54,"id":"D5K-312-4","m":"standrt kaydmla studyoya girebilr miyim"},{"s":55,"id":"D5K-212-4","m":"isler yogn ara vericem"},{"s":56,"id":"D5K-412-1","m":"Otuz derslik alırsam birim fiyat düşer mi?"},{"s":57,"id":"D5T-106","m":"Yeni kayıt oldum, ilk ölçüm ve antrenman randevumu oluşturabilir miyiz?"},{"s":58,"id":"D5K-618-2","m":"Son ödeme düştü mü, bir de kayıt aktif mi?"},{"s":59,"id":"D5K-504-3","m":"Hangi dersler var?"},{"s":60,"id":"D5K-417-2","m":"Sauna kullanımı ücretli mi?"},{"s":61,"id":"D5K-320-2","m":"O gün imzaladığımız evrağın kopyası lazım."},{"s":62,"id":"D5K-717-2","m":"Antrenman sonrası kahve bulunur mu?"},{"s":63,"id":"D5K-501-4","m":"hangi gunlr calisiyosnuz"},{"s":64,"id":"D5T-114","m":"Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum."},{"s":65,"id":"D5K-703-3","m":"Ücretsiz park alanı var mı?"},{"s":66,"id":"D5K-716-2","m":"İnternet şifresini alabilir miyim?"},{"s":67,"id":"D5K-601-2","m":"Kartla ödeme alıyor musunuz?"},{"s":68,"id":"D5K-416-3","m":"Öğrenci indirimi yapıyor musunuz?"},{"s":69,"id":"D5K-209-3","m":"Sınavım var, ara verelim."},{"s":70,"id":"D5K-611-1","m":"Taksidimi birkaç gün gecikmeli yatırabilirim."},{"s":71,"id":"D5K-205-3","m":"Saati biraz kaydırabilir miyiz?"},{"s":72,"id":"D5K-318-1","m":"Kalan seansım kaç, yeni fiyatlar ne?"},{"s":73,"id":"D5K-101-1","m":"Yarın akşam altıya yer ayırtmak istiyorum."},{"s":74,"id":"D5K-110-4","m":"bel fitigim gecti gun alalim"},{"s":75,"id":"D5K-310-4","m":"donem bitiyo sartlar degsti mi"},{"s":76,"id":"D5K-413-3","m":"Eski tarifeden yenileyebilir miyiz?"},{"s":77,"id":"D5K-117-1","m":"Özel ders için gün alabilir miyim?"},{"s":78,"id":"D5T-111","m":"Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi."},{"s":79,"id":"D5K-304-3","m":"Uzaktan takip seçeneği var mı?"},{"s":80,"id":"D5T-503","m":"İş öncesi sabah 08:00'de grup dersiniz var mı?"},{"s":81,"id":"D5K-505-4","m":"yoga dersi acyo musnz"},{"s":82,"id":"D5K-704-2","m":"Konum atabilir misiniz lütfen?"},{"s":83,"id":"D5K-610-1","m":"Bakiyemde açık görünüyor ama ödedim."},{"s":84,"id":"D5K-713-1","m":"Misafirimi getirebilir miyim?"},{"s":85,"id":"D5K-319-1","m":"Kalan haklarımı devredebilir miyim?"},{"s":86,"id":"D5K-216-2","m":"Akşamki derse geç kalacağım, iptal edin."},{"s":87,"id":"D5K-604-4","m":"faturmi mail olark alabilr miyim"},{"s":88,"id":"D5K-311-1","m":"Grup dersleri paketime dahil miydi?"},{"s":89,"id":"D5K-308-3","m":"Turnike hata verdi, bakar mısınız?"},{"s":90,"id":"D5K-208-1","m":"Mert hocayla dersi hafta sonuna alalım."},{"s":91,"id":"D5K-712-1","m":"Kapı açılmamış."},{"s":92,"id":"D5K-708-4","m":"dun aksm kulaklgmi biraktm"},{"s":93,"id":"D5K-120-3","m":"Eşimle beraber geleceğiz."},{"s":94,"id":"D5K-306-1","m":"Aile paketiniz mevcut mu?"},{"s":95,"id":"D5T-206","m":"Çarşamba günkü birebir dersimi perşembe gününe kaydırmak istiyorum."},{"s":96,"id":"D5K-119-1","m":"Yirmi sonrası boş saatiniz var mı?"},{"s":97,"id":"D5K-614-2","m":"İki parça yerine toptan ödeyeyim."},{"s":98,"id":"D5K-720-3","m":"Benimki yine boşa gitti."},{"s":99,"id":"D5K-512-1","m":"Seviye gruplarınız ayrı mı?"},{"s":100,"id":"D5K-615-4","m":"hesp no atar misnz"},{"s":101,"id":"D5K-104-4","m":"sabh 7 30 a yazdrn"},{"s":102,"id":"D5K-509-2","m":"Stüdyo kontenjanı hemen doluyor mu?"},{"s":103,"id":"D5K-613-4","m":"kart ekstrmde ayni tutr 2 kez var"},{"s":104,"id":"D5K-605-4","m":"kayt ucretni nakt verebilr miyim"},{"s":105,"id":"D5K-314-2","m":"Doktor spor yasakladı, süreyi saklayalım."}],"alistirma":[{"m":"fiyatlar nasıl bide yarın akşam 7ye ders yazabilir miz","c":"randevu_talebi","a":"İki niyet var: fiyat sorgusu ve ders yazdırma. K1 kuralı — eylem gerektiren niyet kazanır. Ders yazdırmak randevu akışını tetikler, fiyat sorusu tetiklemez."},{"m":"slm salon kaça kadar açık bide deneme dersi ücretsiz mi","c":"program_bilgi","a":"Yine iki niyet var ama ikisi de bilgi sorgusu: çalışma saati ve ücret. K1'in ikinci kolu — ikisi de bilgi sorgusuysa ilk geçen seçilir. Mesajda önce çalışma saati soruluyor."},{"m":"Duş ve dolap imkanı mevcut mu?","c":"diger","a":"Tesis olanağı sorusu. Yedi sınıfın hiçbirine girmiyor, o yüzden diger."},{"m":"Cumartesi yerine pazar günü gelsem olur mu?","c":"randevu_iptal","a":"Bu bir erteleme talebi. randevu_iptal tanımı “iptal etmek VEYA ertelemek” diyor; gün değiştirme bu sınıfa girer, yeni randevu talebine değil."},{"m":"Üyeliğimi yenilersem eski fiyattan devam edebilir miyim?","c":"fiyat_sorgu","a":"İçinde “üyelik” sözcüğü geçiyor ama sorulan şey fiyat. Sözcüğe değil sorulan şeye bakılır."}],"siniflar":[{"k":"randevu_talebi","t":"müşteri yeni bir randevu almak istiyor"},{"k":"randevu_iptal","t":"mevcut bir randevuyu iptal etmek veya ertelemek istiyor"},{"k":"uyelik_sorgu","t":"üyelik durumu, bitiş tarihi veya kalan seans sorgusu"},{"k":"fiyat_sorgu","t":"paket fiyatları, ücretler"},{"k":"program_bilgi","t":"ders saatleri, eğitmen bilgisi, program sorgusu"},{"k":"odeme","t":"ödeme yöntemi, fatura, taksit"},{"k":"diger","t":"yukarıdakilerin hiçbirine uymuyor"}]};
+  var SURUM = 1;
+  // Depo anahtari etiketleyici koduna gore ayrilir: iki gonullu ayni cihazi
+  // kullanirsa ikincisi birincisinin oturumunu devralmasin.
+  var ANAHTAR_ON = "deney3-etiketleme-v1-";
+  function anahtar(k){ return ANAHTAR_ON + k; }
+
+  function yeniDurum(k){
+    return {
+      kod: k,
+      asama: "alistirma",    // alistirma | gorev | bitis
+      i: 0,
+      yanitlar: {},          // sira -> {sinif, ms, id}
+      alistirmaYanit: {},
+      baslangic: null,
+      bitis: null,
+      gosterildi: 0
+    };
+  }
+  var durum = yeniDurum(null);
+
+  // ---- kalici saklama (kisi basina, tarayicida) ----
+  function kaydet(){
+    if(!durum.kod) return;
+    try{ localStorage.setItem(anahtar(durum.kod), JSON.stringify(durum)); }catch(e){}
+  }
+  function yukle(k){
+    try{
+      var h = localStorage.getItem(anahtar(k));
+      if(!h) return null;
+      var d = JSON.parse(h);
+      if(!d || d.kod !== k) return null;
+      return d;
+    }catch(e){ return null; }
+  }
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  // ---- tanim tablosu ----
+  (function(){
+    var g = "";
+    VERI.siniflar.forEach(function(s){
+      g += "<tr><td>" + s.k + "</td><td>" + s.t + "</td></tr>";
+    });
+    $("tanim-tablo").innerHTML = g;
+  })();
+
+  // ---- secenek dugmeleri ----
+  function secenekleriKur(){
+    var g = "";
+    VERI.siniflar.forEach(function(s, n){
+      g += '<button class="sec" type="button" data-sinif="' + s.k + '" aria-pressed="false">' +
+           '<span class="tus">' + (n+1) + '</span>' +
+           '<span><span class="ad">' + s.k + '</span>' +
+           '<span class="tanim">' + s.t + '</span></span></button>';
+    });
+    $("secenekler").innerHTML = g;
+    Array.prototype.forEach.call($("secenekler").children, function(b){
+      b.addEventListener("click", function(){ sec(b.getAttribute("data-sinif")); });
+    });
+  }
+  secenekleriKur();
+
+  function suAnkiListe(){
+    return durum.asama === "alistirma" ? VERI.alistirma : VERI.maddeler;
+  }
+
+  function ciz(){
+    var liste = suAnkiListe();
+    var n = liste.length;
+    var madde = liste[durum.i];
+    var alistirmaMi = durum.asama === "alistirma";
+
+    $("asama-rozet").textContent = alistirmaMi ? "Alıştırma" : "Etiketleme";
+    $("sayac").textContent = (durum.i + 1) + " / " + n;
+    $("cubuk").style.width = ((durum.i) / n * 100) + "%";
+    $("mesaj").textContent = madde.m;
+
+    var secili = alistirmaMi
+      ? durum.alistirmaYanit[durum.i]
+      : (durum.yanitlar[madde.s] || {}).sinif;
+
+    Array.prototype.forEach.call($("secenekler").children, function(b){
+      var k = b.getAttribute("data-sinif");
+      b.setAttribute("aria-pressed", k === secili ? "true" : "false");
+      b.classList.remove("dogru","yanlis");
+      if(alistirmaMi && secili){
+        if(k === madde.c) b.classList.add("dogru");
+        else if(k === secili) b.classList.add("yanlis");
+      }
+    });
+
+    var gb = $("geribildirim");
+    if(alistirmaMi && secili){
+      var dogruMu = secili === madde.c;
+      gb.innerHTML = "<b>" + (dogruMu ? "Doğru." : "Doğrusu " + madde.c + ".") +
+                     "</b> " + madde.a;
+      gb.hidden = false;
+    } else {
+      gb.hidden = true;
+    }
+
+    $("geri").disabled = (durum.i === 0);
+    $("ileri").disabled = !secili;
+    $("ileri").textContent = (durum.i === n - 1)
+      ? (alistirmaMi ? "Etiketlemeye başla" : "Bitir")
+      : "Sonraki";
+    durum.gosterildi = Date.now();
+  }
+
+  function sec(sinif){
+    var liste = suAnkiListe();
+    var madde = liste[durum.i];
+    if(durum.asama === "alistirma"){
+      durum.alistirmaYanit[durum.i] = sinif;
+      kaydet(); ciz();
+      return;
+    }
+    var ms = durum.gosterildi ? (Date.now() - durum.gosterildi) : null;
+    durum.yanitlar[madde.s] = { sinif: sinif, ms: ms, id: madde.id };
+    kaydet();
+    ciz();
+    // kisa bir gecikmeyle ilerle; yanlis dokunus "Geri" ile duzeltilebilir
+    var o = durum.i;
+    setTimeout(function(){
+      if(durum.i === o && durum.asama === "gorev") ileri();
+    }, 320);
+  }
+
+  function ileri(){
+    var liste = suAnkiListe();
+    if(durum.i < liste.length - 1){
+      durum.i++; kaydet(); ciz();
+      window.scrollTo({top:0, behavior:"instant"});
+      return;
+    }
+    if(durum.asama === "alistirma"){
+      durum.asama = "gorev";
+      durum.i = 0;
+      durum.baslangic = durum.baslangic || new Date().toISOString();
+      kaydet(); ciz();
+      window.scrollTo({top:0, behavior:"instant"});
+      return;
+    }
+    bitir();
+  }
+
+  function geri(){
+    if(durum.i > 0){ durum.i--; kaydet(); ciz(); }
+  }
+
+  function sureMetni(sn){
+    var d = Math.floor(sn/60), s = Math.round(sn%60);
+    return d > 0 ? (d + " dk " + s + " sn") : (s + " sn");
+  }
+
+  function sonucMetni(){
+    var bitis = durum.bitis || new Date().toISOString();
+    var sat = [];
+    sat.push("### DENEY5 ETIKETLEME SONUCU ###");
+    sat.push("etiketleyici: " + durum.kod);
+    sat.push("surum: " + SURUM);
+    sat.push("baslangic: " + (durum.baslangic || "-"));
+    sat.push("bitis: " + bitis);
+    var tsn = (durum.baslangic)
+      ? (new Date(bitis) - new Date(durum.baslangic)) / 1000 : 0;
+    sat.push("toplam_saniye: " + Math.round(tsn));
+    sat.push("--- yanitlar (sira|olay_id|sinif|ms) ---");
+    VERI.maddeler.forEach(function(m){
+      var y = durum.yanitlar[m.s];
+      sat.push(m.s + "|" + m.id + "|" + (y ? y.sinif : "YOK") +
+               "|" + (y && y.ms != null ? y.ms : ""));
+    });
+    sat.push("### SON ###");
+    return sat.join("\n");
+  }
+
+  function bitir(){
+    durum.asama = "bitis";
+    durum.bitis = durum.bitis || new Date().toISOString();
+    kaydet();
+    $("gorev").hidden = true;
+    $("giris").hidden = true;
+    $("bitis").hidden = false;
+    var tsn = (durum.baslangic)
+      ? (new Date(durum.bitis) - new Date(durum.baslangic)) / 1000 : 0;
+    var sayi = Object.keys(durum.yanitlar).length || 1;
+    $("o-kod").textContent = durum.kod || "—";
+    $("o-sure").textContent = sureMetni(tsn);
+    $("o-ortalama").textContent = Math.round(tsn / sayi) + " sn";
+    $("sonuc").value = sonucMetni();
+    window.scrollTo({top:0, behavior:"instant"});
+  }
+
+  // ---- giris ekrani ----
+  ["B","C"].forEach(function(k){
+    $("kod-" + k).addEventListener("click", function(){
+      var kayitli = yukle(k);
+      durum = kayitli || yeniDurum(k);
+      $("kod-B").classList.toggle("birincil", k === "B");
+      $("kod-C").classList.toggle("birincil", k === "C");
+      $("basla").disabled = false;
+      var sayi = Object.keys(durum.yanitlar || {}).length;
+      if(kayitli && (sayi > 0 || durum.asama !== "alistirma")){
+        $("basla").textContent = "Devam et";
+        $("giris-ipucu").textContent = "Etiketleyici " + k + ", " + sayi +
+          " mesaj etiketlenmiş. Kaldığın yerden devam edeceksin.";
+      } else {
+        $("basla").textContent = "Alıştırmaya başla";
+        $("giris-ipucu").textContent = "Etiketleyici " + k + " olarak başlayacaksın";
+      }
+      kaydet();
+    });
+  });
+
+  $("basla").addEventListener("click", function(){
+    $("giris").hidden = true;
+    if(durum.asama === "bitis"){ bitir(); return; }
+    $("gorev").hidden = false;
+    kaydet(); ciz();
+  });
+
+  $("ileri").addEventListener("click", ileri);
+  $("geri").addEventListener("click", geri);
+  $("tekrar").addEventListener("click", function(){
+    durum.asama = "gorev"; durum.i = 0;
+    $("bitis").hidden = true; $("gorev").hidden = false;
+    kaydet(); ciz();
+  });
+
+  $("kopyala").addEventListener("click", function(){
+    var metin = $("sonuc").value;
+    var bitti = function(){ $("kopya-durum").textContent = "Kopyalandı. Şimdi yapıştır."; };
+    var basarisiz = function(){
+      $("sonuc").focus(); $("sonuc").select();
+      $("kopya-durum").textContent = "Kopyalanamadı — kutu seçildi, elle kopyala.";
+    };
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(metin).then(bitti, basarisiz);
+      } else { basarisiz(); }
+    }catch(e){ basarisiz(); }
+  });
+
+  document.addEventListener("keydown", function(e){
+    if($("gorev").hidden) return;
+    if(e.target && /^(TEXTAREA|INPUT)$/.test(e.target.tagName)) return;
+    if(e.key >= "1" && e.key <= "7"){
+      var n = parseInt(e.key, 10) - 1;
+      if(VERI.siniflar[n]){ e.preventDefault(); sec(VERI.siniflar[n].k); }
+    } else if(e.key === "Enter"){
+      if(!$("ileri").disabled){ e.preventDefault(); ileri(); }
+    } else if(e.key === "Backspace"){
+      e.preventDefault(); geri();
+    }
+  });
+
+  // Yarida kalmis oturum, kod secildiginde geri yuklenir (yukaridaki
+  // dinleyici). Acilista hangi gonullunun oturdugu bilinmedigi icin
+  // otomatik geri yukleme YAPILMAZ.
+})();
+</script>

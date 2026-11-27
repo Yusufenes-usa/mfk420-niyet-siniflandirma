@@ -325,6 +325,21 @@ Katmanlı **105 olaylık** örneklem (sınıf başına 15), iki bağımsız
 değerlendiriciye verilir. Deney 3'ün etiketleme formu ve yönergesi yeniden
 kullanılır; değerlendiriciler referans etiketi ve zorluk alanını görmez.
 
+**Çekim birimi gruptur — ön kaydın netleştirilmesi.** Bu madde "sınıf başına
+15 olay" diyordu ama çekim biriminden söz etmiyordu. Korpus 140 grup × 5
+öğeden oluşur ve bir grubun öğeleri birbirinin yakın yeniden ifadesidir.
+Rastgele öğe çekiminde aynı tohumun birkaç varyantı örnekleme girerdi;
+değerlendirici aynı mesajın birkaç halini görür, uyum **yapay olarak yükselir**
+(aynı kararı tekrar vermek kolaydır) ve emek boşa harcanır.
+
+Bu nedenle sınıf başına 20 grubun 15'i seçilir ve her gruptan **yalnızca bir
+öğe** alınır: 105 öğe, 105 ayrı tohumdan. Mühürlü test ve doğrulama
+gruplarının tamamı örnekleme girer (sınıf başına 3 + 3), kalan 9 grup eğitim
+bölmesinin 14 grubundan çekilir.
+
+Sonuç (`scripts/deney5_ornekle.py`, tohum 42): 105 olay, 105 ayrı tohum,
+sınıf başına tam 15, mekanik `zor` payı %34,3 (korpus %35,0).
+
 Hesaplanacak: Cohen κ (ikili), Fleiss κ (üçlü), bootstrap %95 GA
 (10.000 yeniden örnekleme, tohum 42), Landis & Koch bandı.
 
@@ -335,6 +350,25 @@ katmanda `standart` çıkan mesajlardan **60 olaylık** örneklem bir bağımsı
 değerlendiriciye §4.3 ölçütü verilerek yeniden derecelendirilir.
 
 Hesaplanacak: Cohen κ, ham uyum oranı.
+
+**Örneklemler ayrıktır — ön kaydın netleştirilmesi.** Zorluk örneği, §6.1'in
+etiket örneğinde kullanılmayan **35 gruptan** çekilir (grup başına en çok iki
+öğe). Böylece aynı kişi istenirse iki görevi de yapabilir; aynı mesajı iki
+ayrı görevde görmenin yarattığı hazırlama (priming) etkisi ortadan kalkar.
+
+Sonuç: 60 olay, 33 ayrı tohumdan, hepsi mekanik `standart` bandında; etiket
+örneğiyle ortak tohum sayısı **sıfır**.
+
+### 6.2.1 Değerlendiricinin görmediği
+
+Zorluk formunda **sınıf gösterilmez.** Ölçüt "niyeti anlamak için varsayım
+gerekti mi" sorusudur; doğru sınıfı peşin vermek soruyu anlamsız kılar.
+Değerlendirici yalnızca mesaj metnini görür ve `kolay` / `orta` der.
+
+Formda ayrıca şu uyarı yazılıdır: *mesajın yazım hatası taşıyıp taşımaması,
+kısa veya uzun olması bu kararı etkilemez.* Bu, mekanik katmanın (O1–O6)
+ölçtüğü yüzey özellikleriyle anlamsal katmanın karışmasını engeller; iki
+katman birbirinden bağımsız ölçülmelidir.
 
 ### 6.3 Başarı ölçütü
 
@@ -534,10 +568,10 @@ hiperparametreler (§7.2), karar tablosu (§8).
 | 4 | Üretim isteminin kaydı | `tests/deney5/uretim-istemi.md` | ✅ tamam |
 | 5 | Genişletme (700) | `tests/deney5/korpus-700.tsv` | ✅ tamam |
 | 6 | Ayıklama ve kota denetimi (11/11 denetim) | `tests/deney5/korpus-700.tsv` | ✅ tamam |
-| 7 | Etiket doğrulaması (105 olay, 2 değerlendirici) | `tests/deney5/dogrulama/` | ⬜ |
-| 8 | Zorluk doğrulaması (60 olay, 1 değerlendirici) | `tests/deney5/dogrulama/` | ⬜ |
+| 7 | Etiket doğrulaması (105 olay, 2 değerlendirici) | `tests/deney5/dogrulama/` | 🟡 form hazır, yanıt bekliyor |
+| 8 | Zorluk doğrulaması (60 olay, 1 değerlendirici) | `tests/deney5/dogrulama/` | 🟡 form hazır, yanıt bekliyor |
 | 9 | Katmanlı bölme (grup bazlı, §7.1.1) | `tests/deney5/bolme.json` | ✅ tamam |
-| 10 | Klasik yöntem koşuları | `tests/deney5/ml-sonuclar.json` | ⬜ |
+| 10 | Klasik yöntem koşuları | `tests/deney5/ml-sonuclar.json` | ✅ tamam |
 | 11 | Dil modeli koşusu | `tests/deney5/model-tahminler.tsv` | ⬜ |
 | 12 | Metrik hesabı | `tests/deney5/sonuclar.json` | ⬜ |
 | 13 | Şekiller | `analysis/sekil-8..10.*` | ⬜ |

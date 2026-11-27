@@ -1,0 +1,106 @@
+sira	olay_id	metin	sinif_A	bant	bolme	tohum_id
+1	D5K-218-3	İptal edip cuma günü olsun.	randevu_iptal	standart	dogrulama	D5T-218
+2	D5K-207-1	Salı günü tatilde olacağım.	randevu_iptal	standart	dogrulama	D5T-207
+3	D5T-317	gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim	uyelik_sorgu	zor	egitim	D5T-317
+4	D5K-401-3	Aylık ücret nedir?	fiyat_sorgu	standart	egitim	D5T-401
+5	D5K-213-3	İptal için süre ne kadar?	randevu_iptal	standart	egitim	D5T-213
+6	D5K-707-3	Binada asansör bulunuyor mu?	diger	standart	egitim	D5T-707
+7	D5T-303	Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?	uyelik_sorgu	standart	dogrulama	D5T-303
+8	D5K-516-2	Jimnastik kaç yaştan itibaren?	program_bilgi	standart	test	D5T-516
+9	D5K-415-2	Bir ay ne kadar tutuyor?	fiyat_sorgu	standart	dogrulama	D5T-415
+10	D5K-608-4	dun aksm havle yaptm dustu mu	odeme	zor	egitim	D5T-608
+11	D5K-109-3	Yediden sonra boş yeriniz var mı?	randevu_talebi	standart	test	D5T-109
+12	D5K-510-3	Başlangıç dersi hangisidir acaba?	program_bilgi	standart	dogrulama	D5T-510
+13	D5K-701-4	soyunma odasnda dus varmi	diger	zor	egitim	D5T-701
+14	D5K-511-1	Haftada kaç gün önerirsiniz?	program_bilgi	standart	egitim	D5T-511
+15	D5K-404-4	ozel ders ucrti nedir	fiyat_sorgu	zor	egitim	D5T-404
+16	D5K-316-2	Bitince devam etmeyeceğim, bilginiz olsun.	uyelik_sorgu	standart	egitim	D5T-316
+17	D5K-617-3	Otomatik ödeme olur mu?	odeme	standart	egitim	D5T-617
+18	D5T-719	yanlis yazdim spor salonu degil dis klinigi ariyordum kusura bakmayin	diger	zor	dogrulama	D5T-719
+19	D5K-118-1	Grup saatlerini öğrenip yarına yer ayırtalım.	randevu_talebi	standart	egitim	D5T-118
+20	D5K-108-4	ilk kez gelicem hangi gun uygn	randevu_talebi	zor	egitim	D5T-108
+21	D5T-518	haftalik ders cizelgesini atabilir misiniz bir de aylik aidat ne kadar	program_bilgi	zor	dogrulama	D5T-518
+22	D5K-407-2	Listeyi gönderebilir misiniz lütfen?	fiyat_sorgu	standart	test	D5T-407
+23	D5K-112-4	tum hafta bostayim siz bakin	randevu_talebi	zor	egitim	D5T-112
+24	D5K-302-2	Kalan seansım için bilgi alalım.	uyelik_sorgu	standart	test	D5T-302
+25	D5K-210-2	Oğlum ateşlendi, bugünü iptal edelim.	randevu_iptal	standart	egitim	D5T-210
+26	D5K-408-1	Gündüz gelebilirim, uygun seçenek var mı?	fiyat_sorgu	standart	dogrulama	D5T-408
+27	D5K-709-4	cv yi hangi adrese atcam	diger	zor	egitim	D5T-709
+28	D5K-214-1	Pazartesi dersime bu hafta katılamayacağım.	randevu_iptal	standart	egitim	D5T-214
+29	D5T-315	kac gun kaldi bana	uyelik_sorgu	zor	dogrulama	D5T-315
+30	D5K-220-2	Benimki yerine başka hocayla devam edelim.	randevu_iptal	standart	test	D5T-220
+31	D5T-403	Tek seanslık salon giriş veya ders ücretiniz ne kadar?	fiyat_sorgu	standart	egitim	D5T-403
+32	D5K-420-1	Birebir ücret nedir?	fiyat_sorgu	standart	egitim	D5T-420
+33	D5K-506-1	Pazar günleri açık mısınız?	program_bilgi	standart	test	D5T-506
+34	D5K-710-3	Matlar temiz değildi bugün.	diger	standart	egitim	D5T-710
+35	D5T-603	Havale veya EFT ile ödeme yapmak için IBAN bilgilerinizi paylaşır mısınız?	odeme	standart	dogrulama	D5T-603
+36	D5K-115-3	Bugüne bakabilir misiniz acaba?	randevu_talebi	standart	test	D5T-115
+37	D5K-513-4	resm tatlde calisiyo musnz	program_bilgi	zor	test	D5T-513
+38	D5K-410-4	sirketmizle protokol varmi	fiyat_sorgu	zor	egitim	D5T-410
+39	D5K-718-3	Havasız kalmış, klimayı açar mısınız?	diger	standart	egitim	D5T-718
+40	D5K-411-4	tarifler degsti mi	fiyat_sorgu	zor	egitim	D5T-411
+41	D5K-606-4	uzaktn kartla odyecem link lazm	odeme	zor	test	D5T-606
+42	D5K-616-1	Dekontu gönderdim, kontrol eder misiniz?	odeme	standart	test	D5T-616
+43	D5T-203	İş seyahatiyle şehir dışına çıkacağım için cuma günkü dersimi iptal ediyorum.	randevu_iptal	standart	egitim	D5T-203
+44	D5K-702-3	Eşya için dolap var mı?	diger	standart	test	D5T-702
+45	D5K-211-3	Arabam arızalı, gelemiyorum.	randevu_iptal	zor	dogrulama	D5T-211
+46	D5K-406-4	dosya parasi aliyo musnz	fiyat_sorgu	zor	dogrulama	D5T-406
+47	D5K-507-1	Seans süresi nedir?	program_bilgi	zor	egitim	D5T-507
+48	D5T-619	bireysel fis istemiyorum sirket vergi numaramiza kesebilir misiniz	odeme	zor	egitim	D5T-619
+49	D5T-502	Akşamları saat kaça kadar açık kalıyorsunuz?	program_bilgi	standart	egitim	D5T-502
+50	D5K-113-4	her hafta ayni gun olsn	randevu_talebi	zor	dogrulama	D5T-113
+51	D5K-217-3	Hava kötü, bugün ulaşamıyorum.	randevu_iptal	standart	egitim	D5T-217
+52	D5T-418	ozel ders fiyatlarini ogrenebilir miyim bide hangi hocalar musait	fiyat_sorgu	zor	egitim	D5T-418
+53	D5K-519-3	Crossfit nasıl geçiyor acaba?	program_bilgi	standart	egitim	D5T-519
+54	D5K-312-4	standrt kaydmla studyoya girebilr miyim	uyelik_sorgu	zor	egitim	D5T-312
+55	D5K-212-4	isler yogn ara vericem	randevu_iptal	zor	egitim	D5T-212
+56	D5K-412-1	Otuz derslik alırsam birim fiyat düşer mi?	fiyat_sorgu	standart	egitim	D5T-412
+57	D5T-106	Yeni kayıt oldum, ilk ölçüm ve antrenman randevumu oluşturabilir miyiz?	randevu_talebi	standart	test	D5T-106
+58	D5K-618-2	Son ödeme düştü mü, bir de kayıt aktif mi?	odeme	standart	dogrulama	D5T-618
+59	D5K-504-3	Hangi dersler var?	program_bilgi	zor	egitim	D5T-504
+60	D5K-417-2	Sauna kullanımı ücretli mi?	fiyat_sorgu	standart	egitim	D5T-417
+61	D5K-320-2	O gün imzaladığımız evrağın kopyası lazım.	uyelik_sorgu	standart	egitim	D5T-320
+62	D5K-717-2	Antrenman sonrası kahve bulunur mu?	diger	standart	egitim	D5T-717
+63	D5K-501-4	hangi gunlr calisiyosnuz	program_bilgi	zor	egitim	D5T-501
+64	D5T-114	Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum.	randevu_talebi	standart	egitim	D5T-114
+65	D5K-703-3	Ücretsiz park alanı var mı?	diger	standart	dogrulama	D5T-703
+66	D5K-716-2	İnternet şifresini alabilir miyim?	diger	standart	test	D5T-716
+67	D5K-601-2	Kartla ödeme alıyor musunuz?	odeme	standart	egitim	D5T-601
+68	D5K-416-3	Öğrenci indirimi yapıyor musunuz?	fiyat_sorgu	standart	test	D5T-416
+69	D5K-209-3	Sınavım var, ara verelim.	randevu_iptal	standart	test	D5T-209
+70	D5K-611-1	Taksidimi birkaç gün gecikmeli yatırabilirim.	odeme	standart	test	D5T-611
+71	D5K-205-3	Saati biraz kaydırabilir miyiz?	randevu_iptal	standart	test	D5T-205
+72	D5K-318-1	Kalan seansım kaç, yeni fiyatlar ne?	uyelik_sorgu	standart	egitim	D5T-318
+73	D5K-101-1	Yarın akşam altıya yer ayırtmak istiyorum.	randevu_talebi	standart	dogrulama	D5T-101
+74	D5K-110-4	bel fitigim gecti gun alalim	randevu_talebi	zor	egitim	D5T-110
+75	D5K-310-4	donem bitiyo sartlar degsti mi	uyelik_sorgu	zor	test	D5T-310
+76	D5K-413-3	Eski tarifeden yenileyebilir miyiz?	fiyat_sorgu	standart	test	D5T-413
+77	D5K-117-1	Özel ders için gün alabilir miyim?	randevu_talebi	standart	egitim	D5T-117
+78	D5T-111	Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi.	randevu_talebi	standart	egitim	D5T-111
+79	D5K-304-3	Uzaktan takip seçeneği var mı?	uyelik_sorgu	standart	egitim	D5T-304
+80	D5T-503	İş öncesi sabah 08:00'de grup dersiniz var mı?	program_bilgi	standart	dogrulama	D5T-503
+81	D5K-505-4	yoga dersi acyo musnz	program_bilgi	zor	egitim	D5T-505
+82	D5K-704-2	Konum atabilir misiniz lütfen?	diger	standart	egitim	D5T-704
+83	D5K-610-1	Bakiyemde açık görünüyor ama ödedim.	odeme	standart	dogrulama	D5T-610
+84	D5K-713-1	Misafirimi getirebilir miyim?	diger	zor	test	D5T-713
+85	D5K-319-1	Kalan haklarımı devredebilir miyim?	uyelik_sorgu	standart	test	D5T-319
+86	D5K-216-2	Akşamki derse geç kalacağım, iptal edin.	randevu_iptal	standart	egitim	D5T-216
+87	D5K-604-4	faturmi mail olark alabilr miyim	odeme	zor	egitim	D5T-604
+88	D5K-311-1	Grup dersleri paketime dahil miydi?	uyelik_sorgu	standart	egitim	D5T-311
+89	D5K-308-3	Turnike hata verdi, bakar mısınız?	uyelik_sorgu	standart	egitim	D5T-308
+90	D5K-208-1	Mert hocayla dersi hafta sonuna alalım.	randevu_iptal	standart	egitim	D5T-208
+91	D5K-712-1	Kapı açılmamış.	diger	zor	dogrulama	D5T-712
+92	D5K-708-4	dun aksm kulaklgmi biraktm	diger	zor	egitim	D5T-708
+93	D5K-120-3	Eşimle beraber geleceğiz.	randevu_talebi	zor	dogrulama	D5T-120
+94	D5K-306-1	Aile paketiniz mevcut mu?	uyelik_sorgu	standart	egitim	D5T-306
+95	D5T-206	Çarşamba günkü birebir dersimi perşembe gününe kaydırmak istiyorum.	randevu_iptal	standart	egitim	D5T-206
+96	D5K-119-1	Yirmi sonrası boş saatiniz var mı?	randevu_talebi	standart	egitim	D5T-119
+97	D5K-614-2	İki parça yerine toptan ödeyeyim.	odeme	standart	egitim	D5T-614
+98	D5K-720-3	Benimki yine boşa gitti.	diger	standart	egitim	D5T-720
+99	D5K-512-1	Seviye gruplarınız ayrı mı?	program_bilgi	standart	egitim	D5T-512
+100	D5K-615-4	hesp no atar misnz	odeme	zor	egitim	D5T-615
+101	D5K-104-4	sabh 7 30 a yazdrn	randevu_talebi	zor	egitim	D5T-104
+102	D5K-509-2	Stüdyo kontenjanı hemen doluyor mu?	program_bilgi	standart	egitim	D5T-509
+103	D5K-613-4	kart ekstrmde ayni tutr 2 kez var	odeme	zor	egitim	D5T-613
+104	D5K-605-4	kayt ucretni nakt verebilr miyim	odeme	zor	egitim	D5T-605
+105	D5K-314-2	Doktor spor yasakladı, süreyi saklayalım.	uyelik_sorgu	standart	dogrulama	D5T-314
