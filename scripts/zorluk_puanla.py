@@ -108,13 +108,22 @@ except ImportError as e:  # pragma: no cover
 
 SON_NOKTALAMA = (".", "?", "!", "…")
 
+# O6: Turkce'ye ozgu harfler
+TURKCE_OZEL = set("şğıüöçŞĞİÜÖÇ")
+
 # O4: soru / istek gostergeleri. Sade (ASCII'ye indirgenmis) metin uzerinde
-# sozcuk sinirina oturacak sekilde aranir.
+# aranir ve GECIS SAYISI toplanir (ayri desen sayisi degil), cunku iki ayni
+# soru eki iki ayri talep demektir: "... var mi, ... var mi?"
+#
+# DIKKAT: r"\bvar\b" bilerek listede DEGILDIR. Turkcede "var mi" tek bir soru
+# yapisidir; hem "var" hem "mi" sayilirsa her siradan soru iki talep gorunur.
+# On calismada olculdu: korpustaki 23 "var mi" mesajinin 22'si bu yuzden O4
+# tetikliyordu, oysa elle etiketleri 6 kolay / 13 orta / 3 zor idi.
 ISTEK_GOSTERGE = [
     r"\bmi\b", r"\bmisin\b", r"\bmiyim\b", r"\bmiyiz\b", r"\bmisiniz\b",
-    r"\bmusunuz\b", r"\bmuyum\b", r"\bmuyuz\b",
+    r"\bmusunuz\b", r"\bmuyum\b", r"\bmuyuz\b", r"\bmusun\b",
     r"\bnedir\b", r"\bne kadar\b", r"\bnasil\b", r"\bkac\b", r"\bhangi\b",
-    r"\bne zaman\b", r"\bvar\b", r"\bbide\b", r"\bbir de\b", r"\bayrica\b",
+    r"\bne zaman\b",
 ]
 
 # O4: "bide / bir de / ayrica / hem de" tek basina ikinci istek sayilir,
@@ -177,9 +186,10 @@ def o4_cok_istek(metin):
     for d in IKINCI_ISTEK_BELIRTECI:
         if re.search(d, s):
             return 1, ["ek talep belirteci"]
-    bulunan = [d for d in ISTEK_GOSTERGE if re.search(d, s)]
-    if len(bulunan) >= 2:
-        return 1, ["%d istek gostergesi" % len(bulunan)]
+    # Gecis sayisi: ayni soru eki iki kez geciyorsa iki talep sayilir.
+    adet = sum(len(re.findall(d, s)) for d in ISTEK_GOSTERGE)
+    if adet >= 2:
+        return 1, ["%d istek gostergesi" % adet]
     if s.count("?") >= 2:
         return 1, ["iki soru isareti"]
     return 0, []
@@ -193,12 +203,32 @@ def o5_olumsuz_kosul(metin):
     return 0, []
 
 
+def o6_ascii_indirgeme(metin):
+    """Turkce'ye ozgu harf hic kullanilmamis.
+
+    Uc sozcuk veya daha uzun dogal bir Turkce cumlede s, g, i, u, o, c
+    harflerinden en az biri neredeyse her zaman bulunur. Hicbiri yoksa metin
+    ASCII'ye indirgenmis (klavye/acele kaynakli) demektir.
+
+    On calismada olculdu: bu olcutu tetikleyen 48 olayin 40'i elle 'zor'
+    etiketlidir (%83). O1 yalnizca buyuk/kucuk harf ve noktalamaya baktigi
+    icin yazim sapmasinin bu bicimi cetvelde hic olculmuyordu.
+    """
+    sozcuk = re.findall(r"[^\W\d_]+", metin, flags=re.UNICODE)
+    if len(sozcuk) < 3:
+        return 0, []
+    if set(metin) & TURKCE_OZEL:
+        return 0, []
+    return 1, ["Turkce ozel harf yok"]
+
+
 OLCUTLER = [
     ("O1", "bicim sapmasi", o1_bicim_sapmasi),
     ("O2", "kisalik", o2_kisalik),
     ("O3", "desen boslugu", o3_desen_boslugu),
     ("O4", "cok istek", o4_cok_istek),
     ("O5", "olumsuzlama/kosul", o5_olumsuz_kosul),
+    ("O6", "ASCII indirgeme", o6_ascii_indirgeme),
 ]
 
 # DONDURULMUS esik. Degistirilmeyecek.

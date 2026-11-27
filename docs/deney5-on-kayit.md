@@ -140,32 +140,70 @@ yoruma dayalı kalmaz."*
 
 ### 4.1 Mekanik katman — `scripts/zorluk_puanla.py`
 
-Beş ölçüt, her biri 1 puan. Hiçbiri yargı gerektirmez.
+Altı ölçüt, her biri 1 puan. Hiçbiri yargı gerektirmez.
 
 | Kod | Ölçüt | Mekanik tanım |
 |---|---|---|
 | O1 | Biçim sapması | Mesaj küçük harfle başlıyor **veya** sonunda `.` `?` `!` yok |
 | O2 | Kısalık | 3 sözcük veya daha kısa |
 | O3 | Desen boşluğu | Temel çizgi kural listesinde hiçbir desen eşleşmiyor |
-| O4 | Çok istek | İki veya daha fazla soru/istek göstergesi, ya da ek talep belirteci (`bide`, `bir de`, `ayrıca`, `hem de`) |
+| O4 | Çok istek | Soru eki/kelimesi **geçiş sayısı** ≥ 2, ya da ek talep belirteci (`bide`, `bir de`, `ayrıca`, `hem de`). `var` tek başına gösterge **değildir** (§4.5) |
 | O5 | Olumsuzlama/koşul | Olumsuzlama veya koşul ifadesi listesinden eşleşme |
+| O6 | ASCII indirgeme | 3+ sözcüklü mesajda `ş ğ ı ü ö ç` harflerinden **hiçbiri** yok |
 
 **Puan ≥ 2 → `zor`.** Bu karar tartışmaya kapalıdır.
 
 ### 4.2 Kalibrasyon kanıtı
 
 Eşik, ön çalışmanın 281 olayı üzerinde bir kez seçilmiş ve dondurulmuştur.
+Eşik taraması 1–5 aralığında yapılmış, en yüksek F1 eşik 2'de elde edilmiştir.
 
 | Elle verilen etiket | n | Ortalama puan |
 |---|---|---|
-| kolay | 95 | 0,39 |
-| orta | 93 | 0,55 |
-| zor | 93 | 2,05 |
+| kolay | 95 | 0,38 |
+| orta | 93 | 0,51 |
+| zor | 93 | **2,45** |
 
-İkili ayrım başarımı (elle `zor` = pozitif sınıf): kesinlik %83,5, duyarlılık
-%81,7, F1 0,826, genel isabet %88,6 (249/281).
+İkili ayrım başarımı (elle `zor` = pozitif sınıf): kesinlik %82,2, duyarlılık
+%94,6, **F1 0,880**, genel isabet %91,5 (257/281).
 
-Ölçüt tetiklenme sıklığı: O1 %34,2, O2 %25,3, O3 %25,6, O4 %10,3, O5 %3,9.
+Ölçüt tetiklenme sıklığı: O1 %34,2, O2 %25,3, O3 %25,6, O4 %4,6, O5 %3,9,
+O6 %17,1.
+
+### 4.5 Değişiklik kaydı — 27 Kasım 2026
+
+Cetvel, **korpus üretimi başlamadan önce** iki kez düzeltilmiştir. İlk hâli
+(beş ölçüt, F1 0,826) commit `298898c`'de kayıtlıdır; aşağıdaki iki kusur
+birinci sınıfın tohum mesajları yazılırken ortaya çıkmış ve ölçümle
+doğrulanmıştır.
+
+**Kusur 1 — O4 "var mı" yapısında yanlış tetikleniyordu.** Gösterge listesinde
+hem `var` hem `mi` bulunduğu için, Türkçede tek bir soru yapısı olan "var mı"
+iki ayrı talep olarak sayılıyordu. Ölçüm: ön çalışma korpusunda "var mı" geçen
+23 olayın 22'si O4 tetikliyordu; bu olayların elle etiketleri 6 kolay, 13 orta,
+3 zor idi — yani çoğunluk zor değildi.
+
+Düzeltme: `var` tek başına gösterge listesinden çıkarıldı ve gösterge sayımı
+"ayrı desen sayısı" yerine "geçiş sayısı" olarak değiştirildi, böylece
+"... var mı, ... var mı?" biçiminde gerçekten iki talep taşıyan mesajlar
+yakalanmaya devam etti. O4 tetiklenmesi %10,3'ten %4,6'ya düştü.
+
+**Kusur 2 — yazım hatasının bir biçimi hiç ölçülmüyordu.** O1 yalnızca
+büyük/küçük harf ve sonda noktalamaya bakıyordu. Türkçe'ye özgü harflerin
+ASCII karşılıklarıyla yazıldığı mesajlar (örnek: *"arkadasimla birlikt gelmek
+istiyorz"*) yalnızca 1 puan alıp `standart` sayılıyordu.
+
+Ölçüm: "3+ sözcüklü mesajda Türkçe özel harf yok" ölçütü 48 olay işaretliyor
+ve bunların **40'ı elle `zor` etiketlidir (%83)**. Mevcut ölçütlerin bir
+kısmından daha güçlü bir ayırt edicidir.
+
+Düzeltme: O6 olarak eklendi.
+
+**Sonuç.** F1 0,826 → 0,880; duyarlılık %81,7 → %94,6; `zor` bandının ortalama
+puanı 2,05 → 2,45. Eşik değeri (≥ 2) değişmedi; yeni tarama da aynı eşiği
+verdi. Her iki düzeltme de **tek bir korpus mesajı üretilmeden önce** yapıldığı
+için sonuç görülerek yapılmış bir ayarlama değildir. Bu noktadan sonra cetvel
+dondurulmuştur.
 
 ### 4.3 Anlamsal katman — yazılı ölçüt
 

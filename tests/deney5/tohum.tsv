@@ -1,24 +1,24 @@
 olay_id	sinif	hedef_zorluk	musteri_durumu	yazim_notu	metin
-D5T-101	randevu_talebi	kolay	Belirli bir gun ve saat icin yer istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-102	randevu_talebi	kolay	Deneme dersi icin gelmek istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-103	randevu_talebi	kolay	Hafta sonu icin yer soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-104	randevu_talebi	kolay	Sabah erken saatleri soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-105	randevu_talebi	kolay	Belirli bir ders turu icin yer istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-106	randevu_talebi	kolay	Yeni uye olmus, ilk seansini ayarliyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-107	randevu_talebi	kolay	Belirli bir ekipman icin yer soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
-D5T-108	randevu_talebi	orta	Ilk kez gelecek, hangi gun uygun bilmiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-109	randevu_talebi	orta	Is cikis saatine gore uygun zaman ariyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-110	randevu_talebi	orta	Sakatlik sonrasi tekrar basliyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-111	randevu_talebi	orta	Doktor tavsiyesiyle degerlendirme istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-112	randevu_talebi	orta	Saatleri isletmenin belirlemesini istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-113	randevu_talebi	orta	Haftalik duzenli gun sabitlemek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-114	randevu_talebi	orta	Izin gunu oldugu icin o gunu kullanmak istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	
-D5T-115	randevu_talebi	zor	Bugun son dakika yer olup olmadigini soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	
-D5T-116	randevu_talebi	zor	Arkadasiyla birlikte gelmek istiyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	
-D5T-117	randevu_talebi	zor	Egitmenle birebir calismak istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	
-D5T-118	randevu_talebi	zor	Program bilgisi alip ayni mesajda yer de istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	
-D5T-119	randevu_talebi	zor	Aksam gec saatleri soruyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	
-D5T-120	randevu_talebi	zor	Cift olarak gelmek istiyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	
+D5T-101	randevu_talebi	kolay	Belirli bir gun ve saat icin yer istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Yarına saat 18:00 için randevu oluşturmak istiyorum.
+D5T-102	randevu_talebi	kolay	Deneme dersi icin gelmek istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Pazartesi deneme dersi için yer var mı?
+D5T-103	randevu_talebi	kolay	Hafta sonu icin yer soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Cumartesi günü antrenman için uygun seansınız var mı?
+D5T-104	randevu_talebi	kolay	Sabah erken saatleri soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Sabah 07:30 seansı için randevu alabilir miyim?
+D5T-105	randevu_talebi	kolay	Belirli bir ders turu icin yer istiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Akşamki spinning dersi için yer ayırtmak istiyorum.
+D5T-106	randevu_talebi	kolay	Yeni uye olmus, ilk seansini ayarliyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Yeni kayıt oldum, ilk ölçüm ve antrenman randevumu oluşturabilir miyiz?
+D5T-107	randevu_talebi	kolay	Belirli bir ekipman icin yer soruyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	Reformer cihazı için yarın öğleden sonra yer var mı?
+D5T-108	randevu_talebi	orta	Ilk kez gelecek, hangi gun uygun bilmiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Salona ilk defa geleceğim ama hocaların hangi günler daha müsait olduğunu bilmiyorum.
+D5T-109	randevu_talebi	orta	Is cikis saatine gore uygun zaman ariyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Mesaim altı buçukta bitiyor ve salona yetişmem yediyi buluyor.
+D5T-110	randevu_talebi	orta	Sakatlik sonrasi tekrar basliyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Bel fıtığı tedavim yeni bitti, fizyoterapist destekli bir hocayla hafif tempoda spora dönmek istiyorum.
+D5T-111	randevu_talebi	orta	Doktor tavsiyesiyle degerlendirme istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi.
+D5T-112	randevu_talebi	orta	Saatleri isletmenin belirlemesini istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Bu hafta izinliyim ve tüm gün boştayım, hocalarınızın programındaki boşluklara göre ilerleyebiliriz.
+D5T-113	randevu_talebi	orta	Haftalik duzenli gun sabitlemek istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Her hafta salı ve perşembe akşamları aynı eğitmenle düzenli çalışabilirsem düzenim oturacak.
+D5T-114	randevu_talebi	orta	Izin gunu oldugu icin o gunu kullanmak istiyor	Buyuk harfle basla, sonda noktalama koy. Durumu anlat, istegi dogrudan yazma - niyet cikarim gerektirsin.	Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum.
+D5T-115	randevu_talebi	zor	Bugun son dakika yer olup olmadigini soruyor	kucuk harfle basla + noktalama koyma + EN FAZLA 3 SOZCUK	bugün boşluk varmı
+D5T-116	randevu_talebi	zor	Arkadasiyla birlikte gelmek istiyor	kucuk harfle basla + noktalama koyma + yazim hatasi yap (i->i, s->s, g->g) ve harf dusur	arkadasimla birlikt gelmek istiyorz
+D5T-117	randevu_talebi	zor	Egitmenle birebir calismak istiyor	kucuk harfle basla + noktalama koyma + sinifin anahtar kelimesini HIC kullanma	burak hocayla birebir antrenman yapmak istiyorum
+D5T-118	randevu_talebi	zor	Program bilgisi alip ayni mesajda yer de istiyor	kucuk harfle basla + noktalama koyma + 'bide' veya 'bir de' ile ikinci bir talep ekle	grup ders saatlerini ogrenebilir miyim bide yarin aksama yer ayirtalim
+D5T-119	randevu_talebi	zor	Aksam gec saatleri soruyor	kucuk harfle basla + noktalama koyma + olumsuzlama kullan ('istemiyorum', 'yerine', 'olmazsa')	gunduz seansi istemiyorum aksam sekizden sonra yer varmi
+D5T-120	randevu_talebi	zor	Cift olarak gelmek istiyor	kucuk harfle basla + noktalama koyma + 'benimki', 'o gun', 'aynisi' gibi baglam gerektiren ifade kullan	esimle beraber gelecegiz o gun benimkinin aynisi seans acabilir misiniz?
 D5T-201	randevu_iptal	kolay	Bugunku seansini iptal ediyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
 D5T-202	randevu_iptal	kolay	Hastalandigi icin gelemiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
 D5T-203	randevu_iptal	kolay	Sehir disina cikiyor	Buyuk harfle basla, sonda . veya ? koy, en az 4 sozcuk. Niyet dogrudan okunsun.	
