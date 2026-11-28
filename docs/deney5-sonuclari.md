@@ -282,15 +282,15 @@ işletme kararıdır ve tez metninde böyle sunulacaktır.
 | Ölçüt | Değer |
 |---|---|
 | Mesaj | 700 |
-| Sınıflandırma çağrısı | 706 (6 yeniden deneme) |
-| Girdi jetonu | 390.141 (mesaj başına 552,6) |
-| Çıktı jetonu | 134.797 (mesaj başına 190,9) |
+| Sınıflandırma çağrısı | 706 (6 yeniden deneme) — **çıkarım**, parti token sayılarından; kayıttan sayılmadı |
+| Girdi jetonu | 390.141 (mesaj başına 557,3) |
+| Çıktı jetonu | 134.797 (mesaj başına 192,6) |
 | **Toplam maliyet** | **0,106437 USD** |
-| **Mesaj başına maliyet** | **0,000151 USD** |
+| **Mesaj başına maliyet** | **0,000152 USD** |
 | Toplam süre | 54,5 sn |
-| İşleme hızı | 77,2 ms/mesaj (koşut) |
+| İşleme hızı | 77,9 ms/mesaj (koşut) |
 
-**77,2 ms/mesaj** toplu işleme verimidir — n8n partileri koşut işlediği için
+**77,9 ms/mesaj** toplu işleme verimidir — n8n partileri koşut işlediği için
 duvar saati süresi mesaj sayısına bölünerek elde edilir. **Bu, kullanıcının
 beklediği süre değildir.**
 
@@ -315,18 +315,24 @@ tezde böyle belirtilecektir.
 **Hariç tutulan parti.** `olcum-partileri.csv` dosyasında 27 Kasım 15:45:47'de,
 ölçüm penceresinin bitişinden altı dakika sonra başlayan on altıncı bir parti
 vardır (27.584 girdi jetonu, 0,007473 USD — diğerleriyle aynı büyüklükte).
-Özete dâhil edilmemiştir, çünkü 700 mesaj o saatte zaten sınıflanmıştı. **Ne
-işlediği belirlenememiştir.** Yukarıdaki maliyet ve süre değerleri pencere
+Özete dâhil edilmemiştir, çünkü 700 mesaj o saatte zaten sınıflanmıştı. Araştırmacı tarafından elle başlatılmış bir ek çalıştırmadır (araştırmacı beyanı, 29 Kasım 2026). Hangi mesajları işlediği parti düzeyi kayıttan belirlenemez. Toplu sorgu yalnızca niyeti boş ve deneme sayısı 3'e ulaşmamış mesajları seçtiğinden (tez s. 65), bu koşullar geçerliyse sınıflanmış Deney 5 mesajlarını yeniden işlemiş olamaz; Deney 5 tahminleri bu partiden etkilenmez. Yukarıdaki maliyet ve süre değerleri pencere
 içindeki 15 partiyi kapsar; bu parti sayılırsa toplam maliyet 0,113910 USD
 olur.
 
-**Hata sayıları tam mutabık değildir.** Altı parti `kismi` durumuyla
-kapanmış ve toplam yedi mesaj hatası bildirilmiştir; sınıflandırma çağrısı
-sayısı ile mesaj sayısı arasındaki fark ise altı yeniden denemeye karşılık
-gelir ve nihai veride kalıcı bir teknik hata vardır (§2). Yedi bildirilen
-hata, altı yeniden deneme ve bir kalıcı hata arasındaki ilişki parti düzeyi
-ölçümden kurulamaz. Rakamlar olduğu gibi verilmiş, uydurma bir mutabakat
-kurulmamıştır.
+**Çağrı ve hata sayıları — tutarlı, ama çıkarıma dayalı (28 Kasım 2026'da
+düzeltildi).** Bu paragrafın önceki hâli sayıların "mutabık olmadığını"
+söylüyordu; bu yanlıştı. Altı parti `kismi` durumuyla kapanmış ve toplam yedi
+mesaj hatası bildirilmiştir. Sayılar şu açıklamayla tutarlıdır: 706 çağrı =
+700 ilk deneme + 6 yeniden deneme; 7 başarısız çağrı = `D5K-413-4`'ün üç
+başarısız denemesi + dört mesajın birer başarısız ilk denemesi (bu dört mesaj
+yeniden denemede sınıflanmıştır); başarılı çağrı 706 − 7 = 699 = sınıflanan
+mesaj sayısı. **Ancak 706 kayıttan sayılmamış, parti token sayılarından
+çıkarılmıştır** (14 tam parti × 50 + bir küçük parti; küçük partinin 6 çağrısı
+girdi token sayısından). Açıklama, mesaj tablosunda D5 olayları için
+`public.messages` tablosunda `sum(siniflama_denemesi) = 706` (alanın her denemede bir arttığı varsayımıyla) ve birden fazla denenen mesaj sayısının 5
+çıkmasıyla doğrulanır; bu sorgu henüz çalıştırılmamıştır. Mesaj başına
+maliyet bu yüzden çağrı sayısına değil **mesaj sayısına (700)** bölünerek
+verilir ve yeniden denemelerin maliyetini içerir.
 
 ---
 

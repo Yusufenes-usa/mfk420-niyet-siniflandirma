@@ -1,20 +1,41 @@
 {
  "kaynak": "tests/deney5/olcum-partileri.csv",
- "pencere": "2026-11-27 15:35:58 - 15:39:36 UTC",
+ "uretici": "scripts/deney5_olcum_ozet.py",
+ "pencere_utc": "2026-11-27 15:35:58 - 2026-11-27 15:39:36",
  "parti_sayisi": 15,
- "siniflandirma_sayisi": 706,
  "mesaj_sayisi": 700,
- "yeniden_deneme": 6,
  "girdi_token": 390141,
  "cikti_token": 134797,
  "toplam_maliyet_usd": 0.106437,
  "toplam_sure_sn": 54.5,
- "mesaj_basina_girdi_token": 552.6,
- "mesaj_basina_cikti_token": 190.9,
- "mesaj_basina_usd": 0.000151,
- "mesaj_basina_ms_isleme_hizi": 77.2,
- "tek_mesaj_gecikmesi_ms_ortalama": 1097.0,
- "tek_mesaj_girdi_token_ortalama": 549.6,
+ "mesaj_basina_maliyet_usd": 0.000152,
+ "mesaj_basina_girdi_token": 557.3,
+ "mesaj_basina_cikti_token": 192.6,
+ "mesaj_basina_isleme_hizi_ms": 77.9,
  "kismi_parti": 6,
- "bildirilen_mesaj_hatasi": 7
+ "bildirilen_mesaj_hatasi": 7,
+ "cikarim": {
+  "siniflandirma_cagrisi": 706,
+  "yeniden_deneme": 6,
+  "yontem": "14 tam parti x 50 + kucuk parti(lar) [6]; kucuk parti cagri sayisi = girdi token / tam partilerin cagri basina ortalama girdi tokeni (552.6)",
+  "durum": "KAYITTAN SAYILMADI, TOKENLARDAN CIKARILDI. Dogrulama: messages tablosunda D5 olaylari icin sum(siniflama_denemesi)"
+ },
+ "pencere_disi_ayni_gun": [
+  {
+   "baslangic": "2026-11-27 15:45:47",
+   "girdi_token": 27584,
+   "maliyet_usd": 0.007473,
+   "not": "Ozete dahil edilmedi; ne isledigi belirlenemedi"
+  }
+ ],
+ "deney5_disi_tek_mesaj_kosulari": {
+  "not": "Deney 5'e AIT DEGIL. 19-21 Kasim 2026, normal sohbet yolu, tek mesajlik kosular. Deney 5 tek mesaj gecikmesini olcmedi.",
+  "kosu": 9,
+  "tarih": "2026-11-19 - 2026-11-21",
+  "sure_ms_ortalama": 1097.0,
+  "sure_ms_aralik": [
+   836,
+   1513
+  ]
+ }
 }
