@@ -339,6 +339,25 @@ kurulmamıştır.
 | 3 | Çapraz doğrulama `StratifiedKFold` → `StratifiedGroupKFold` | Veri görülmeden önce | Aynı gerekçe |
 | 4 | Mühürlü test 105 değil **104** olay | Yürütme sonrası | 1 teknik hata test bölmesine düştü (§2) |
 | 5 | `zorluk_temel_cizgi` kırılımı sonradan hesaplandı | Yürütme sonrası | H4'ün temel çizgi ayağı ön kayıtta ayrı bir çıktı olarak tanımlanmamıştı; kural tabanlı sınıflayıcı belirlenimci olduğu için korpustan yeniden üretildi |
+| 6 | **Ön kayıt §5.2'de adı geçen `tests/deney5/ham-700.tsv` saklanmadı** | Üretim sırasında | §6.1'e bakınız |
+
+### 6.1 Ham korpus dosyası niçin yok
+
+Ön kayıt iki aşamalı bir boru hattı tanımlar: ham üretim (§5.2, çıktı
+`ham-700.tsv`) → yakın-tekrar temizliği (§5.3, eşik 0,85, yalnızca sınıf içi)
+→ nihai korpus. **Ham dosya ayrı bir dosya olarak kaydedilmemiştir**; yalnızca
+`korpus-700.tsv` vardır.
+
+**Kanıt, iki dosyanın aynı olduğunu gösterir.** `deney5_korpus_denetle.py`'nin
+3. denetimi, nihai korpusta sınıf içi yakın-tekrar ölçütünü aynı eşikle
+(karakter 3-gram kosinüs ≥ 0,85) ölçer ve **sıfır çift** bulur. Korpus
+140 × 5 = **tam 700** olaydır, yani temizlik aşamasında hiçbir öğe
+çıkarılmamış ve yerine yenisi üretilmemiştir. Dolayısıyla ham korpus ile
+nihai korpus **aynı 700 olaydır.**
+
+Yine de ön kayıtta adı geçen bir çıktı üretilmediği için bu bir sapma olarak
+kaydedilmiştir. Yeniden koşulduğunda temizlik aşamasının ne yaptığı, ham
+dosya olmadan **doğrudan** denetlenemez; yalnızca sonuçtan çıkarsanabilir.
 
 ### 9.1 Sapma değil, ön kaydın kusuru
 

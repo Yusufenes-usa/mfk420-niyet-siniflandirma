@@ -114,9 +114,9 @@ Ayrıntılı karşılaştırma için `hafta-07-notlari.md` §7.
 |---|---|
 | olay sayısı | 200 |
 | teknik başarı | %100,0 |
-| doğruluk | **%97,5** (195 / 200) |
+| doğruluk (ön çalışma) | **%97,5** (195 / 200) — ⚠ **manşet değil.** Aynı dondurulmuş istem, 700 olaylık Deney 5 korpusunda **%86,4**. `sayi-defteri.md` §0 |
 | ortalama güven | 0,841 |
-| makro F1 | %97,5 |
+| makro F1 (ön çalışma) | %97,5 — ⚠ **manşet değil.** Deney 5'te Macro F1 **0,861** |
 
 ## 7. Yeniden üretme
 
