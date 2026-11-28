@@ -1,0 +1,255 @@
+{
+ "uretici": "scripts/deney5_zorluk_uyum_bc.py",
+ "not": "Yanitlar geldikten sonra yazildi. On kayitli A-Z1 karsilastirmasi kosulamadi (arastirmaci 455 formu yok). B-C uyumu on kayitli fonksiyonlarla hesaplandi. §6.3 esigi bu cift icin baglayici degil.",
+ "n": 60,
+ "cohen_bc": {
+  "kappa": 0.32142857142857145,
+  "ga": [
+   0.08576845785387886,
+   0.548611111111111
+  ],
+  "ham": 0.6833333333333333,
+  "uyusan": 41,
+  "beklenen": 0.5333333333333333,
+  "bant": "orta altı"
+ },
+ "kafes": {
+  "kolay|kolay": 30,
+  "orta|kolay": 15,
+  "kolay|orta": 4,
+  "orta|orta": 11
+ },
+ "marjinal": {
+  "B": {
+   "kolay": 34,
+   "orta": 26
+  },
+  "C": {
+   "kolay": 45,
+   "orta": 15
+  }
+ },
+ "esik_060": {
+  "nokta_ustunde": false,
+  "baglayici": false
+ },
+ "uyusmayan": [
+  {
+   "olay_id": "D5K-419-1",
+   "sinif": "fiyat_sorgu",
+   "metin": "Eğitmenle çalışırsam ek ücret çıkar mı?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-309-1",
+   "sinif": "uyelik_sorgu",
+   "metin": "Bir ay gidiyorum, süremi koruyabilir miyim?",
+   "B": "kolay",
+   "C": "orta"
+  },
+  {
+   "olay_id": "D5K-116-2",
+   "sinif": "randevu_talebi",
+   "metin": "Misafirim için yer alalım.",
+   "B": "kolay",
+   "C": "orta"
+  },
+  {
+   "olay_id": "D5K-215-3",
+   "sinif": "randevu_iptal",
+   "metin": "Bugün gelemiyorum, kaydı kaldırın.",
+   "B": "kolay",
+   "C": "orta"
+  },
+  {
+   "olay_id": "D5K-201-2",
+   "sinif": "randevu_iptal",
+   "metin": "Ödediğim seansı iptal edelim.",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-517-2",
+   "sinif": "program_bilgi",
+   "metin": "Hocaların uzmanlık alanları neler?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-414-3",
+   "sinif": "fiyat_sorgu",
+   "metin": "Bu ay promosyon var mı?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-305-3",
+   "sinif": "uyelik_sorgu",
+   "metin": "Öğrenci paketi bulunuyor mu?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-419-3",
+   "sinif": "fiyat_sorgu",
+   "metin": "Eğitmenle ek ücret çıkıyor mu?",
+   "B": "kolay",
+   "C": "orta"
+  },
+  {
+   "olay_id": "D5K-602-2",
+   "sinif": "odeme",
+   "metin": "Yıllıkta bölme imkanı var mı?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-204-1",
+   "sinif": "randevu_iptal",
+   "metin": "Bu haftanın tamamını iptal edelim.",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-714-3",
+   "sinif": "diger",
+   "metin": "Oyun köşesi bulunuyor mu?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-307-1",
+   "sinif": "uyelik_sorgu",
+   "metin": "On iki derslik paket kaç ay geçerli?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-514-3",
+   "sinif": "program_bilgi",
+   "metin": "Sıra beklemeden hangi saatler uygun?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-204-3",
+   "sinif": "randevu_iptal",
+   "metin": "Tüm haftayı iptal edelim.",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-520-1",
+   "sinif": "program_bilgi",
+   "metin": "Fonksiyonel antrenman hangi saatlerde?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-305-1",
+   "sinif": "uyelik_sorgu",
+   "metin": "Öğrencilere özel paket var mı?",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-309-2",
+   "sinif": "uyelik_sorgu",
+   "metin": "Bu haftayı şimdilik dondurun.",
+   "B": "orta",
+   "C": "kolay"
+  },
+  {
+   "olay_id": "D5K-517-3",
+   "sinif": "program_bilgi",
+   "metin": "Eğitmen kadronuz kimlerden?",
+   "B": "orta",
+   "C": "kolay"
+  }
+ ],
+ "sinif_bazli_uyusmazlik": {
+  "diger": [
+   1,
+   7
+  ],
+  "fiyat_sorgu": [
+   3,
+   10
+  ],
+  "odeme": [
+   1,
+   10
+  ],
+  "program_bilgi": [
+   4,
+   7
+  ],
+  "randevu_iptal": [
+   4,
+   7
+  ],
+  "randevu_talebi": [
+   1,
+   9
+  ],
+  "uyelik_sorgu": [
+   5,
+   10
+  ]
+ },
+ "yanit_suresi": {
+  "B": {
+   "medyan_ms": 2454.0,
+   "min_ms": 364,
+   "max_ms": 15101,
+   "toplam_sn": 222,
+   "alti_1sn": 2,
+   "alti_1sn_olaylar": [
+    "D5K-215-2",
+    "D5K-116-3"
+   ]
+  },
+  "C": {
+   "medyan_ms": 3024.5,
+   "min_ms": 157,
+   "max_ms": 35093,
+   "toplam_sn": 296,
+   "alti_1sn": 3,
+   "alti_1sn_olaylar": [
+    "D5K-607-1",
+    "D5T-514",
+    "D5K-515-3"
+   ]
+  }
+ },
+ "duyarlilik_1sn": {
+  "cikarilan": [
+   "D5K-116-3",
+   "D5K-215-2",
+   "D5K-515-3",
+   "D5K-607-1",
+   "D5T-514"
+  ],
+  "n": 55,
+  "kappa": 0.2768166089965398,
+  "ham": 0.6545454545454545,
+  "betimsel": true
+ },
+ "ustbilgi": {
+  "B": {
+   "etiketleyici": "B",
+   "surum": "1",
+   "baslangic": "2026-11-28T19:19:23.638Z",
+   "bitis": "2026-11-28T19:23:05.376Z",
+   "toplam_saniye": "222"
+  },
+  "C": {
+   "etiketleyici": "C",
+   "surum": "1",
+   "baslangic": "2026-11-28T20:43:01.451Z",
+   "bitis": "2026-11-28T20:47:57.916Z",
+   "toplam_saniye": "296"
+  }
+ }
+}

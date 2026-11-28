@@ -103,9 +103,24 @@ gerçekten bitişiktir — bu, sınıf şemasının kusurudur, modelin değil.
 sınıfının kesinliğinin 0,704'e düşmesinin (41 yanlış pozitif) başlıca sebebi
 budur.
 
-**Üretim açısından sonucu sınırlıdır:** her iki hata da olayı personele
-götürür, yanlış bir otomatik işleme yol açmaz. Yine de kullanıcıya gecikmiş
-yanıt demektir.
+**Üretim açısından sonucu — 29 Kas 2026'da düzeltildi.** Bu paragrafın
+önceki hâli *"her iki hata da olayı personele götürür, yanlış bir otomatik
+işleme yol açmaz"* diyordu. **Yanlıştı:** güveni 0,70 eşiğini geçen yanlış
+sınıflama otomatik işlenir. `model-tahminler.tsv`'den sayım:
+
+| 44 `uyelik_sorgu` hatası | Eşiğin altında → personele | Eşiğin üstünde → otomatik |
+|---|---|---|
+| → `diger` (26) | 24 | **2** — model yanıtı üretilir |
+| → `fiyat_sorgu` (15) | 8 | **7** — fiyat şablonuyla yanıtlanır |
+| → `program_bilgi` (2) | 2 | 0 |
+| → `randevu_iptal` (1) | 1 | 0 |
+| **Toplam** | **35** | **9** |
+
+Hataların 35'i personele düşer (gecikmiş ama doğru yanıt); **9'u müşteriye
+yanlış türde otomatik yanıt olarak döner.** Bu 9 hata, 0,70 eşiğindeki toplam
+31 kaçak hatanın **en büyük sınıf payıdır** (sonra `randevu_talebi` 8,
+`randevu_iptal` ve `odeme` 4'er). Yani `uyelik_sorgu` zayıflığı yalnızca bir
+iş yükü sorunu değil, sınırlı da olsa yanlış yanıt sorunudur.
 
 ### 4.2 İkinci karışma: `randevu_talebi` → `program_bilgi` (14 olay)
 
@@ -139,6 +154,39 @@ eğitilmediği için aynı öğelerde doğrudan değerlendirildi.
 
 Dil modelinin aralığının alt sınırı (0,835) en iyi klasik yöntemin üst
 sınırının (0,621) 0,21 üstündedir. **H1 doğrulandı** (Şekil 9).
+
+**Yöntem sayısı.** Ön kayıt §7.2 yedi yöntem tanımlar: kural tabanlı temel
+çizgi, **beş klasik makine öğrenmesi yöntemi** (sözcük 1–2 gram ×
+MultinomialNB / LinearSVC / LogisticRegression; karakter 2–5 gram ×
+LinearSVC / LogisticRegression) ve dil modeli. Karakter n-gram ile Naive Bayes
+birleşimi tasarımda yoktur. *(29 Kas 2026 düzeltmesi: önceki belgelerde
+"altı klasik yöntem" yazıyordu; yanlıştı.)* Ön kayıtta **isteğe bağlı** olarak
+listelenen sekizinci yöntem, BERTurk ince ayarı, **yapılmamıştır**; isteğe
+bağlı olduğu için sapma değildir, ama yapılmadığı yazılmalıdır.
+
+### 5.0 Keşifsel ek analiz — ASCII katlama (ön kayıt dışı)
+
+`scripts/deney5_ml.py --kesifsel` ile, klasik yöntemlere girdi verilmeden önce
+Türkçe özel harfler ASCII karşılıklarına katlanmıştır (ş→s, ğ→g, ı→i ...).
+**Ön kayıtta yoktur; sonuç hesabında ve hipotez kararlarında kullanılmaz.**
+Koşulduğu için raporlanır. *(29 Kas 2026: bu analiz JSON'a kaydedilmiş ama bu
+belgede raporlanmamıştı; eksiklik giderildi.)*
+
+| Yöntem | Doğruluk (ön kayıtlı) | Doğruluk (katlamalı) | Fark (puan) | Macro F1 (ön kayıtlı) | Macro F1 (katlamalı) |
+|---|---|---|---|---|---|
+| Kural tabanlı temel çizgi | %51,3 | %51,3 | +0,0 | 0,546 | 0,546 |
+| TF-IDF (sözcük) + NB | %44,5 | %47,2 | +2,7 | 0,436 | 0,465 |
+| TF-IDF (sözcük) + LinearSVC | %47,9 | %48,6 | +0,7 | 0,473 | 0,479 |
+| TF-IDF (sözcük) + LogReg | %45,0 | %47,2 | +2,2 | 0,446 | 0,465 |
+| TF-IDF (karakter) + LinearSVC | %58,7 | %59,2 | +0,5 | 0,584 | 0,589 |
+| TF-IDF (karakter) + LogReg | %57,0 | %57,1 | +0,2 | 0,569 | 0,568 |
+
+Katlama klasik yöntemlere en fazla 2,7 puan doğruluk kazandırmıştır; en iyi
+klasik Macro F1 0,589 olur. Kural tabanlı temel çizgi değişmez (desenleri zaten
+ASCII'ye duyarsızdır). **Hiçbir sonuç değişmez:** dil modeliyle aradaki fark
+yerinde durur. Katlama yalnızca Türkçe harf farkını giderir; harf düşmesini
+ve yazım hatasını gidermez. Dolayısıyla bu sonuç yalnızca şunu söyler: Türkçe
+harf farkı, klasik yöntemlerin düşük başarımını küçük bir ölçüde açıklar.
 
 ### 5.1 Karakter n-gramları sözcük n-gramlarını neden geçiyor
 
@@ -228,6 +276,14 @@ anlamlı bir yükseliş iddiası kurulmuyor).
    kullanmaz. Sonuç şudur: mekanik zorluk (yazım bozukluğu, kısalık,
    olumsuzluk) dil modeli için bir engel değildir. Modelin hatası yazımdan
    değil, §4.1'de görüldüğü gibi **sınıf şemasının bitişikliğinden** gelir.
+
+**Sağlamlık — O6'ya bağımlılık (29 Kas 2026, betimsel).** O6 bir vekil
+göstergedir: mesajda hiç `ş ğ ı ü ö ç` olmamasını ölçer ve doğru yazılmış
+ama özel harf gerektirmeyen mesajlarda da tetiklenir (*"Randevu almak
+istiyorum."*). 245 `zor` öğenin 50'si O6 olmasa `standart` kalırdı. Bu 50
+öğe çıkarıldığında model `zor` bantta yine **%87,7** (171/195), temel çizgi
+%32,3 (63/195) doğruluk verir. Modelin zor bantta düşmemesi O6'nın yanlış
+pozitiflerinden kaynaklanmıyor.
 
 Bu, tez için işe yarar bir bulgudur: doğruluğu artırmanın yolu daha iyi yazım
 düzeltme değil, daha iyi sınıf tanımlarıdır.
@@ -345,25 +401,8 @@ verilir ve yeniden denemelerin maliyetini içerir.
 | 3 | Çapraz doğrulama `StratifiedKFold` → `StratifiedGroupKFold` | Veri görülmeden önce | Aynı gerekçe |
 | 4 | Mühürlü test 105 değil **104** olay | Yürütme sonrası | 1 teknik hata test bölmesine düştü (§2) |
 | 5 | `zorluk_temel_cizgi` kırılımı sonradan hesaplandı | Yürütme sonrası | H4'ün temel çizgi ayağı ön kayıtta ayrı bir çıktı olarak tanımlanmamıştı; kural tabanlı sınıflayıcı belirlenimci olduğu için korpustan yeniden üretildi |
-| 6 | **Ön kayıt §5.2'de adı geçen `tests/deney5/ham-700.tsv` saklanmadı** | Üretim sırasında | §6.1'e bakınız |
-
-### 6.1 Ham korpus dosyası niçin yok
-
-Ön kayıt iki aşamalı bir boru hattı tanımlar: ham üretim (§5.2, çıktı
-`ham-700.tsv`) → yakın-tekrar temizliği (§5.3, eşik 0,85, yalnızca sınıf içi)
-→ nihai korpus. **Ham dosya ayrı bir dosya olarak kaydedilmemiştir**; yalnızca
-`korpus-700.tsv` vardır.
-
-**Kanıt, iki dosyanın aynı olduğunu gösterir.** `deney5_korpus_denetle.py`'nin
-3. denetimi, nihai korpusta sınıf içi yakın-tekrar ölçütünü aynı eşikle
-(karakter 3-gram kosinüs ≥ 0,85) ölçer ve **sıfır çift** bulur. Korpus
-140 × 5 = **tam 700** olaydır, yani temizlik aşamasında hiçbir öğe
-çıkarılmamış ve yerine yenisi üretilmemiştir. Dolayısıyla ham korpus ile
-nihai korpus **aynı 700 olaydır.**
-
-Yine de ön kayıtta adı geçen bir çıktı üretilmediği için bu bir sapma olarak
-kaydedilmiştir. Yeniden koşulduğunda temizlik aşamasının ne yaptığı, ham
-dosya olmadan **doğrudan** denetlenemez; yalnızca sonuçtan çıkarsanabilir.
+| 6 | **Ön kayıt §5.2'de adı geçen `tests/deney5/ham-700.tsv` saklanmadı** | Üretim sırasında | §9.3'e bakınız |
+| 7 | **Zorluk uyumu: bir yerine iki bağımsız değerlendirici (B, C); araştırmacının 455 olaylık formu doldurulmadı.** Ön kayıtlı A–Z1 karşılaştırması koşulamadı; yerine B–C uyumu hesaplandı | Doğrulama sırasında (28 Kas 2026) | §13'e bakınız. Hesap, ön kayıtlı fonksiyonlarla ama **yanıtlar geldikten sonra yazılmış** ayrı bir betikle yapıldı; ön kayıtlı betik değiştirilmedi |
 
 ### 9.1 Sapma değil, ön kaydın kusuru
 
@@ -381,6 +420,24 @@ Beşinin beşi de bu belgede kurulmamıştır:
 3. "Temel çizgi zor mesajlarda kötüdür" nedensel iddiası — betimsel verildi (§6.3).
 4. Korpusun gerçek trafiği temsil ettiği iması — başlıktaki uyarı kutusu.
 5. %97,5 ile %86,4'ün aynı sayı olduğu iması — ayrı raporlandı (§10).
+
+### 9.3 Ham korpus dosyası niçin yok
+
+Ön kayıt iki aşamalı bir boru hattı tanımlar: ham üretim (§5.2, çıktı
+`ham-700.tsv`) → yakın-tekrar temizliği (§5.3, eşik 0,85, yalnızca sınıf içi)
+→ nihai korpus. **Ham dosya ayrı bir dosya olarak kaydedilmemiştir**; yalnızca
+`korpus-700.tsv` vardır.
+
+**Kanıt, iki dosyanın aynı olduğunu gösterir.** `deney5_korpus_denetle.py`'nin
+3. denetimi, nihai korpusta sınıf içi yakın-tekrar ölçütünü aynı eşikle
+(karakter 3-gram kosinüs ≥ 0,85) ölçer ve **sıfır çift** bulur. Korpus
+140 × 5 = **tam 700** olaydır, yani temizlik aşamasında hiçbir öğe
+çıkarılmamış ve yerine yenisi üretilmemiştir. Dolayısıyla ham korpus ile
+nihai korpus **aynı 700 olaydır.**
+
+Yine de ön kayıtta adı geçen bir çıktı üretilmediği için bu bir sapma olarak
+kaydedilmiştir. Yeniden koşulduğunda temizlik aşamasının ne yaptığı, ham
+dosya olmadan **doğrudan** denetlenemez; yalnızca sonuçtan çıkarsanabilir.
 
 ---
 
@@ -416,27 +473,205 @@ Tezde %97,5 değeri, ölçeklendirme öncesi ön çalışma sonucu olarak ve bu
 4. **Mühürlü bölme tek kez açıldı** — doğru olan budur, ama 104 olayın güven
    aralığı ±6,7 puandır. Bu bölmeden ince ayrımlar okunamaz.
 5. **Ölçüm parti düzeyindedir** (§8.1).
-6. **Bağımsız doğrulama henüz tamamlanmadı** (§12). Bu belgedeki referans
+6. **Etiket doğrulaması henüz tamamlanmadı** (§12). Bu belgedeki referans
    etiketler korpusu üreten tarafın etiketleridir.
+7. **`kolay` / `orta` ayrımı güvenilir değildir** (§13): iki bağımsız
+   değerlendirici arasında κ = 0,321. Deney 5 yalnızca `zor` / `standart`
+   bantlarıyla raporlanır.
+8. **O6 vekil bir göstergedir** ve doğru yazılmış mesajlarda da tetiklenir;
+   `zor` bandının 50 öğesi ona bağlıdır. H4 bulgusu bundan etkilenmez (§6.3).
+
+### 11.1 Keşifsel analiz — insan yazımı ile model türetimi mesajlar (ön kayıt dışı)
+
+**Kaynak:** `scripts/deney5_kesifsel_kaynak.py` → `tests/deney5/kesifsel-kaynak.json`
+(29 Kas 2026). **Ön kayıtta yoktur; hiçbir hipotez kararında kullanılmaz.**
+
+Tez 6.4, döngüselliğin "üretken modelin yazmadığı mesajlardan oluşan" bir
+kümeyle ölçülebileceğini söyler. Bu korpusun 140 tohumu tez sahibi tarafından
+yazılmıştır; veri zaten vardır.
+
+| Bant | Tohum (insan yazımı) | Varyant (model türetimi) | Fark (varyant − tohum) | %95 GA |
+|---|---|---|---|---|
+| Tamamı | %85,0 (119 / 140) | %86,8 (485 / 559) | +1,8 puan | −3,4 – +7,4 |
+| `standart` | %82,6 (76 / 92) | %86,5 (314 / 363) | +3,9 puan | −3,4 – +11,5 |
+| `zor` | %89,6 (43 / 48) | %87,2 (171 / 196) | −2,3 puan | −10,1 – +6,6 |
+
+GA, **tohum grubu** düzeyinde bootstrap ile hesaplanmıştır (140 grup, 10 000
+tekrar, tohum 42) — bölmedeki birimle aynı.
+
+**Okuma:** güven aralığı sıfırı içerir; bu örneklemle insan yazımı mesajlar ile
+model türetimi mesajlar arasında doğruluk farkı **saptanamamıştır.** Aralığın
+üst sınırı +7,4 puan olduğundan, döngüselliğin varyant sonuçlarını bu kadar
+şişirmiş olması **dışlanamaz.**
+
+**Bu bir döngüsellik sınaması değildir:** varyantlar tohumlardan türetildiği
+için iki grup bağımsız değildir (aynı niyet, aynı içerik); grupların zorluk
+dağılımı da farklıdır. Kurulabilecek en güçlü cümle şudur: *ana korpusta,
+araştırmacının yazdığı mesajlardaki doğruluk model türetimi mesajlardakinden
+belirgin biçimde düşük değildir.* "Döngüsellik yoktur" ya da "giderilmiştir"
+denmez.
 
 ---
 
 ## 12. Bekleyen: bağımsız doğrulama
 
-Ön kayıt §6 iki doğrulama öngörüyor; ikisi de **henüz tamamlanmadı**:
+Ön kayıt §6 iki doğrulama öngörüyor. **Durum, 29 Kasım 2026:**
 
 | Ne | Kim | Form | Durum |
 |---|---|---|---|
-| Etiket uyumu (105 olay, 7 seçenek) | İki bağımsız etiketleyici (B, C) | `tests/deney5/dogrulama/etiketleme-formu.html` | Davet gönderilecek |
-| Zorluk uyumu (60 olay, kolay/orta) | Bir bağımsız değerlendirici (Z1) | `tests/deney5/dogrulama/zorluk-formu.html` | Davet gönderilecek |
-| Zorluk, araştırmacı (455 olay) | Araştırmacı | `tests/deney5/dogrulama/arastirmaci-zorluk-formu.html` | Doldurulacak |
+| Etiket uyumu (105 olay, 7 seçenek) | İki bağımsız etiketleyici (B, C) | `tests/deney5/dogrulama/etiketleme-formu.html` | ⏳ **Yanıt yok.** Korpusun etiket güvenilirliği hâlâ doğrulanmadı |
+| Zorluk uyumu (60 olay, kolay/orta) | Ön kayıtta bir değerlendirici (Z1); **fiilen iki (B, C)** | `tests/deney5/dogrulama/zorluk-formu.html` | ✔ **Tamamlandı, 28 Kas 2026** — §13 |
+| Zorluk, araştırmacı (455 olay) | Araştırmacı | `tests/deney5/dogrulama/arastirmaci-zorluk-formu.html` | Doldurulmadı. §13.6'ya göre **artık zorunlu değil** |
 
 Başarı ölçütü ön kayıt §6.3'te yazılıdır ve yanıtlar gelmeden önce
 sabitlenmiştir. Hesap betiği `scripts/deney5_kappa.py` yanıtlar gelmeden
 yazılmış ve commit'lenmiştir (`0d61881`) — yani eşik, sonuç görülerek
 ayarlanamaz.
 
-κ değerleri geldiğinde bu belgeye §13 olarak eklenecek, korpusun etiket
-güvenilirliği oradan okunacaktır. **O bölüm yazılana kadar bu belgedeki
+Zorluk uyumu §13'tedir. **Etiket uyumu henüz gelmediği için bu belgedeki
 doğruluk değerleri, referans etiketlerin doğru olduğu varsayımına
-dayanmaktadır.**
+dayanmaktadır.** Etiket κ'sı geldiğinde §14 olarak eklenecektir.
+
+---
+
+## 13. Zorluk uyumu — kolay / orta (28 Kasım 2026)
+
+**Kaynak:** `tests/deney5/dogrulama/zorluk-B.txt`, `zorluk-C.txt` (ham, birebir) ·
+**Hesap:** `scripts/deney5_zorluk_uyum_bc.py` → `zorluk-uyum-bc.json`
+
+### 13.1 Ne yapıldı
+
+60 olaylık zorluk örneklemi (hepsi mekanik `standart` bandında, 33 ayrı tohum,
+etiket örneğiyle ortak tohum yok) iki bağımsız değerlendiriciye verildi.
+Değerlendiriciler sınıfı görmedi; ölçüt *"niyeti anlamak için varsayım gerekti
+mi"* sorusuydu ve formda yazım hatasının, kısalığın bu kararı etkilemeyeceği
+yazılıydı (ön kayıt §6.2.1).
+
+| | B | C |
+|---|---|---|
+| Tarih (UTC) | 28 Kas 2026, 19:19–19:23 | 28 Kas 2026, 20:43–20:47 |
+| Süre | 222 sn | 296 sn |
+| Yanıt | 60 / 60 | 60 / 60 |
+| Form sürümü | 1 | 1 |
+| Medyan yanıt süresi | 2.454 ms | 3.024 ms |
+
+Girdi denetimi: iki dosyada da eksik, fazla veya geçersiz yanıt yok; sıra
+örneklem sırasıyla aynı.
+
+### 13.2 Sonuç
+
+| B \\ C | kolay | orta | toplam |
+|---|---|---|---|
+| **kolay** | 30 | 4 | 34 |
+| **orta** | 15 | 11 | 26 |
+| **toplam** | 45 | 15 | 60 |
+
+| Ölçüt | Değer |
+|---|---|
+| **Cohen κ (B–C)** | **0,321** |
+| %95 GA (bootstrap, 10 000, tohum 42) | 0,086 – 0,549 |
+| Landis & Koch bandı | orta altı (fair) |
+| Ham uyum | %68,3 (41 / 60) |
+| Şans düzeyinde beklenen uyum | %53,3 |
+
+**κ ön kayıt eşiğinin (≥ 0,60) altındadır ve güven aralığının üst sınırı
+(0,549) bile eşiğe ulaşmaz.**
+
+### 13.3 Uyuşmazlığın yönü — sistematik
+
+19 uyuşmazlığın **15'inde B `orta`, C `kolay`** demiştir; ters yönde yalnızca
+4 olay vardır. B 26 olayı, C 15 olayı `orta` saymıştır. Bu rastgele gürültü
+değil, **iki değerlendiricinin aynı ölçütü farklı eşikle uygulamasıdır:** B,
+"varsayım gerekti" yargısını daha kolay vermektedir.
+
+Uyuşmayan 19 olay:
+
+| Olay | Sınıf | B | C | Mesaj |
+|---|---|---|---|---|
+| `D5K-419-1` | `fiyat_sorgu` | orta | kolay | Eğitmenle çalışırsam ek ücret çıkar mı? |
+| `D5K-309-1` | `uyelik_sorgu` | kolay | orta | Bir ay gidiyorum, süremi koruyabilir miyim? |
+| `D5K-116-2` | `randevu_talebi` | kolay | orta | Misafirim için yer alalım. |
+| `D5K-215-3` | `randevu_iptal` | kolay | orta | Bugün gelemiyorum, kaydı kaldırın. |
+| `D5K-201-2` | `randevu_iptal` | orta | kolay | Ödediğim seansı iptal edelim. |
+| `D5K-517-2` | `program_bilgi` | orta | kolay | Hocaların uzmanlık alanları neler? |
+| `D5K-414-3` | `fiyat_sorgu` | orta | kolay | Bu ay promosyon var mı? |
+| `D5K-305-3` | `uyelik_sorgu` | orta | kolay | Öğrenci paketi bulunuyor mu? |
+| `D5K-419-3` | `fiyat_sorgu` | kolay | orta | Eğitmenle ek ücret çıkıyor mu? |
+| `D5K-602-2` | `odeme` | orta | kolay | Yıllıkta bölme imkanı var mı? |
+| `D5K-204-1` | `randevu_iptal` | orta | kolay | Bu haftanın tamamını iptal edelim. |
+| `D5K-714-3` | `diger` | orta | kolay | Oyun köşesi bulunuyor mu? |
+| `D5K-307-1` | `uyelik_sorgu` | orta | kolay | On iki derslik paket kaç ay geçerli? |
+| `D5K-514-3` | `program_bilgi` | orta | kolay | Sıra beklemeden hangi saatler uygun? |
+| `D5K-204-3` | `randevu_iptal` | orta | kolay | Tüm haftayı iptal edelim. |
+| `D5K-520-1` | `program_bilgi` | orta | kolay | Fonksiyonel antrenman hangi saatlerde? |
+| `D5K-305-1` | `uyelik_sorgu` | orta | kolay | Öğrencilere özel paket var mı? |
+| `D5K-309-2` | `uyelik_sorgu` | orta | kolay | Bu haftayı şimdilik dondurun. |
+| `D5K-517-3` | `program_bilgi` | orta | kolay | Eğitmen kadronuz kimlerden? |
+
+Sınıf bazlı uyuşmazlık (betimsel, alt gruplar 7–10 olay):
+
+| Sınıf | Uyuşmayan / toplam |
+|---|---|
+| `program_bilgi` | 4 / 7 |
+| `randevu_iptal` | 4 / 7 |
+| `uyelik_sorgu` | 5 / 10 |
+| `fiyat_sorgu` | 3 / 10 |
+| `diger` | 1 / 7 |
+| `randevu_talebi` | 1 / 9 |
+| `odeme` | 1 / 10 |
+
+### 13.4 Yanıt süresi — betimsel
+
+Ön kayıtta bir dışlama kuralı **yoktur**; hiçbir olay dışlanmamıştır. B'nin
+2, C'nin 3 yanıtı 1 saniyenin altındadır. **Duyarlılık (ön kayıtta yok,
+yalnızca betimsel):** herhangi bir değerlendiricide 1 sn altı olan 5 olay
+çıkarıldığında n = 55, κ = **0,277**. Düşük uyum hızlı yanıtlardan kaynaklanmıyor;
+onlar çıkarılınca κ daha da düşüyor.
+
+### 13.5 Yorum — iki bağımsız kanıt aynı yeri gösteriyor
+
+1. **Mekanik kanıt (ön kayıt §4.4):** O1–O6 cetveli `zor` bandını ayırıyor
+   (ortalama puan 2,45) ama `kolay` (0,38) ile `orta`yı (0,51) ayırmıyor.
+2. **İnsan kanıtı (bu bölüm):** iki bağımsız değerlendirici aynı ölçütle
+   `kolay`/`orta` ayrımında κ = 0,321 düzeyinde uyuşuyor.
+
+Sonuç: **bu korpusta `kolay` ile `orta` arasındaki sınır, ne mekanik bir
+cetvelle ne de bağımsız insan yargısıyla güvenilir biçimde çizilebilmektedir.**
+`zor` / `standart` ayrımı bundan etkilenmez: mekanik ve ön kayıtlıdır.
+
+### 13.6 Karar
+
+Ön kayıt §6.3'ün eşik-altı yolu: *"Zorluk kırılımı yayımlanmaz; yalnızca
+mekanik `zor`/`standart` ayrımı raporlanır."*
+
+Eşik biçimsel olarak A–Z1 çifti için tanımlanmıştır ve o çift ölçülmemiştir.
+Yine de bu yol **şimdi raporlama kararı olarak benimsenmiştir.** Gerekçe:
+araştırmacının 455 olaylık formu doldurulsa bile üç bantlı bir kırılım tek
+kişinin yargısına dayanacak, iki bağımsız değerlendiricinin yeniden
+üretemediği bir sınırı kullanacaktır.
+
+**Araştırmacı formu ileride doldurulursa bağlayıcı kural — A'dan ÖNCE
+yazılmıştır (29 Kas 2026):** A–B **ve** A–C Cohen κ'larının **ikisi de**
+≥ 0,60 olmalıdır. Biri bile altındaysa eşik-altı yolu geçerli kalır. Daha iyi
+çifti seçmek yasaktır.
+
+**Tohumların `hedef_zorluk` alanı A yerine kullanılmamıştır.** Ön kayıt A'yı
+araştırmacı formu olarak tanımlar; alan yalnızca 140 tohumda vardır, 560
+varyantta karşılığı yoktur ve sonuç görüldükten sonra referans seçmek çatallı
+yol hatasıdır.
+
+### 13.7 Ön çalışmanın kolay / orta / zor bantlarına etkisi
+
+Ön çalışmanın bantları (kolay 73 / orta 66 / zor 61) araştırmacı tarafından tez
+4.9.2'deki sözel tanımla atanmıştır ve **hiçbir zaman doğrudan bağımsız
+derecelendirmeye tabi tutulmamıştır.** Deney 3 zorluğu derecelendirmemiş,
+yalnızca sınıf etiketlemiştir. Deney 3'teki dolaylı işaret, sınıf uyumunun bant
+sırasıyla düşmesidir (kolay 0,963 > orta 0,801 > zor 0,728). Bu işaret yalnızca
+nokta tahminlerine dayanır, güven aralıkları örtüşür.
+
+Bu bölümün sonucu ön çalışmanın bantlarını **doğrudan ölçmez**: korpus
+farklıdır ve ölçüt farklı sözcüklerle ifade edilmiştir. Ama şu şerhi
+gerektirir: **ön çalışmanın kolay/orta ayrımı tek değerlendiricinin
+yargısıdır; aynı tür bir ayrım, Deney 5'te iki bağımsız değerlendirici
+tarafından güvenilir biçimde yeniden üretilememiştir.** Ön çalışmanın üç bantlı
+sonuçları (Şekil 1) tezde kalır, bu şerhle birlikte.

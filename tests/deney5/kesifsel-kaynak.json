@@ -1,0 +1,59 @@
+{
+ "uretici": "scripts/deney5_kesifsel_kaynak.py",
+ "not": "On kayit disi, betimsel. Dongusellik sinamasi degildir; gruplar bagimsiz degildir.",
+ "n": 699,
+ "grup": 140,
+ "kirilim": {
+  "tamami": {
+   "tohum": [
+    119,
+    140,
+    0.85
+   ],
+   "varyant": [
+    485,
+    559,
+    0.8676207513416816
+   ],
+   "fark_varyant_eksi_tohum": 0.017620751341681617,
+   "fark_ga": [
+    -0.03421926910299,
+    0.07407585004359184
+   ]
+  },
+  "standart": {
+   "tohum": [
+    76,
+    92,
+    0.8260869565217391
+   ],
+   "varyant": [
+    314,
+    363,
+    0.8650137741046832
+   ],
+   "fark_varyant_eksi_tohum": 0.03892681758294403,
+   "fark_ga": [
+    -0.03360335816523216,
+    0.11538668419794407
+   ]
+  },
+  "zor": {
+   "tohum": [
+    43,
+    48,
+    0.8958333333333334
+   ],
+   "varyant": [
+    171,
+    196,
+    0.8724489795918368
+   ],
+   "fark_varyant_eksi_tohum": -0.02338435374149661,
+   "fark_ga": [
+    -0.1011428315011808,
+    0.06567413685205092
+   ]
+  }
+ }
+}

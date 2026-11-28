@@ -1,0 +1,57 @@
+// Deney 5 — ölçeklendirilmiş korpusun yöntem akışı (tez Şekil 4.10)
+// Üretim:
+//   dot -Tsvg analysis/sema-deney5-yontem.dot -o analysis/sema-deney5-yontem.svg
+//   dot -Tpng -Gdpi=300 analysis/sema-deney5-yontem.dot -o analysis/sema-deney5-yontem.png
+// Görsel dil tezdeki Şekil 4.1'e uydurulmuştur: açık gri kutu, gri çerçeve,
+// sans yazı. Düz kenar = veri akışı; kesikli kenar = önceden sabitleme,
+// mühürlü bölme ve doğrulama ilişkisi.
+// Bu şema YÖNTEMİ gösterir; hiçbir sonuç değeri taşımaz.
+// Düzen "yılan" biçimindedir: 1. satır soldan sağa, 2. satır sağdan sola,
+// 3. satır soldan sağa. Sağdan sola kenarlar dir=back ile çizilir.
+digraph deney5 {
+  graph [rankdir=TB, newrank=true, nodesep=0.30, ranksep=0.40,
+         fontname="Liberation Sans", pad=0.10, bgcolor=white];
+  node  [shape=box, style="rounded,filled", fillcolor="#eeeeee", color="#8a8a8a",
+         penwidth=0.8, fontname="Liberation Sans", fontsize=10, margin="0.09,0.045"];
+  edge  [color="#555555", penwidth=0.8, arrowsize=0.55,
+         fontname="Liberation Sans", fontsize=8.5, fontcolor="#333333"];
+
+  OK [label="Ön kayıt\n(veriden önce)", style="filled", fillcolor="#ffffff", peripheries=2];
+  T  [label="140 tohum mesaj\naraştırmacı yazımı"];
+  V  [label="560 varyant\nmodel türetimi"];
+  D  [label="11 korpus\ndenetimi"];
+
+  K  [label="700 olaylık korpus\nsınıf başına 100", shape=cylinder, style="filled"];
+  Z  [label="Zorluk cetveli\nO1–O6"];
+  B  [label="Grup bazlı bölme\n490 / 105 / 105"];
+  ML [label="Temel çizgi +\n5 klasik yöntem\n5 katlı grup CV"];
+
+  H  [label="Hipotezler\nH5.1 – H5.4"];
+  M  [label="Metrikler\nMacro F1, %95 GA\nkalibrasyon, maliyet"];
+  W  [label="WF-03 canlı koşusu\nClaude Haiku 5.5"];
+  DG [label="Bağımsız doğrulama\n105 etiket · 60 zorluk", style="rounded,dashed,filled"];
+
+  { rank=same; OK; T; V; D; }
+  { rank=same; ML; B; Z; K; }
+  { rank=same; H; M; W; DG; }
+
+  // 1. satır, soldan sağa
+  OK -> T [style=dashed, label=" önce"];
+  T -> V -> D;
+  // satırlar arası
+  D -> K;
+  // 2. satır, sağdan sola (K -> Z -> B -> ML)
+  Z -> K  [dir=back];
+  B -> Z  [dir=back];
+  ML -> B [dir=back, label="595 öğe"];
+  // 3. satıra
+  K -> W  [label=" 700 mesaj"];
+  K -> DG [style=dashed];
+  ML -> M;
+  B -> M  [style=dashed, label=" mühürlü\n test"];
+  // 3. satır (W -> M -> H, sağdan sola)
+  M -> W  [dir=back];
+  H -> M  [dir=back];
+  // 3. satırda DG en sağda
+  W -> DG [style=invis];
+}

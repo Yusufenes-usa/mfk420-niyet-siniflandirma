@@ -1,0 +1,68 @@
+### DENEY5 ZORLUK SONUCU ###
+etiketleyici: B
+surum: 1
+baslangic: 2026-11-28T19:19:23.638Z
+bitis: 2026-11-28T19:23:05.376Z
+toplam_saniye: 222
+--- yanitlar (sira|olay_id|sinif|ms) ---
+1|D5K-102-1|kolay|15101
+2|D5K-405-1|kolay|4239
+3|D5K-612-2|kolay|3913
+4|D5K-609-2|kolay|1449
+5|D5K-602-3|kolay|1420
+6|D5K-419-1|orta|4556
+7|D5T-107|kolay|3808
+8|D5K-515-1|kolay|1514
+9|D5T-301|kolay|6763
+10|D5K-714-1|kolay|4466
+11|D5T-103|kolay|2368
+12|D5T-105|kolay|1828
+13|D5T-402|kolay|1896
+14|D5T-705|kolay|6087
+15|D5K-309-1|kolay|2466
+16|D5K-116-2|kolay|1665
+17|D5K-607-1|kolay|2800
+18|D5K-301-2|kolay|1566
+19|D5T-706|kolay|2340
+20|D5K-402-2|kolay|5661
+21|D5K-215-3|kolay|2286
+22|D5K-409-1|orta|5151
+23|D5K-201-2|orta|7683
+24|D5K-517-2|orta|6541
+25|D5K-612-3|kolay|2553
+26|D5K-414-3|orta|1812
+27|D5K-305-3|orta|2518
+28|D5T-609|orta|1690
+29|D5T-607|orta|1531
+30|D5K-307-3|kolay|4588
+31|D5T-409|orta|1003
+32|D5K-419-3|kolay|2936
+33|D5K-711-2|orta|2361
+34|D5K-602-2|orta|2608
+35|D5K-201-3|kolay|1433
+36|D5T-102|kolay|14820
+37|D5T-514|orta|2767
+38|D5K-107-2|kolay|2965
+39|D5K-204-1|orta|4482
+40|D5K-313-3|kolay|2276
+41|D5K-620-2|orta|2989
+42|D5K-405-3|kolay|2778
+43|D5K-714-3|orta|1799
+44|D5K-307-1|orta|2442
+45|D5K-514-3|orta|1233
+46|D5T-313|orta|1056
+47|D5K-204-3|orta|4306
+48|D5K-105-1|kolay|1956
+49|D5K-515-3|kolay|1172
+50|D5K-715-2|kolay|1813
+51|D5K-215-2|kolay|489
+52|D5K-520-1|orta|2921
+53|D5K-414-1|kolay|1909
+54|D5K-305-1|orta|3602
+55|D5K-309-2|orta|3272
+56|D5K-202-1|orta|2272
+57|D5K-620-1|orta|1795
+58|D5K-116-3|kolay|364
+59|D5K-711-3|orta|2912
+60|D5K-517-3|orta|2023
+### SON ###

@@ -1,0 +1,57 @@
+{
+ "uretici": "scripts/deney5_o6_duyarlilik.py",
+ "not": "On kayit disi, betimsel. Cetvel ve esik degistirilmedi.",
+ "o6_tetiklenen": [
+  217,
+  700
+ ],
+ "zor": 245,
+ "o6ya_bagli_zor": 50,
+ "o6ya_bagli_bicimce_duzgun": [
+  "D5K-101-3",
+  "D5K-102-2",
+  "D5K-115-2",
+  "D5K-205-1",
+  "D5K-303-1",
+  "D5K-311-3",
+  "D5K-317-2",
+  "D5K-417-3",
+  "D5K-503-3",
+  "D5K-504-3",
+  "D5K-508-1",
+  "D5K-508-3",
+  "D5K-605-2",
+  "D5K-607-2",
+  "D5K-609-3",
+  "D5K-710-1",
+  "D5K-713-3"
+ ],
+ "model": {
+  "standart": [
+   390,
+   455
+  ],
+  "zor_tumu": [
+   214,
+   244
+  ],
+  "zor_o6siz": [
+   171,
+   195
+  ]
+ },
+ "temel": {
+  "standart": [
+   268,
+   455
+  ],
+  "zor_tumu": [
+   95,
+   245
+  ],
+  "zor_o6siz": [
+   63,
+   195
+  ]
+ }
+}
