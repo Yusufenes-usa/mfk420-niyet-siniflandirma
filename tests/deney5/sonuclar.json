@@ -679,12 +679,24 @@
   "deney2_dondurulmus_200": {
    "dogruluk": 0.975,
    "makro_f1": 0.975,
-   "temel_cizgi_dogruluk": 0.74
+   "temel_cizgi_dogruluk": 0.74,
+   "n": 200,
+   "model_dogru": 195,
+   "temel_cizgi_dogru": 148
   },
   "deney5_tamami_700": {
    "dogruluk": 0.8640915593705293,
    "makro_f1": 0.861434507592633,
-   "temel_cizgi_dogruluk": 0.513
+   "n": 699,
+   "model_dogru": 604,
+   "temel_cizgi_dogru": 363,
+   "temel_cizgi_dogruluk": 0.51931330472103,
+   "temel_cizgi_700": {
+    "n": 700,
+    "dogru": 363,
+    "dogruluk": 0.5185714285714286
+   },
+   "not": "Temel cizgi, dil modeliyle AYNI 699 olayda (esli)."
   }
  },
  "olcum": {

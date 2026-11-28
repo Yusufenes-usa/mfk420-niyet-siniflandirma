@@ -514,7 +514,11 @@ def sekil8_korpus_karsilastirma():
     """
     R = deney5_oku()["deney2_karsilastirma"]
     d2, d5 = R["deney2_dondurulmus_200"], R["deney5_tamami_700"]
-    etiket = ["Dondurulmuş küme\n(n = 200)", "Deney 5 korpusu\n(n = 700)"]
+    # Tezde deneyler islevsel adlariyla anilir (tez s. 78 dipnotu); sekil
+    # etiketi de buna uyar. n = 699: teknik hatali D5K-413-4 iki yontemden de
+    # cikarilir, karsilastirma esli kalir.
+    etiket = ["Dondurulmuş küme\n(n = %d)" % d2["n"],
+              "Ölçeklendirilmiş korpus\n(n = %d)" % d5["n"]]
     temel = [100 * d2["temel_cizgi_dogruluk"], 100 * d5["temel_cizgi_dogruluk"]]
     model = [100 * d2["dogruluk"], 100 * d5["dogruluk"]]
 
@@ -533,7 +537,7 @@ def sekil8_korpus_karsilastirma():
                     color=MUREKKEP_ACIK)
     fig.text(.5, -.152,
              "Her iki yöntem de yeni korpusta düşüyor: model %s → %s, temel çizgi %s → %s.\n"
-             "Düşüş modele özgü değildir; korpus gerçekten daha zordur."
+             "Her sütunda iki yöntem aynı olaylarda ölçülmüştür. Düşüş modele özgü değildir."
              % tuple(vir("%.1f" % v) for v in
                      (model[0], model[1], temel[0], temel[1])),
              fontsize=7.5, color=MUREKKEP_ACIK, ha="center")
@@ -583,7 +587,7 @@ def sekil9_yontem_karsilastirma():
     ax.tick_params(axis="y", length=0)
     ax.xaxis.grid(True, color=IZGARA, linewidth=.8)
     ax.set_axisbelow(True)
-    ax.set_xlabel("Macro F1 (%95 bootstrap güven aralığı)")
+    ax.set_xlabel("Makro F1 (%95 bootstrap güven aralığı)")
     ax.set_xlim(.35, 1.0)
     ax.set_xticks([.4, .5, .6, .7, .8, .9, 1.0])
     ax.set_xticklabels([vir("%.1f" % t) for t in (.4, .5, .6, .7, .8, .9, 1.0)])

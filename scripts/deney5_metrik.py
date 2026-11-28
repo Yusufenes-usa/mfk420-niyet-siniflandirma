@@ -331,12 +331,32 @@ def main():
         print()
 
     # --- Deney 2 ile karsilastirma ---
+    # DUZELTME (29 Kas 2026): Onceki surumde Deney 5 tarafindaki temel cizgi
+    # degeri elle 0.513 yazilmisti. O deger 595 ogelik egitim+dogrulama
+    # bolmesine aittir (305/595); dil modeli ise 699 ogede olculur. Bu da iki
+    # farkli kumeyi karsilastirmak demekti. Deney 2'deki karsilastirma ayni
+    # 200 olay uzerindeydi; burada da AYNI 699 olay uzerinden (teknik hatali
+    # D5K-413-4 haric) korpustan yeniden hesaplanir. Kural tabanli siniflayici
+    # belirlenimcidir. Deney 2 degerleri tests/temel-cizgi/tahminler-
+    # dondurulmus.tsv ile dogrulandi: model 195/200, temel cizgi 148/200.
+    sinif_ids = {r["olay_id"] for r in sin}
+    tc_esli = [r for r in korpus_satirlari() if r["olay_id"] in sinif_ids]
+    tc_esli_dogru = sum(1 for r in tc_esli if sinifla(r["metin"])[0] == r["sinif"])
+    tc_700 = korpus_satirlari()
+    tc_700_dogru = sum(1 for r in tc_700 if sinifla(r["metin"])[0] == r["sinif"])
     sonuc["deney2_karsilastirma"] = {
         "deney2_dondurulmus_200": {"dogruluk": 0.975, "makro_f1": 0.975,
-                                   "temel_cizgi_dogruluk": 0.740},
+                                   "temel_cizgi_dogruluk": 0.740,
+                                   "n": 200, "model_dogru": 195, "temel_cizgi_dogru": 148},
         "deney5_tamami_700": {"dogruluk": sonuc["model"]["tamami_700"]["dogruluk"],
                               "makro_f1": sonuc["model"]["tamami_700"]["makro_f1"],
-                              "temel_cizgi_dogruluk": 0.513},
+                              "n": len(tc_esli),
+                              "model_dogru": sonuc["model"]["tamami_700"]["dogru"],
+                              "temel_cizgi_dogru": tc_esli_dogru,
+                              "temel_cizgi_dogruluk": tc_esli_dogru / len(tc_esli),
+                              "temel_cizgi_700": {"n": len(tc_700), "dogru": tc_700_dogru,
+                                                  "dogruluk": tc_700_dogru / len(tc_700)},
+                              "not": "Temel cizgi, dil modeliyle AYNI 699 olayda (esli)."},
     }
     d2 = sonuc["deney2_karsilastirma"]
     print("DENEY 2 (dondurulmus 200) vs DENEY 5 (700)")

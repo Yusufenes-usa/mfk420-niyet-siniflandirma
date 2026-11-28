@@ -11,6 +11,18 @@ Bu belgedeki her sayı adı geçen JSON dosyalarından gelir. Hiçbiri metne ell
 yazılmamıştır; betikler yeniden çalıştırıldığında aynı sayılar üretilir
 (bootstrap tohumu 42, 10.000 yeniden örnekleme).
 
+> **Düzeltme kaydı (29 Kasım 2026).** Önceki sürümde §1, §6.1 ve §10'da
+> temel çizginin bu korpustaki doğruluğu **%51,3** ve modelle farkı
+> **35,1 puan** yazılmıştı. %51,3, temel çizginin **595 öğelik
+> eğitim + doğrulama** bölmesindeki değeridir (305/595); dil modelinin
+> %86,4'ü ise **699 olay** üzerindedir. İki farklı küme karşılaştırılmıştı ve
+> değer betikte (`deney5_metrik.py`) elle yazılmıştı. Ön çalışmadaki
+> karşılaştırma aynı 200 olay üzerinde olduğu için doğru karşılığı **aynı
+> 699 olaydır**: temel çizgi **%51,9 (363/699)**, fark **34,5 puan**. Betik
+> artık değeri korpustan hesaplıyor; `sonuclar.json` yeniden üretildi ve
+> yalnızca `deney2_karsilastirma` anahtarı değişti. Şekil 8 yeniden çizildi.
+> 595 öğelik yöntem karşılaştırmasındaki %51,3 (§5) doğrudur ve değişmedi.
+
 > **Bu deney neyi ölçmez.** Korpus sentetiktir. İşletmenin gerçek mesaj
 > trafiğini temsil ettiği iddia edilmemektedir (ön kayıt §1.1, §9). Buradaki
 > doğruluk, gerçek kullanımda beklenen doğruluğun tahmini değildir; farklı
@@ -22,13 +34,17 @@ yazılmamıştır; betikler yeniden çalıştırıldığında aynı sayılar ür
 
 | Bulgu | Değer |
 |---|---|
-| Dil modeli, 700 olayın tamamında | **%86,4** doğruluk, Macro F1 **0,861** |
-| En iyi klasik yöntem (TF-IDF karakter + LinearSVC) | %58,7 doğruluk, Macro F1 0,584 |
-| Kural tabanlı temel çizgi | %51,3 doğruluk, Macro F1 0,546 |
-| Güven aralıkları | **Örtüşmüyor** → H1 doğrulandı |
-| Ön çalışma (dondurulmuş 200) ile fark | 97,5 → 86,4 (model), 74,0 → 51,3 (temel çizgi) |
+| Dil modeli, 700 olayın tamamında (699 sınıflanan) | **%86,4** doğruluk, Macro F1 **0,861** |
+| Aynı 595 öğede (eğitim + doğrulama): dil modeli | %86,7 doğruluk, Macro F1 0,864 |
+| Aynı 595 öğede: en iyi klasik yöntem (TF-IDF karakter + LinearSVC) | %58,7 doğruluk, Macro F1 0,584 |
+| Aynı 595 öğede: kural tabanlı temel çizgi | %51,3 doğruluk, Macro F1 0,546 |
+| Güven aralıkları (595 öğe) | **Örtüşmüyor** → H1 doğrulandı |
+| Ön çalışma (dondurulmuş 200) ile fark — her iki tarafta da aynı olaylar | 97,5 → 86,4 (model), 74,0 → 51,9 (temel çizgi; aynı 699 olay) |
 
-**Dört hipotezden biri doğrulandı, üçü yanlışlandı.** Ön kaydın amacı buydu:
+**Dört hipotezden biri doğrulandı, ikisi yanlışlandı; H4 yalnızca temel çizgi
+ayağında tuttu, iki aileyi birlikte kapsayan biçimiyle tutmadı** (29 Kas
+netleştirmesi: önceki ifade "üçü yanlışlandı" §6 tablosundaki "Kısmen" ile
+çelişiyordu). Ön kaydın amacı buydu:
 beklentinin tersine çıkan sonuçların da yazılması. Ayrıntı §6'da.
 
 Kurulan cümle (ön kayıt §8, birinci satır):
@@ -134,6 +150,23 @@ görünmüyordu. Korpus büyüyüp zorlaşınca ortaya çıktı. Bu, Deney 5'in 
 nedenidir: küçük ve kolay bir test kümesi, sistemin gerçek zayıflığını
 gizleyebilir.
 
+### 4.4 İki eylem sınıfı arasındaki karışma (betimsel, ön kayıt dışı — 29 Kas 2026)
+
+Ön çalışmada (dondurulmuş 200) hiçbir iş akışı tetikleyen sınıf diğeriyle
+karıştırılmamıştı (tez Bölüm 5.2). Bu korpusta **`randevu_iptal` sınıfından
+5 olay `randevu_talebi` olarak sınıflandı; 4'ü eşiği aştı** (güven 0,70–0,93)
+ve insan incelemesine düşmedi. Beşinin beşi erteleme talebidir (*"Saati on
+sekiz otuza alabilir miyiz?"*, *"Haftaya alalım lütfen."*); taksonomi
+ertelemeyi `randevu_iptal` sayar (tez Ek F, DON-052 notu). Ters yönde 1 olay
+vardır (D5K-114-4, 0,80); iptal talepleri her durumda personele işaretlendiği
+için o yön güvenlidir.
+
+Tez, temel çizgi için en ağır hata türünü tam olarak budur diye anlatır:
+iptal ya da erteleme talebinin randevu talebi sayılıp yanlış iş akışını
+çalıştırması (tez Bölüm 5.3). **Aynı hata türü dil modelinde de görülmüştür;
+ön çalışmadaki "hiç karıştırmadı" gözlemi bu korpusa genellenemez.**
+Kaynak: `tests/deney5/eylem-karisma.json` (`scripts/deney5_eylem_karisma.py`).
+
 ---
 
 ## 5. Yöntem karşılaştırması — H1
@@ -222,8 +255,8 @@ En iyi klasik yöntem %58,7'de kaldı; pilot %63,0'tü. Eğitim verisi 81'den
 
 Bunu "daha çok veri işe yaramadı" diye okumak yanlış olur: iki sonuç farklı
 korpuslardan gelir ve Deney 5 korpusu daha zordur. Kanıt, hiçbir şey
-öğrenmeyen kural tabanlı temel çizginin aynı geçişte %74,0'ten %51,3'e
-düşmesidir (Şekil 8). Düşüş yöntemden değil korpustan gelir.
+öğrenmeyen kural tabanlı temel çizginin aynı geçişte %74,0'ten %51,9'a
+düşmesidir (aynı 699 olay; Şekil 8). Düşüş yöntemden değil korpustan gelir.
 
 Dürüst ifade: **H2 sınanabilir bir biçimde kurulmamıştı.** İki farklı korpustan
 gelen iki sayıyı karşılaştırıyordu. Bu, ön kaydın tasarım hatasıdır ve
@@ -262,8 +295,12 @@ da taban çok farklıdır. Metrik, sonuç görüldükten sonra değiştirilmemi�
 | Kural tabanlı temel çizgi | %58,9 | %38,8 | −20,1 |
 
 Temel çizgi için H4 doğrulandı, dil modeli için **yanlışlandı**: model zor
-bantta bir puan düşmedi, hatta hafifçe yükseldi (fark güven aralığının içinde;
-anlamlı bir yükseliş iddiası kurulmuyor).
+bantta bir puan düşmedi, hatta hafifçe yükseldi. Fark +2,0 puan, %95 GA
+[−3,3; +7,2] — sıfırı içerir; anlamlı bir yükseliş iddiası kurulmuyor. Temel
+çizginin farkı −20,1 puan, %95 GA [−27,7; −12,4]. (Aralıklar 29 Kasım 2026'da
+`scripts/deney5_zorluk_ga.py` ile eklendi; önceki sürüm "güven aralığının
+içinde" diyordu ama aralık hiçbir dosyada hesaplanmamıştı. Betimseldir, ön
+kayıtlı sınama değildir.)
 
 İki uyarı:
 
@@ -403,6 +440,7 @@ verilir ve yeniden denemelerin maliyetini içerir.
 | 5 | `zorluk_temel_cizgi` kırılımı sonradan hesaplandı | Yürütme sonrası | H4'ün temel çizgi ayağı ön kayıtta ayrı bir çıktı olarak tanımlanmamıştı; kural tabanlı sınıflayıcı belirlenimci olduğu için korpustan yeniden üretildi |
 | 6 | **Ön kayıt §5.2'de adı geçen `tests/deney5/ham-700.tsv` saklanmadı** | Üretim sırasında | §9.3'e bakınız |
 | 7 | **Zorluk uyumu: bir yerine iki bağımsız değerlendirici (B, C); araştırmacının 455 olaylık formu doldurulmadı.** Ön kayıtlı A–Z1 karşılaştırması koşulamadı; yerine B–C uyumu hesaplandı | Doğrulama sırasında (28 Kas 2026) | §13'e bakınız. Hesap, ön kayıtlı fonksiyonlarla ama **yanıtlar geldikten sonra yazılmış** ayrı bir betikle yapıldı; ön kayıtlı betik değiştirilmedi |
+| 8 | **Zorluk kotası (ön kayıt §3.3) denetlenmedi; üç hücrede tolerans dışında.** Hedef sınıf başına 33 `kolay` / 33 `orta` / 34 `zor`, tolerans ±3; §5.3 ayıklamada "kota denetimi" istiyordu. Korpus denetiminin 11 kontrolü bu kotayı içermiyordu (8. kontrol yalnızca her sınıfta en az bir `standart` ve bir `zor` olay arar). Mekanik `zor` sayısı sınıf başına 30–42: `randevu_iptal` 41, `diger` 42, `fiyat_sorgu` 30 toleransın (31–37) dışında; toplam 245 (hedef 238). `kolay`/`orta` hücreleri hiç atanmadığı için (sapma 7) denetlenemez | **Sonuçlardan sonra fark edildi (29 Kas 2026)** | Zorluk kırılımı sınıf bazında değil bant bazında raporlandığından doğrudan etkisi sınırlıdır. Sınıf F1 değerleri, `zor` payı %30–42 arasında değişen sınıflar arasında karşılaştırılır; modelin `zor` bantta düşmemesi (§6.3) bu farkın sınıf sıralamasını açıklamasını beklenmedik kılar, ama bu bir çıkarımdır, sınanmamıştır. Kaynak: `python3 scripts/deney5_korpus_denetle.py` DAĞILIM tablosu |
 
 ### 9.1 Sapma değil, ön kaydın kusuru
 
@@ -443,17 +481,38 @@ dosya olmadan **doğrudan** denetlenemez; yalnızca sonuçtan çıkarsanabilir.
 
 ## 10. Ön çalışma ile ilişki (Şekil 8)
 
-| | Dondurulmuş küme (n = 200) | Deney 5 korpusu (n = 700) |
+| | Dondurulmuş küme (n = 200) | Deney 5 korpusu (n = 699, eşli) |
 |---|---|---|
-| Model | %97,5 | %86,4 |
-| Kural tabanlı temel çizgi | %74,0 | %51,3 |
-| Aradaki fark | +23,5 puan | +35,1 puan |
+| Model | %97,5 (195/200) | %86,4 (604/699) |
+| Kural tabanlı temel çizgi | %74,0 (148/200) | %51,9 (363/699) |
+| Aradaki fark | +23,5 puan | +34,5 puan |
+
+Her iki sütunda da iki yöntem **aynı olaylarda** ölçülmüştür. Deney 5
+sütununda teknik hatalı D5K-413-4 iki yöntemden de çıkarılmıştır; temel çizgi
+700 olayın tamamında da 363/700 = %51,9'dur.
 
 İki sayı aynı şeyin ölçümü değildir ve birbirinin yerine kullanılamaz.
 Okunması gereken şudur: **her iki yöntem de yeni korpusta düşüyor**, yani
 düşüş modele özgü değil, korpus gerçekten daha zordur. Modelin temel çizgiye
-üstünlüğü ise 23,5 puandan 35,1 puana **çıkmıştır** — zorluk arttıkça aradaki
+üstünlüğü ise 23,5 puandan 34,5 puana **çıkmıştır** — zorluk arttıkça aradaki
 mesafe açılıyor.
+
+### 10.1 Eşli tablo — "tam kapsama" ilişkisi bu korpusta yok (betimsel, 29 Kas 2026)
+
+Ön çalışmada temel çizginin doğru, modelin yanlış bildiği olay yoktu
+(148 / 47 / **0** / 5; tez Bölüm 5.3). Aynı 699 olayda:
+
+| | Temel çizgi doğru | Temel çizgi yanlış |
+|---|---|---|
+| **Model doğru** | 329 | 275 |
+| **Model yanlış** | **34** | 61 |
+
+Yalnız temel çizginin doğru bildiği 34 olayın **22'si `uyelik_sorgu`**
+sınıfındadır (14'ünü model `fiyat_sorgu` saymıştır); 34'ün 24'ünde modelin
+güveni 0,70'in altındadır. Model temel çizgiyi bu korpusta da açık farkla
+geçer, ama ön çalışmadaki "temel çizginin bildiği her olayı model de bilir"
+cümlesi bu korpusta **tutmaz**. Ön kayıtta yoktur; betimseldir, anlamlılık
+testi yapılmamıştır. Kaynak: `tests/deney5/esli-temel-cizgi.json`.
 
 Tezde %97,5 değeri, ölçeklendirme öncesi ön çalışma sonucu olarak ve bu
 şerhle birlikte kalacaktır.

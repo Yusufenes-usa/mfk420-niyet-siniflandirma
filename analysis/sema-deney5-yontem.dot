@@ -6,6 +6,7 @@
 // sans yazı. Düz kenar = veri akışı; kesikli kenar = önceden sabitleme,
 // mühürlü bölme ve doğrulama ilişkisi.
 // Bu şema YÖNTEMİ gösterir; hiçbir sonuç değeri taşımaz.
+// Tez dili: hipotez kodu yerine "beklenti" (tez s. 136 ile aynı), "makro F1".
 // Düzen "yılan" biçimindedir: 1. satır soldan sağa, 2. satır sağdan sola,
 // 3. satır soldan sağa. Sağdan sola kenarlar dir=back ile çizilir.
 digraph deney5 {
@@ -26,8 +27,8 @@ digraph deney5 {
   B  [label="Grup bazlı bölme\n490 / 105 / 105"];
   ML [label="Temel çizgi +\n5 klasik yöntem\n5 katlı grup CV"];
 
-  H  [label="Hipotezler\nH5.1 – H5.4"];
-  M  [label="Metrikler\nMacro F1, %95 GA\nkalibrasyon, maliyet"];
+  H  [label="Ön kayıtlı\ndört beklenti"];
+  M  [label="Metrikler\nmakro F1, %95 GA\nkalibrasyon, maliyet"];
   W  [label="WF-03 canlı koşusu\nClaude Haiku 5.5"];
   DG [label="Bağımsız doğrulama\n105 etiket · 60 zorluk", style="rounded,dashed,filled"];
 

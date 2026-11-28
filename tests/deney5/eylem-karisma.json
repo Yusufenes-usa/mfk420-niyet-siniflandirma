@@ -1,0 +1,53 @@
+{
+ "uretici": "scripts/deney5_eylem_karisma.py",
+ "not": "Betimsel, on kayit disi. Esik kurali: guven >= 0,70 otomatik.",
+ "esik": 0.7,
+ "randevu_iptal->randevu_talebi": {
+  "adet": 5,
+  "esik_ustu_kacak": 4,
+  "olaylar": [
+   {
+    "olay_id": "D5K-205-1",
+    "guven": 0.93,
+    "bant": "zor",
+    "metin": "Saati on sekiz otuza alabilir miyiz?"
+   },
+   {
+    "olay_id": "D5K-205-4",
+    "guven": 0.7,
+    "bant": "zor",
+    "metin": "16 yi 18 30 a alin"
+   },
+   {
+    "olay_id": "D5K-208-1",
+    "guven": 0.92,
+    "bant": "standart",
+    "metin": "Mert hocayla dersi hafta sonuna alalım."
+   },
+   {
+    "olay_id": "D5K-220-1",
+    "guven": 0.85,
+    "bant": "zor",
+    "metin": "Haftaya alalım lütfen."
+   },
+   {
+    "olay_id": "D5K-220-2",
+    "guven": 0.6,
+    "bant": "standart",
+    "metin": "Benimki yerine başka hocayla devam edelim."
+   }
+  ]
+ },
+ "randevu_talebi->randevu_iptal": {
+  "adet": 1,
+  "esik_ustu_kacak": 1,
+  "olaylar": [
+   {
+    "olay_id": "D5K-114-4",
+    "guven": 0.8,
+    "bant": "zor",
+    "metin": "cuma izn aldim gun verin"
+   }
+  ]
+ }
+}
