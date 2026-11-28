@@ -289,13 +289,17 @@ işletme kararıdır ve tez metninde böyle sunulacaktır.
 | **Mesaj başına maliyet** | **0,000151 USD** |
 | Toplam süre | 54,5 sn |
 | İşleme hızı | 77,2 ms/mesaj (koşut) |
-| Tek mesaj gecikmesi | 1.097 ms (ortalama) |
 
-İki hız değeri karıştırılmamalıdır. **77,2 ms/mesaj** toplu işleme
-verimidir — n8n partileri koşut işlediği için duvar saati süresi mesaj sayısına
-bölünerek elde edilir. **1.097 ms** ise tek bir mesajın yanıt gecikmesidir ve
-kullanıcının beklediği süredir. Tezde kullanıcı deneyiminden söz ederken
-ikincisi, altyapı kapasitesinden söz ederken birincisi geçerlidir.
+**77,2 ms/mesaj** toplu işleme verimidir — n8n partileri koşut işlediği için
+duvar saati süresi mesaj sayısına bölünerek elde edilir. **Bu, kullanıcının
+beklediği süre değildir.**
+
+Tek mesajın yanıt gecikmesi bu deneyde ölçülmemiştir. `olcum-ozet.json`
+dosyasındaki `tek_mesaj_gecikmesi_ms_ortalama` alanı (1.097 ms) Deney 5
+penceresine ait değildir: **19–21 Kasım 2026 tarihli dokuz tek mesajlı
+koşunun** ortalamasıdır (836–1.513 ms). Bu dokuz koşu normal sohbet
+yolundandır ve Deney 5 korpusuyla ilgisi yoktur. Değer kullanılacaksa bu
+kapsamla kullanılmalı, Deney 5 sonucu olarak sunulmamalıdır.
 
 ### 8.1 Ölçümün sınırı
 
@@ -305,6 +309,24 @@ maliyet doğrudan ölçülemez**, ortalamadan türetilir. Yukarıdaki mesaj baş
 değerler bu nedenle bölme sonucudur, dağılım değildir; bir mesajın gerçekten
 ne kadar sürdüğü bu kurulumla bilinemez. Bu bir ölçüm tasarımı kusurudur ve
 tezde böyle belirtilecektir.
+
+İki şey daha açık bırakılmaktadır:
+
+**Hariç tutulan parti.** `olcum-partileri.csv` dosyasında 27 Kasım 15:45:47'de,
+ölçüm penceresinin bitişinden altı dakika sonra başlayan on altıncı bir parti
+vardır (27.584 girdi jetonu, 0,007473 USD — diğerleriyle aynı büyüklükte).
+Özete dâhil edilmemiştir, çünkü 700 mesaj o saatte zaten sınıflanmıştı. **Ne
+işlediği belirlenememiştir.** Yukarıdaki maliyet ve süre değerleri pencere
+içindeki 15 partiyi kapsar; bu parti sayılırsa toplam maliyet 0,113910 USD
+olur.
+
+**Hata sayıları tam mutabık değildir.** Altı parti `kismi` durumuyla
+kapanmış ve toplam yedi mesaj hatası bildirilmiştir; sınıflandırma çağrısı
+sayısı ile mesaj sayısı arasındaki fark ise altı yeniden denemeye karşılık
+gelir ve nihai veride kalıcı bir teknik hata vardır (§2). Yedi bildirilen
+hata, altı yeniden deneme ve bir kalıcı hata arasındaki ilişki parti düzeyi
+ölçümden kurulamaz. Rakamlar olduğu gibi verilmiş, uydurma bir mutabakat
+kurulmamıştır.
 
 ---
 
