@@ -44,18 +44,27 @@ vardır.
 
 | Adım | Commit | Tarih |
 |---|---|---|
-| Ön kayıt ve zorluk cetveli | `fbb1cbb` | 27.11.2026 10:55 |
-| 140 tohum mesaj | `711ac42` | 27.11.2026 10:58 |
-| 700 olaylık korpus | `aa27a85` | 27.11.2026 14:54 |
-| Grup bazlı bölme | `d49e5cb` | 27.11.2026 15:00 |
-| κ hesap betiği (yanıtlardan önce) | `3c05eed` | 27.11.2026 15:40 |
-| Dil modeli tahminleri | `f24ac6c` | 27.11.2026 15:47 |
-| Zorluk formu yanıtları | `ba2dc86` | 28.11.2026 21:41 |
-| Etiket formu yanıtları | `66cc338` | 29.11.2026 05:57 |
+| Ön kayıt ve zorluk cetveli | `dac5897` | 27.11.2026 10:55 |
+| 140 tohum mesaj | `5378a96` | 27.11.2026 10:58 |
+| 700 olaylık korpus | `a67c90b` | 27.11.2026 14:54 |
+| Grup bazlı bölme | `c8b1c9a` | 27.11.2026 15:00 |
+| κ hesap betiği (yanıtlardan önce) | `aa6b925` | 27.11.2026 15:40 |
+| Dil modeli tahminleri | `d308b14` | 27.11.2026 15:47 |
+| Zorluk formu yanıtları | `a1413a6` | 28.11.2026 21:41 |
+| Etiket formu yanıtları | `aebd6df` | 29.11.2026 05:57 |
 
-Bu depo, araştırmanın gizli tutulan ana deposundan yalnızca yukarıdaki yollar
+Bu depo, araştırmanın gizli tutulan ana deposundan yalnızca bu depodaki yollar
 süzülerek türetilmiştir. Commit tarihleri ve sırası korunmuş, commit kimlikleri
 yenilenmiştir.
+
+## Yazarlık
+
+Bütün commit'lerin yazarı Yusuf Enes Öztürk'tür. Analiz betikleri, belgeler ve
+sürüm kayıtları Anthropic'in Claude modeliyle birlikte hazırlanmıştır; bu
+katkı her commit mesajının sonundaki `Co-Authored-By: Claude` satırıyla
+belirtilmiştir. Korpustaki 560 varyant Claude Opus 5 ile türetilmiş, 140 tohum
+mesaj araştırmacı tarafından üretken model kullanılmadan yazılmıştır;
+sınıflandırıcı `claude-haiku-5-5` modelidir.
 
 ## Yeniden üretim
 
@@ -97,3 +106,10 @@ Bu komutlar 29 Kasım 2026'da Python 3.13, scikit-learn 1.9.1 ve numpy 2.5.3 ile
 taşırlar. Sistem testleri (hata enjeksiyonu, eşzamanlılık) ve ön çalışmanın
 etiketleyiciler arası uyum ölçümü de bu deponun kapsamı dışındadır; sonuçları
 makalede raporlanmıştır.
+
+## Lisans
+
+- **Kod** (`scripts/`): MIT Lisansı, `LICENSE` dosyası.
+- **Veri, belgeler ve şekiller** (`tests/`, `db/`, `docs/`, `analysis/`):
+  [Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.tr).
+  Kullanırken makaleye ve bu depoya atıf yapınız.
