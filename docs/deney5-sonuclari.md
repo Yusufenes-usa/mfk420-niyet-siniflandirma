@@ -578,7 +578,7 @@ denmez.
 
 | Ne | Kim | Form | Durum |
 |---|---|---|---|
-| Etiket uyumu (105 olay, 7 seçenek) | İki bağımsız etiketleyici (B, C) | `tests/deney5/dogrulama/etiketleme-formu.html` | ⏳ **Yanıt yok.** Korpusun etiket güvenilirliği hâlâ doğrulanmadı |
+| Etiket uyumu (105 olay, 7 seçenek) | İki bağımsız etiketleyici (B, C) | `tests/deney5/dogrulama/etiketleme-formu.html` | ✔ **Tamamlandı, 29 Kas 2026** — §14. Fleiss κ = 0,837, eşik geçildi |
 | Zorluk uyumu (60 olay, kolay/orta) | Ön kayıtta bir değerlendirici (Z1); **fiilen iki (B, C)** | `tests/deney5/dogrulama/zorluk-formu.html` | ✔ **Tamamlandı, 28 Kas 2026** — §13 |
 | Zorluk, araştırmacı (455 olay) | Araştırmacı | `tests/deney5/dogrulama/arastirmaci-zorluk-formu.html` | Doldurulmadı. §13.6'ya göre **artık zorunlu değil** |
 
@@ -587,9 +587,8 @@ sabitlenmiştir. Hesap betiği `scripts/deney5_kappa.py` yanıtlar gelmeden
 yazılmış ve commit'lenmiştir (`0d61881`) — yani eşik, sonuç görülerek
 ayarlanamaz.
 
-Zorluk uyumu §13'tedir. **Etiket uyumu henüz gelmediği için bu belgedeki
-doğruluk değerleri, referans etiketlerin doğru olduğu varsayımına
-dayanmaktadır.** Etiket κ'sı geldiğinde §14 olarak eklenecektir.
+Zorluk uyumu §13'te, etiket uyumu §14'tedir. Etiket uyumu ön kayıt
+eşiğini geçmiştir; korpus ana deneyde kullanılabilir.
 
 ---
 
@@ -736,3 +735,58 @@ gerektirir: **ön çalışmanın kolay/orta ayrımı tek değerlendiricinin
 yargısıdır; aynı tür bir ayrım, Deney 5'te iki bağımsız değerlendirici
 tarafından güvenilir biçimde yeniden üretilememiştir.** Ön çalışmanın üç bantlı
 sonuçları (Şekil 1) tezde kalır, bu şerhle birlikte.
+
+---
+
+## 14. Etiket uyumu — sınıf etiketleri (29 Kasım 2026)
+
+**Kaynak:** `tests/deney5/dogrulama/yanitlar-B.txt`, `yanitlar-C.txt`
+(kullanıcının 29 Kasım'da ilettiği form çıktıları; kullanıcı yanıtların
+iki gerçek kişiye ait olduğunu beyan etti) → ön kayıtlı betik
+`scripts/deney5_kappa.py --yalnizca etiket` (commit `0d61881`, yanıtlardan
+önce yazıldı, değiştirilmedi) → `tests/deney5/dogrulama/kappa-sonuclar.json`.
+
+| | κ | %95 GA | Ham uyum | Landis & Koch |
+|---|---|---|---|---|
+| Referans – B | 0,900 | 0,832–0,955 | %91,4 (96/105) | neredeyse tam |
+| Referans – C | 0,822 | 0,742–0,899 | %84,8 (89/105) | neredeyse tam |
+| B – C | 0,789 | 0,699–0,875 | %81,9 (86/105) | önemli |
+| **Fleiss (üçlü)** | **0,837** | **0,774–0,895** | — | **neredeyse tam** |
+
+Üçü aynı 83 olay, ikisi aynı 22, üçü farklı 0. Oturumlar: B 466 sn, C 776 sn.
+
+**Eşik denetimi (ön kayıt §6.3, bağlayıcı):** Fleiss κ = 0,837 ≥ 0,70 →
+**GEÇTİ.** Korpus ana deneyde kullanılır; manşet %86,4 bu koşulu sağlar.
+GA'nın alt sınırı (0,774) da eşiğin üstündedir.
+
+**Sınıf dökümü (referansla aynı):** B en düşük `odeme` 11/15, C en düşük
+`uyelik_sorgu` 8/15 ve `randevu_talebi` 10/15.
+
+### 14.1 İki değerlendiricinin birlikte referanstan ayrıldığı 3 olay
+
+| Olay | Mesaj | Referans | B | C | Model |
+|---|---|---|---|---|---|
+| D5K-304-3 | Uzaktan takip seçeneği var mı? | uyelik_sorgu | program_bilgi | program_bilgi | program_bilgi |
+| D5K-308-3 | Turnike hata verdi, bakar mısınız? | uyelik_sorgu | diger | diger | diger |
+| D5K-408-1 | Gündüz gelebilirim, uygun seçenek var mı? | fiyat_sorgu | randevu_talebi | randevu_talebi | randevu_talebi |
+
+Üçünde de model değerlendiricilerle aynı karardadır; bu olaylarda referans
+etiket muhtemelen hatalıdır ve modelin doğruluğu bu ölçüde **düşük**
+gösterilmiştir. Ön kayıt yeniden etiketleme öngörmediği için **referans
+değiştirilmemiştir**; değerler olduğu gibi raporlanır.
+
+### 14.2 Betimsel — model ve değerlendiriciler (ön kayıt dışı)
+
+Kaynak: `scripts/deney5_etiket_model.py` → `tests/deney5/dogrulama/etiket-model.json`.
+
+- Aynı 105 olayda ham uyum: model–referans 90, model–B 88, model–C 91;
+  referans–B 96, referans–C 89, B–C 86.
+- Modelin referanstan ayrıldığı 15 olayın 8'inde en az bir değerlendirici,
+  3'ünde ikisi de modelle aynı karardadır.
+- `uyelik_sorgu` (15 olay): referansla aynı karar B 13, C 8, model 7. C de
+  bu sınıfın mesajlarını fiyat (3), diger (2), program (1) ve iptal (1)
+  sınıflarına vermiştir. Modelin bu sınıftaki zayıflığının bir kısmı bir
+  insanın da yaşadığı sınır belirsizliğidir; §4'teki "sınıf tanımı
+  bitişikliği" okumasıyla tutarlıdır. Bu, modelin hatasını ortadan
+  kaldırmaz: B aynı mesajlarda 13/15 referansla uyuşmuştur.
+

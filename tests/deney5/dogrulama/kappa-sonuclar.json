@@ -1,0 +1,299 @@
+{
+ "tekrar": 10000,
+ "tohum": 42,
+ "etiket": {
+  "n": 105,
+  "ikili": {
+   "A-B": {
+    "kappa": 0.8999999999999998,
+    "ham": 0.9142857142857143,
+    "beklenen": 0.14285714285714285,
+    "uyusan": 96,
+    "n": 105,
+    "bant": "neredeyse tam",
+    "ga": [
+     0.8320537428023032,
+     0.9553002466345133
+    ]
+   },
+   "A-C": {
+    "kappa": 0.8222222222222221,
+    "ham": 0.8476190476190476,
+    "beklenen": 0.14285714285714285,
+    "uyusan": 89,
+    "n": 105,
+    "bant": "neredeyse tam",
+    "ga": [
+     0.7419299678025095,
+     0.8987577738433666
+    ]
+   },
+   "B-C": {
+    "kappa": 0.7886204704386522,
+    "ham": 0.819047619047619,
+    "beklenen": 0.14394557823129253,
+    "uyusan": 86,
+    "n": 105,
+    "bant": "onemli",
+    "ga": [
+     0.6993948132852634,
+     0.8746200607902734
+    ]
+   }
+  },
+  "fleiss": {
+   "kappa": 0.8366375144386036,
+   "Pbar": 0.8603174603174603,
+   "Pe": 0.14495338876291258,
+   "bant": "neredeyse tam",
+   "N": 105,
+   "n": 3,
+   "ga": [
+    0.7743420987480596,
+    0.8952123197765725
+   ]
+  },
+  "ucu_ayni": 83,
+  "ikisi_ayni": 22,
+  "ucu_farkli": 0,
+  "sinif_dokumu": {
+   "randevu_talebi": {
+    "olay": 15,
+    "B_uyusan": 15,
+    "C_uyusan": 10
+   },
+   "randevu_iptal": {
+    "olay": 15,
+    "B_uyusan": 13,
+    "C_uyusan": 13
+   },
+   "uyelik_sorgu": {
+    "olay": 15,
+    "B_uyusan": 13,
+    "C_uyusan": 8
+   },
+   "fiyat_sorgu": {
+    "olay": 15,
+    "B_uyusan": 14,
+    "C_uyusan": 13
+   },
+   "program_bilgi": {
+    "olay": 15,
+    "B_uyusan": 15,
+    "C_uyusan": 15
+   },
+   "odeme": {
+    "olay": 15,
+    "B_uyusan": 11,
+    "C_uyusan": 15
+   },
+   "diger": {
+    "olay": 15,
+    "B_uyusan": 15,
+    "C_uyusan": 15
+   }
+  },
+  "uyusmazliklar": [
+   {
+    "olay_id": "D5K-207-1",
+    "metin": "Salı günü tatilde olacağım.",
+    "A": "randevu_iptal",
+    "B": "randevu_iptal",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "dogrulama"
+   },
+   {
+    "olay_id": "D5K-213-3",
+    "metin": "İptal için süre ne kadar?",
+    "A": "randevu_iptal",
+    "B": "randevu_iptal",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5T-303",
+    "metin": "Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?",
+    "A": "uyelik_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "fiyat_sorgu",
+    "bant": "standart",
+    "bolme": "dogrulama"
+   },
+   {
+    "olay_id": "D5K-109-3",
+    "metin": "Yediden sonra boş yeriniz var mı?",
+    "A": "randevu_talebi",
+    "B": "randevu_talebi",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "test"
+   },
+   {
+    "olay_id": "D5K-407-2",
+    "metin": "Listeyi gönderebilir misiniz lütfen?",
+    "A": "fiyat_sorgu",
+    "B": "fiyat_sorgu",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "test"
+   },
+   {
+    "olay_id": "D5K-408-1",
+    "metin": "Gündüz gelebilirim, uygun seçenek var mı?",
+    "A": "fiyat_sorgu",
+    "B": "randevu_talebi",
+    "C": "randevu_talebi",
+    "bant": "standart",
+    "bolme": "dogrulama"
+   },
+   {
+    "olay_id": "D5K-115-3",
+    "metin": "Bugüne bakabilir misiniz acaba?",
+    "A": "randevu_talebi",
+    "B": "randevu_talebi",
+    "C": "program_bilgi",
+    "bant": "standart",
+    "bolme": "test"
+   },
+   {
+    "olay_id": "D5T-619",
+    "metin": "bireysel fis istemiyorum sirket vergi numaramiza kesebilir misiniz",
+    "A": "odeme",
+    "B": "fiyat_sorgu",
+    "C": "odeme",
+    "bant": "zor",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-212-4",
+    "metin": "isler yogn ara vericem",
+    "A": "randevu_iptal",
+    "B": "uyelik_sorgu",
+    "C": "randevu_iptal",
+    "bant": "zor",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-320-2",
+    "metin": "O gün imzaladığımız evrağın kopyası lazım.",
+    "A": "uyelik_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5T-114",
+    "metin": "Cuma günü ofisten izin aldım ve o günü spora ayırmayı planlıyorum.",
+    "A": "randevu_talebi",
+    "B": "randevu_talebi",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-209-3",
+    "metin": "Sınavım var, ara verelim.",
+    "A": "randevu_iptal",
+    "B": "uyelik_sorgu",
+    "C": "randevu_iptal",
+    "bant": "standart",
+    "bolme": "test"
+   },
+   {
+    "olay_id": "D5K-611-1",
+    "metin": "Taksidimi birkaç gün gecikmeli yatırabilirim.",
+    "A": "odeme",
+    "B": "fiyat_sorgu",
+    "C": "odeme",
+    "bant": "standart",
+    "bolme": "test"
+   },
+   {
+    "olay_id": "D5K-310-4",
+    "metin": "donem bitiyo sartlar degsti mi",
+    "A": "uyelik_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "fiyat_sorgu",
+    "bant": "zor",
+    "bolme": "test"
+   },
+   {
+    "olay_id": "D5T-111",
+    "metin": "Ortopedi doktorum skolyozum için başlangıçta bir eğitmenle postür analizi yapmamı önerdi.",
+    "A": "randevu_talebi",
+    "B": "randevu_talebi",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-304-3",
+    "metin": "Uzaktan takip seçeneği var mı?",
+    "A": "uyelik_sorgu",
+    "B": "program_bilgi",
+    "C": "program_bilgi",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-604-4",
+    "metin": "faturmi mail olark alabilr miyim",
+    "A": "odeme",
+    "B": "fiyat_sorgu",
+    "C": "odeme",
+    "bant": "zor",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-308-3",
+    "metin": "Turnike hata verdi, bakar mısınız?",
+    "A": "uyelik_sorgu",
+    "B": "diger",
+    "C": "diger",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-120-3",
+    "metin": "Eşimle beraber geleceğiz.",
+    "A": "randevu_talebi",
+    "B": "randevu_talebi",
+    "C": "diger",
+    "bant": "zor",
+    "bolme": "dogrulama"
+   },
+   {
+    "olay_id": "D5K-306-1",
+    "metin": "Aile paketiniz mevcut mu?",
+    "A": "uyelik_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "fiyat_sorgu",
+    "bant": "standart",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-605-4",
+    "metin": "kayt ucretni nakt verebilr miyim",
+    "A": "odeme",
+    "B": "fiyat_sorgu",
+    "C": "odeme",
+    "bant": "zor",
+    "bolme": "egitim"
+   },
+   {
+    "olay_id": "D5K-314-2",
+    "metin": "Doktor spor yasakladı, süreyi saklayalım.",
+    "A": "uyelik_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "randevu_iptal",
+    "bant": "standart",
+    "bolme": "dogrulama"
+   }
+  ],
+  "sure_B": "466",
+  "sure_C": "776"
+ }
+}

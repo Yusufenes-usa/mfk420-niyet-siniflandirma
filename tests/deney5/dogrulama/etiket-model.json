@@ -1,0 +1,187 @@
+{
+ "uretici": "scripts/deney5_etiket_model.py",
+ "not": "Betimsel, on kayit disi. 105 olay.",
+ "teknik_hata_orneklemde": [],
+ "ham_uyum": {
+  "referans_B": 96,
+  "referans_C": 89,
+  "B_C": 86,
+  "model_referans": 90,
+  "model_B": 88,
+  "model_C": 91
+ },
+ "ikisi_birlikte_referanstan_ayrilan": [
+  {
+   "olay_id": "D5K-304-3",
+   "metin": "Uzaktan takip seçeneği var mı?",
+   "referans": "uyelik_sorgu",
+   "B": "program_bilgi",
+   "C": "program_bilgi",
+   "model": "program_bilgi"
+  },
+  {
+   "olay_id": "D5K-308-3",
+   "metin": "Turnike hata verdi, bakar mısınız?",
+   "referans": "uyelik_sorgu",
+   "B": "diger",
+   "C": "diger",
+   "model": "diger"
+  },
+  {
+   "olay_id": "D5K-408-1",
+   "metin": "Gündüz gelebilirim, uygun seçenek var mı?",
+   "referans": "fiyat_sorgu",
+   "B": "randevu_talebi",
+   "C": "randevu_talebi",
+   "model": "randevu_talebi"
+  }
+ ],
+ "model_hatalari": {
+  "adet": 15,
+  "en_az_bir_degerlendirici_modelle_ayni": 8,
+  "iki_degerlendirici_de_modelle_ayni": 3,
+  "liste": [
+   {
+    "olay_id": "D5K-115-3",
+    "metin": "Bugüne bakabilir misiniz acaba?",
+    "referans": "randevu_talebi",
+    "model": "program_bilgi",
+    "B": "randevu_talebi",
+    "C": "program_bilgi"
+   },
+   {
+    "olay_id": "D5K-208-1",
+    "metin": "Mert hocayla dersi hafta sonuna alalım.",
+    "referans": "randevu_iptal",
+    "model": "randevu_talebi",
+    "B": "randevu_iptal",
+    "C": "randevu_iptal"
+   },
+   {
+    "olay_id": "D5K-212-4",
+    "metin": "isler yogn ara vericem",
+    "referans": "randevu_iptal",
+    "model": "diger",
+    "B": "uyelik_sorgu",
+    "C": "randevu_iptal"
+   },
+   {
+    "olay_id": "D5K-220-2",
+    "metin": "Benimki yerine başka hocayla devam edelim.",
+    "referans": "randevu_iptal",
+    "model": "randevu_talebi",
+    "B": "randevu_iptal",
+    "C": "randevu_iptal"
+   },
+   {
+    "olay_id": "D5K-304-3",
+    "metin": "Uzaktan takip seçeneği var mı?",
+    "referans": "uyelik_sorgu",
+    "model": "program_bilgi",
+    "B": "program_bilgi",
+    "C": "program_bilgi"
+   },
+   {
+    "olay_id": "D5K-306-1",
+    "metin": "Aile paketiniz mevcut mu?",
+    "referans": "uyelik_sorgu",
+    "model": "fiyat_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "fiyat_sorgu"
+   },
+   {
+    "olay_id": "D5K-308-3",
+    "metin": "Turnike hata verdi, bakar mısınız?",
+    "referans": "uyelik_sorgu",
+    "model": "diger",
+    "B": "diger",
+    "C": "diger"
+   },
+   {
+    "olay_id": "D5K-314-2",
+    "metin": "Doktor spor yasakladı, süreyi saklayalım.",
+    "referans": "uyelik_sorgu",
+    "model": "diger",
+    "B": "uyelik_sorgu",
+    "C": "randevu_iptal"
+   },
+   {
+    "olay_id": "D5K-316-2",
+    "metin": "Bitince devam etmeyeceğim, bilginiz olsun.",
+    "referans": "uyelik_sorgu",
+    "model": "diger",
+    "B": "uyelik_sorgu",
+    "C": "uyelik_sorgu"
+   },
+   {
+    "olay_id": "D5K-320-2",
+    "metin": "O gün imzaladığımız evrağın kopyası lazım.",
+    "referans": "uyelik_sorgu",
+    "model": "diger",
+    "B": "uyelik_sorgu",
+    "C": "diger"
+   },
+   {
+    "olay_id": "D5K-407-2",
+    "metin": "Listeyi gönderebilir misiniz lütfen?",
+    "referans": "fiyat_sorgu",
+    "model": "diger",
+    "B": "fiyat_sorgu",
+    "C": "diger"
+   },
+   {
+    "olay_id": "D5K-408-1",
+    "metin": "Gündüz gelebilirim, uygun seçenek var mı?",
+    "referans": "fiyat_sorgu",
+    "model": "randevu_talebi",
+    "B": "randevu_talebi",
+    "C": "randevu_talebi"
+   },
+   {
+    "olay_id": "D5K-410-4",
+    "metin": "sirketmizle protokol varmi",
+    "referans": "fiyat_sorgu",
+    "model": "diger",
+    "B": "fiyat_sorgu",
+    "C": "fiyat_sorgu"
+   },
+   {
+    "olay_id": "D5T-303",
+    "metin": "Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?",
+    "referans": "uyelik_sorgu",
+    "model": "fiyat_sorgu",
+    "B": "uyelik_sorgu",
+    "C": "fiyat_sorgu"
+   },
+   {
+    "olay_id": "D5T-317",
+    "metin": "gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim",
+    "referans": "uyelik_sorgu",
+    "model": "diger",
+    "B": "uyelik_sorgu",
+    "C": "uyelik_sorgu"
+   }
+  ]
+ },
+ "uyelik_sorgu": {
+  "olay": 15,
+  "referansla_ayni": {
+   "B": 13,
+   "C": 8,
+   "model": 7
+  },
+  "C_secimleri": {
+   "uyelik_sorgu": 8,
+   "program_bilgi": 1,
+   "fiyat_sorgu": 3,
+   "diger": 2,
+   "randevu_iptal": 1
+  },
+  "model_secimleri": {
+   "uyelik_sorgu": 7,
+   "program_bilgi": 1,
+   "fiyat_sorgu": 2,
+   "diger": 5
+  }
+ }
+}
