@@ -689,8 +689,10 @@ onlar çıkarılınca κ daha da düşüyor.
 
 ### 13.5 Yorum — iki bağımsız kanıt aynı yeri gösteriyor
 
-1. **Mekanik kanıt (ön kayıt §4.4):** O1–O6 cetveli `zor` bandını ayırıyor
-   (ortalama puan 2,45) ama `kolay` (0,38) ile `orta`yı (0,51) ayırmıyor.
+1. **Mekanik kanıt (ön kayıt §4.2, ön çalışmanın 281 olayı):** O1–O6
+   cetveli elle verilen `zor` etiketini ayırıyor (ortalama puan 2,45) ama
+   `kolay` (0,38) ile `orta`yı (0,51) ayırmıyor. (29 Kas: hangi kümede
+   ölçüldüğü eklendi; bu, Deney 5 korpusunun değil ön çalışmanın değeridir.)
 2. **İnsan kanıtı (bu bölüm):** iki bağımsız değerlendirici aynı ölçütle
    `kolay`/`orta` ayrımında κ = 0,321 düzeyinde uyuşuyor.
 

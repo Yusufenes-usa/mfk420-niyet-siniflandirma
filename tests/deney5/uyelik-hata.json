@@ -1,0 +1,308 @@
+{
+ "uretici": "scripts/deney5_uyelik_hata.py",
+ "not": "Betimsel, on kayit disi.",
+ "olay": 100,
+ "hata": 44,
+ "hedef": {
+  "diger": 26,
+  "fiyat_sorgu": 15,
+  "program_bilgi": 2,
+  "randevu_iptal": 1
+ },
+ "esik_alti": 35,
+ "esik_ustu_hedef": {
+  "fiyat_sorgu": 7,
+  "diger": 2
+ },
+ "bant": {
+  "zor": 16,
+  "standart": 28
+ },
+ "hatali_tohum_grubu": 15,
+ "toplam_tohum_grubu": 20,
+ "en_az_4_hatali_grup": 7,
+ "en_az_4_hatali_gruptaki_hata": 30,
+ "grup_basina_hata": {
+  "D5T-316": 5,
+  "D5T-320": 5,
+  "D5T-303": 4,
+  "D5T-304": 4,
+  "D5T-305": 4,
+  "D5T-314": 4,
+  "D5T-319": 4,
+  "D5T-306": 3,
+  "D5T-309": 3,
+  "D5T-308": 2,
+  "D5T-310": 2,
+  "D5T-307": 1,
+  "D5T-312": 1,
+  "D5T-318": 1,
+  "D5T-317": 1
+ },
+ "hatalar": [
+  {
+   "olay_id": "D5K-303-1",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.85,
+   "metin": "Hangi paketleriniz bulunuyor?"
+  },
+  {
+   "olay_id": "D5K-303-3",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "Paket çeşitlerini öğrenebilir miyim?"
+  },
+  {
+   "olay_id": "D5K-303-4",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.9,
+   "metin": "hangi paketlr var sizde"
+  },
+  {
+   "olay_id": "D5K-304-1",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.55,
+   "metin": "Uzaktan takip paketiniz var mı?"
+  },
+  {
+   "olay_id": "D5K-304-3",
+   "tahmin": "program_bilgi",
+   "guven": 0.55,
+   "metin": "Uzaktan takip seçeneği var mı?"
+  },
+  {
+   "olay_id": "D5K-304-4",
+   "tahmin": "diger",
+   "guven": 0.4,
+   "metin": "uzaktn takip seceneg varmi"
+  },
+  {
+   "olay_id": "D5K-305-1",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.8,
+   "metin": "Öğrencilere özel paket var mı?"
+  },
+  {
+   "olay_id": "D5K-305-2",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "Üniversite öğrencisiyim, seçeneğiniz var mı?"
+  },
+  {
+   "olay_id": "D5K-305-3",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.8,
+   "metin": "Öğrenci paketi bulunuyor mu?"
+  },
+  {
+   "olay_id": "D5K-306-1",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "Aile paketiniz mevcut mu?"
+  },
+  {
+   "olay_id": "D5K-306-3",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.8,
+   "metin": "Aile paketi bulunuyor mu?"
+  },
+  {
+   "olay_id": "D5K-307-3",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "Paket kaç ay?"
+  },
+  {
+   "olay_id": "D5K-308-3",
+   "tahmin": "diger",
+   "guven": 0.9,
+   "metin": "Turnike hata verdi, bakar mısınız?"
+  },
+  {
+   "olay_id": "D5K-309-2",
+   "tahmin": "randevu_iptal",
+   "guven": 0.6,
+   "metin": "Bu haftayı şimdilik dondurun."
+  },
+  {
+   "olay_id": "D5K-309-3",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "Bir ay dondurabilir miyiz?"
+  },
+  {
+   "olay_id": "D5K-309-4",
+   "tahmin": "diger",
+   "guven": 0.55,
+   "metin": "memlkete gidicem surem yanmasn"
+  },
+  {
+   "olay_id": "D5K-310-1",
+   "tahmin": "diger",
+   "guven": 0.4,
+   "metin": "Yeni dönem şartlarında değişiklik var mı?"
+  },
+  {
+   "olay_id": "D5K-310-3",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "Yenilemede bir fark var mı?"
+  },
+  {
+   "olay_id": "D5K-312-3",
+   "tahmin": "diger",
+   "guven": 0.3,
+   "metin": "Ekstra işlem gerekiyor mu?"
+  },
+  {
+   "olay_id": "D5K-314-2",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "Doktor spor yasakladı, süreyi saklayalım."
+  },
+  {
+   "olay_id": "D5K-314-3",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "Ameliyat oldum, dondurabilir miyiz?"
+  },
+  {
+   "olay_id": "D5K-314-4",
+   "tahmin": "diger",
+   "guven": 0.55,
+   "metin": "45 gun sporr yasak surem dursun"
+  },
+  {
+   "olay_id": "D5K-316-1",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "Dönem sonunda yenilemeyeceğim."
+  },
+  {
+   "olay_id": "D5K-316-2",
+   "tahmin": "diger",
+   "guven": 0.2,
+   "metin": "Bitince devam etmeyeceğim, bilginiz olsun."
+  },
+  {
+   "olay_id": "D5K-316-3",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "Dönem sonunda uzatmayacağım."
+  },
+  {
+   "olay_id": "D5K-316-4",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "donem bitnce uzatmycam"
+  },
+  {
+   "olay_id": "D5K-318-4",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "kalan ders bide yeni paket ne kadr"
+  },
+  {
+   "olay_id": "D5K-319-2",
+   "tahmin": "diger",
+   "guven": 0.35,
+   "metin": "Devam etmeyeceğim, arkadaşıma geçsin."
+  },
+  {
+   "olay_id": "D5K-319-3",
+   "tahmin": "diger",
+   "guven": 0.55,
+   "metin": "Haklarımı devredebilir miyiz?"
+  },
+  {
+   "olay_id": "D5K-319-4",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "devm etmek istemiyorm arkdasima versem"
+  },
+  {
+   "olay_id": "D5K-320-1",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "Sözleşmemin aynısını gönderir misiniz?"
+  },
+  {
+   "olay_id": "D5K-320-2",
+   "tahmin": "diger",
+   "guven": 0.9,
+   "metin": "O gün imzaladığımız evrağın kopyası lazım."
+  },
+  {
+   "olay_id": "D5K-320-3",
+   "tahmin": "diger",
+   "guven": 0.45,
+   "metin": "Sözleşmemin aynısını atar mısınız?"
+  },
+  {
+   "olay_id": "D5K-320-4",
+   "tahmin": "diger",
+   "guven": 0.3,
+   "metin": "o gun imzladigmiz belgnin aynsi"
+  },
+  {
+   "olay_id": "D5T-303",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.7,
+   "metin": "Salonunuzda hangi üyelik ve özel ders paketleri bulunuyor?"
+  },
+  {
+   "olay_id": "D5T-304",
+   "tahmin": "program_bilgi",
+   "guven": 0.6,
+   "metin": "Eğitmenlerle uzaktan takip içeren online üyelik paketiniz var mı?"
+  },
+  {
+   "olay_id": "D5T-305",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.7,
+   "metin": "Üniversite öğrencileri için özel bir üyelik seçeneğiniz mevcut mu?"
+  },
+  {
+   "olay_id": "D5T-306",
+   "tahmin": "fiyat_sorgu",
+   "guven": 0.6,
+   "metin": "Eşler veya aile bireyleri için ortak üyelik paketiniz var mı?"
+  },
+  {
+   "olay_id": "D5T-308",
+   "tahmin": "diger",
+   "guven": 0.3,
+   "metin": "Az önce turnikeden QR kod okuturken sistem hata verdi ve geçiş yapamadım."
+  },
+  {
+   "olay_id": "D5T-314",
+   "tahmin": "diger",
+   "guven": 0.45,
+   "metin": "Ameliyat sonrası doktorum en az kırk beş gün spor yapma dedi, bu süreyi kurtarabilir miyiz?"
+  },
+  {
+   "olay_id": "D5T-316",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "donem bitince uyeligi yenilemiycem bilgniz olsun"
+  },
+  {
+   "olay_id": "D5T-317",
+   "tahmin": "diger",
+   "guven": 0.55,
+   "metin": "gecen ay askiya aldigim hesabimi pazartesi tekrar aktif edelim"
+  },
+  {
+   "olay_id": "D5T-319",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "ben artik devam etmek istemiyorum kalan haklarimi arkadasima devredebilir miyiz"
+  },
+  {
+   "olay_id": "D5T-320",
+   "tahmin": "diger",
+   "guven": 0.6,
+   "metin": "benimkinin kopyasini kayboldu o gun imzaladigimiz evragin aynisini atabilir misiniz"
+  }
+ ]
+}
