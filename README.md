@@ -45,13 +45,18 @@ vardır.
 | Adım | Commit | Tarih |
 |---|---|---|
 | Ön kayıt ve zorluk cetveli | `dac5897` | 27.11.2026 10:55 |
-| 140 tohum mesaj | `5378a96` | 27.11.2026 10:58 |
+| Tohum dosyası iskeleti | `5378a96` | 27.11.2026 10:58 |
+| 140 tohum mesajı yazıldı | `37d6f89` | 27.11.2026 14:33 |
 | 700 olaylık korpus | `a67c90b` | 27.11.2026 14:54 |
 | Grup bazlı bölme | `c8b1c9a` | 27.11.2026 15:00 |
 | κ hesap betiği (yanıtlardan önce) | `aa6b925` | 27.11.2026 15:40 |
 | Dil modeli tahminleri | `d308b14` | 27.11.2026 15:47 |
 | Zorluk formu yanıtları | `a1413a6` | 28.11.2026 21:41 |
 | Etiket formu yanıtları | `aebd6df` | 29.11.2026 05:57 |
+
+İskelet commit'i (`5378a96`) 140 satırın `olay_id`, `sinif`, `hedef_zorluk` ve
+eksen kolonlarını içerir; `metin` kolonu boştur. Tohum mesajlarının kendisi
+`37d6f89` ile yazılmıştır. İkisi de korpus üretiminden (`a67c90b`) öncedir.
 
 Bu depo, araştırmanın gizli tutulan ana deposundan yalnızca bu depodaki yollar
 süzülerek türetilmiştir. Commit tarihleri ve sırası korunmuş, commit kimlikleri
