@@ -1,0 +1,17 @@
+# Gizli bilgi — hiçbir koşulda commit edilmez
+.env
+.env.*
+*.pem
+*.key
+
+# Üretilen / kurulan dosyalar
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+node_modules/
+venv/
+.venv/
+
+# İşletim sistemi artıkları
+.DS_Store
+Thumbs.db
