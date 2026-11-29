@@ -1,0 +1,99 @@
+# Türkçe müşteri mesajlarında niyet sınıflandırma — ölçeklendirilmiş korpus deneyi
+
+Bu depo, İstanbul Gedik Üniversitesi Bilgisayar Mühendisliği bitirme projesinden
+üretilen makalenin veri ve analiz dosyalarını içerir. Konusu, bir spor salonu
+için kurulan n8n tabanlı CRM otomasyonundaki büyük dil modeli sınıflandırıcısının
+yedi niyet sınıfında, kural tabanlı bir çözüm ve beş klasik makine öğrenmesi
+yöntemiyle aynı korpus üzerinde karşılaştırılmasıdır.
+
+Yazar: Yusuf Enes Öztürk · Danışman: Dr. Öğr. Üyesi Turgut Pura
+
+**Veri sentetiktir ve gerçek kişi verisi içermez.** Tohum mesajları araştırmacı
+yazmış, varyantlar bu tohumlardan dil modeli desteğiyle türetilmiştir.
+
+## İçerik
+
+| Yol | İçerik |
+|---|---|
+| `docs/deney5-on-kayit.md` | Ön kayıt: hipotezler (H1–H4), ölçütler, bağlayıcı karar tablosu, kurulmayacak cümleler |
+| `docs/deney5-sonuclari.md` | Sonuç raporu, ön kayıttan sapmalar dâhil |
+| `docs/istem-v1.md` | Sınıflandırıcının dondurulmuş istemi ve yedi sınıfın tanımı |
+| `tests/deney5/tohum.tsv` | 140 tohum mesaj (araştırmacı yazımı) |
+| `tests/deney5/korpus-700.tsv` | 700 olaylık korpus (140 tohum + 560 varyant) |
+| `tests/deney5/uretim-istemi.md` | Varyant üretim protokolü |
+| `tests/deney5/bolme.json` | Grup bazlı 70/15/15 bölme (490 / 105 / 105) |
+| `tests/deney5/model-tahminler.tsv` | Dil modelinin 700 tahmini ve beyan ettiği güven |
+| `tests/deney5/sonuclar.json`, `ml-sonuclar.json` | Bütün metrikler ve güven aralıkları |
+| `tests/deney5/*.json` (diğer) | Betimsel analizler: eşli tablo, zorluk bantları, O6 duyarlılığı, tohum–varyant karşılaştırması, `uyelik_sorgu` hataları, eylem sınıfları karışması |
+| `tests/deney5/olcum-*.{csv,json}` | Parti düzeyinde süre, token ve maliyet kaydı |
+| `tests/deney5/dogrulama/` | Bağımsız doğrulama örneklemleri, formlar ve ham yanıtlar |
+| `tests/temel-cizgi/tahminler-dondurulmus.tsv` | Ön çalışmanın 200 olaylık kümesinde model ve kural tabanlı çözümün tahminleri |
+| `db/003_test_kumesi.sql`, `db/006_sert_vakalar.sql` | Ön çalışmanın 281 olayı (geliştirme ve dondurulmuş küme) |
+| `db/015_*.sql`, `db/016_*.sql` | Korpusun canlı sisteme beslenmesi ve tahminlerin okunması |
+| `scripts/` | Zorluk cetveli, kural tabanlı çözüm, bölme, klasik yöntemler, metrikler, κ hesapları ve şekiller |
+| `analysis/` | Makalenin şekilleri ve deney akış şeması |
+
+**Değerlendirici adları.** Doğrulama dosyalarındaki `B` ve `C`, makalede D1 ve
+D2 olarak anılır. Yanıtlar anonimdir; dosyalarda yalnızca harf ve zaman damgası
+vardır.
+
+## Ön kayıt zinciri
+
+Ön kayıt belgesi veri üretilmeden önce işlenmiştir. Sürüm geçmişindeki sıra
+(UTC):
+
+| Adım | Commit | Tarih |
+|---|---|---|
+| Ön kayıt ve zorluk cetveli | `fbb1cbb` | 27.11.2026 10:55 |
+| 140 tohum mesaj | `711ac42` | 27.11.2026 10:58 |
+| 700 olaylık korpus | `aa27a85` | 27.11.2026 14:54 |
+| Grup bazlı bölme | `d49e5cb` | 27.11.2026 15:00 |
+| κ hesap betiği (yanıtlardan önce) | `3c05eed` | 27.11.2026 15:40 |
+| Dil modeli tahminleri | `f24ac6c` | 27.11.2026 15:47 |
+| Zorluk formu yanıtları | `ba2dc86` | 28.11.2026 21:41 |
+| Etiket formu yanıtları | `66cc338` | 29.11.2026 05:57 |
+
+Bu depo, araştırmanın gizli tutulan ana deposundan yalnızca yukarıdaki yollar
+süzülerek türetilmiştir. Commit tarihleri ve sırası korunmuş, commit kimlikleri
+yenilenmiştir.
+
+## Yeniden üretim
+
+Gereken: Python 3, `numpy`, `scikit-learn`. Bütün rastgele adımlarda tohum 42,
+güven aralıklarında 10 000 tekrarlı yeniden örnekleme kullanılır.
+
+```bash
+python3 scripts/deney5_ml.py --kesifsel           # beş klasik yöntem + kural tabanlı çözüm
+python3 scripts/deney5_metrik.py                  # dil modeli metrikleri, kalibrasyon, eşik taraması
+python3 scripts/deney5_kappa.py --yalnizca etiket # etiket uyumu (ön kayıtlı betik)
+python3 scripts/deney5_zorluk_uyum_bc.py          # kolay/orta uyumu
+python3 scripts/deney5_esli_temel.py
+python3 scripts/deney5_eylem_karisma.py
+python3 scripts/deney5_zorluk_ga.py
+python3 scripts/deney5_o6_duyarlilik.py
+python3 scripts/deney5_kesifsel_kaynak.py
+python3 scripts/deney5_uyelik_hata.py
+python3 scripts/deney5_olcum_ozet.py
+```
+
+Bu komutlar 29 Kasım 2026'da Python 3.13, scikit-learn 1.9.1 ve numpy 2.5.3 ile
+çalıştırılmış; `tests/deney5/` altındaki sonuç dosyalarını birebir aynı
+üretmiştir.
+
+## Yeniden üretilemeyen adımlar
+
+- **Varyant üretimi** bir sohbet oturumunda yapılmıştır; bit düzeyinde yeniden
+  üretilemez. Üretim protokolü `tests/deney5/uretim-istemi.md` içindedir.
+- **Dil modeli koşusu** canlı API çağrısıdır; tahminler
+  `tests/deney5/model-tahminler.tsv` dosyasında saklanır ve metrikler bu
+  dosyadan hesaplanır.
+- **Korpus denetiminin 11. kontrolü** ve zorluk cetvelinin kalibrasyon raporu,
+  ön çalışmanın 281 olayını JSON olarak bekler. Bu olaylar
+  `db/003_test_kumesi.sql` ve `db/006_sert_vakalar.sql` içindedir.
+
+## Kapsam dışı
+
+İş akışı tanımları bu depoda yoktur, çünkü işletmeye ait kimlik bilgileri
+taşırlar. Sistem testleri (hata enjeksiyonu, eşzamanlılık) ve ön çalışmanın
+etiketleyiciler arası uyum ölçümü de bu deponun kapsamı dışındadır; sonuçları
+makalede raporlanmıştır.
