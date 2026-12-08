@@ -1,0 +1,345 @@
+{
+  "uretici": "scripts/makale_icice_cv.py",
+  "not": "On kayit disi saglamlik analizi. Danisman geri bildiriminin 7. maddesi. Hiperparametreler yalnizca ic donguda secilir; grup yapisi iki donguda de korunur. Manset sonuc ve karar tablosu degismez.",
+  "duzen": {
+    "dis_kat": 5,
+    "ic_kat": 3,
+    "grup": "tohum_id",
+    "olcut": "f1_macro",
+    "bootstrap": 10000,
+    "tohum": 42,
+    "n": 595,
+    "grup_sayisi": 119
+  },
+  "yontemler": [
+    {
+      "yontem": "TF-IDF(sozcuk)+NB",
+      "icice_dogruluk": 0.4722689075630252,
+      "icice_dogruluk_ga": [
+        0.4319327731092437,
+        0.5126050420168067
+      ],
+      "icice_makro_f1": 0.4701584250776278,
+      "icice_makro_f1_ga": [
+        0.42906621430222736,
+        0.5088343295795783
+      ],
+      "sabit_dogruluk": 0.44537815126050423,
+      "sabit_makro_f1": 0.43640943095652857,
+      "sabit_makro_f1_ga": [
+        0.3962906609691104,
+        0.47443912718727244
+      ],
+      "makro_f1_kazanci": 0.03374899412109922,
+      "katlarda_secilen": [
+        {
+          "c__alpha": 0.01,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__alpha": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__alpha": 0.01,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__alpha": 0.01,
+          "v__min_df": 2,
+          "v__ngram_range": [
+            1,
+            2
+          ]
+        },
+        {
+          "c__alpha": 0.1,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "yontem": "TF-IDF(sozcuk)+LinearSVC",
+      "icice_dogruluk": 0.4907563025210084,
+      "icice_dogruluk_ga": [
+        0.44873949579831934,
+        0.5310924369747899
+      ],
+      "icice_makro_f1": 0.48582268604410134,
+      "icice_makro_f1_ga": [
+        0.4441152613730737,
+        0.5241794205773939
+      ],
+      "sabit_dogruluk": 0.4789915966386555,
+      "sabit_makro_f1": 0.47344442800990555,
+      "sabit_makro_f1_ga": [
+        0.4327097539318005,
+        0.5114766077662819
+      ],
+      "makro_f1_kazanci": 0.012378258034195788,
+      "katlarda_secilen": [
+        {
+          "c__C": 10.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 0.5,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 10.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "yontem": "TF-IDF(sozcuk)+LogReg",
+      "icice_dogruluk": 0.4722689075630252,
+      "icice_dogruluk_ga": [
+        0.4319327731092437,
+        0.5126050420168067
+      ],
+      "icice_makro_f1": 0.4676653927924164,
+      "icice_makro_f1_ga": [
+        0.4269396005435711,
+        0.5060225153909217
+      ],
+      "sabit_dogruluk": 0.4504201680672269,
+      "sabit_makro_f1": 0.446016862905626,
+      "sabit_makro_f1_ga": [
+        0.40561930593478485,
+        0.4839356263369925
+      ],
+      "makro_f1_kazanci": 0.021648529886790446,
+      "katlarda_secilen": [
+        {
+          "c__C": 50.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            2
+          ]
+        },
+        {
+          "c__C": 50.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 10.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            1
+          ]
+        },
+        {
+          "c__C": 10.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "yontem": "TF-IDF(karakter)+LinearSVC",
+      "icice_dogruluk": 0.5932773109243697,
+      "icice_dogruluk_ga": [
+        0.5546218487394958,
+        0.6336134453781512
+      ],
+      "icice_makro_f1": 0.5899234180085624,
+      "icice_makro_f1_ga": [
+        0.5499736463113377,
+        0.6273194302826091
+      ],
+      "sabit_dogruluk": 0.5865546218487395,
+      "sabit_makro_f1": 0.5837473770993847,
+      "sabit_makro_f1_ga": [
+        0.5436859000858081,
+        0.6211943326693554
+      ],
+      "makro_f1_kazanci": 0.006176040909177671,
+      "katlarda_secilen": [
+        {
+          "c__C": 0.5,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            2,
+            4
+          ]
+        },
+        {
+          "c__C": 5.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            2,
+            5
+          ]
+        },
+        {
+          "c__C": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            3,
+            5
+          ]
+        },
+        {
+          "c__C": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            3,
+            5
+          ]
+        },
+        {
+          "c__C": 1.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "yontem": "TF-IDF(karakter)+LogReg",
+      "icice_dogruluk": 0.5630252100840336,
+      "icice_dogruluk_ga": [
+        0.5226890756302521,
+        0.6033613445378151
+      ],
+      "icice_makro_f1": 0.56146775503714,
+      "icice_makro_f1_ga": [
+        0.5209099945245435,
+        0.599216201759552
+      ],
+      "sabit_dogruluk": 0.5697478991596638,
+      "sabit_makro_f1": 0.5689064049055784,
+      "sabit_makro_f1_ga": [
+        0.5284926958540962,
+        0.6060740674518214
+      ],
+      "makro_f1_kazanci": -0.007438649868438452,
+      "katlarda_secilen": [
+        {
+          "c__C": 10.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            2,
+            4
+          ]
+        },
+        {
+          "c__C": 50.0,
+          "v__min_df": 1,
+          "v__ngram_range": [
+            2,
+            5
+          ]
+        },
+        {
+          "c__C": 10.0,
+          "v__min_df": 2,
+          "v__ngram_range": [
+            2,
+            4
+          ]
+        },
+        {
+          "c__C": 10.0,
+          "v__min_df": 2,
+          "v__ngram_range": [
+            3,
+            5
+          ]
+        },
+        {
+          "c__C": 50.0,
+          "v__min_df": 2,
+          "v__ngram_range": [
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "en_iyi_klasik_icice": {
+    "yontem": "TF-IDF(karakter)+LinearSVC",
+    "makro_f1": 0.5899234180085624,
+    "makro_f1_ga": [
+      0.5499736463113377,
+      0.6273194302826091
+    ],
+    "dogruluk": 0.5932773109243697
+  },
+  "dil_modeli": {
+    "yontem": "Claude Haiku 5.5 (istem v1)",
+    "makro_f1": 0.8641466430651803,
+    "makro_f1_ga": [
+      0.8353993155823362,
+      0.8898097009698053
+    ],
+    "dogruluk": 0.8672268907563025
+  },
+  "aralik_ortusuyor_mu": false
+}

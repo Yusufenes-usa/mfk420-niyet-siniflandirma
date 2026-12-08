@@ -1,0 +1,32 @@
+{
+  "uretici": "scripts/makale_hakem_analizleri.py",
+  "not": "On kayit disi, betimsel. Danisman geri bildiriminin 5. maddesi. Manset sonuc A okumasidir; B yalnizca duyarliligi gosterir.",
+  "teknik_hatali_olaylar": [
+    "D5K-413-4"
+  ],
+  "teknik_hatali_olayin_sinifi": [
+    "fiyat_sorgu"
+  ],
+  "a_olay_disarida": {
+    "n": 699,
+    "dogru": 604,
+    "dogruluk": 0.8640915593705293,
+    "makro_f1": 0.861434507592633,
+    "dogruluk_ga": [
+      0.8383404864091559,
+      0.8884120171673819
+    ]
+  },
+  "b_olay_yanlis_sayilir": {
+    "n": 700,
+    "dogru": 604,
+    "dogruluk": 0.8628571428571429,
+    "makro_f1": 0.8608298490932376,
+    "dogruluk_ga": [
+      0.8371428571428572,
+      0.8871428571428571
+    ]
+  },
+  "dogruluk_farki_puan": 0.12344165133864049,
+  "makro_f1_farki": 0.0006046584993953941
+}

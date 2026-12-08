@@ -25,6 +25,7 @@ yazmış, varyantlar bu tohumlardan dil modeli desteğiyle türetilmiştir.
 | `tests/deney5/model-tahminler.tsv` | Dil modelinin 700 tahmini ve beyan ettiği güven |
 | `tests/deney5/sonuclar.json`, `ml-sonuclar.json` | Bütün metrikler ve güven aralıkları |
 | `tests/deney5/*.json` (diğer) | Betimsel analizler: eşli tablo, zorluk bantları, O6 duyarlılığı, tohum–varyant karşılaştırması, `uyelik_sorgu` hataları, eylem sınıfları karışması |
+| `tests/deney5/guvenilirlik-diyagrami.json`, `risk-kapsam.json`, `teknik-hata-duyarlilik.json`, `icice-cv-sonuclar.json` | Danışman geri bildirimiyle eklenen dört ek analiz (ön kayıt dışı, betimsel): güvenilirlik diyagramı, risk–kapsam eğrisi, teknik hatalı olayın duyarlılığı, iç içe çapraz doğrulama |
 | `tests/deney5/olcum-*.{csv,json}` | Parti düzeyinde süre, token ve maliyet kaydı |
 | `tests/deney5/dogrulama/` | Bağımsız doğrulama örneklemleri, formlar ve ham yanıtlar |
 | `tests/temel-cizgi/tahminler-dondurulmus.tsv` | Ön çalışmanın 200 olaylık kümesinde model ve kural tabanlı çözümün tahminleri |
@@ -88,11 +89,15 @@ python3 scripts/deney5_o6_duyarlilik.py
 python3 scripts/deney5_kesifsel_kaynak.py
 python3 scripts/deney5_uyelik_hata.py
 python3 scripts/deney5_olcum_ozet.py
+python3 scripts/makale_hakem_analizleri.py        # ek analizler: güvenilirlik diyagramı, risk–kapsam, teknik hata duyarlılığı
+python3 scripts/makale_icice_cv.py                # ek analiz: iç içe grup bazlı çapraz doğrulama (dış 5 / iç 3 kat)
 ```
 
 Bu komutlar 29 Kasım 2026'da Python 3.13, scikit-learn 1.9.1 ve numpy 2.5.3 ile
 çalıştırılmış; `tests/deney5/` altındaki sonuç dosyalarını birebir aynı
-üretmiştir.
+üretmiştir. Son iki komut 8 Aralık 2026'da eklenmiştir ve aynı biçimde birebir
+yeniden üretilmiştir; ikisi de ön kayıt dışıdır, manşet sonucu, eşiği, zorluk
+cetvelini ve referans etiketleri değiştirmez.
 
 ## Yeniden üretilemeyen adımlar
 

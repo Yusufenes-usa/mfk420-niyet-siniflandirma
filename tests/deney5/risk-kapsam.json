@@ -1,0 +1,117 @@
+{
+  "uretici": "scripts/makale_hakem_analizleri.py",
+  "not": "On kayit disi, betimsel. Danisman geri bildiriminin 12. maddesi. Ana metindeki esik 0,70 gelistirme kumesinde secilmis ve sinama kumesine bakilmadan sabitlenmistir; bu egri o karari degistirmez, baglamini gosterir.",
+  "n": 699,
+  "noktalar": [
+    {
+      "esik": 0.5,
+      "otomatik": 648,
+      "kapsam": 0.927038626609442,
+      "secici_dogruluk": 0.8842592592592593,
+      "secici_hata": 0.1157407407407407,
+      "personele": 51,
+      "personele_orani": 0.07296137339055794,
+      "kacak_hata": 75,
+      "kacak_hata_orani_tum_kumede": 0.1072961373390558
+    },
+    {
+      "esik": 0.55,
+      "otomatik": 641,
+      "kapsam": 0.9170243204577968,
+      "secici_dogruluk": 0.8892355694227769,
+      "secici_hata": 0.11076443057722307,
+      "personele": 58,
+      "personele_orani": 0.08297567954220315,
+      "kacak_hata": 71,
+      "kacak_hata_orani_tum_kumede": 0.10157367668097282
+    },
+    {
+      "esik": 0.6,
+      "otomatik": 621,
+      "kapsam": 0.8884120171673819,
+      "secici_dogruluk": 0.9001610305958132,
+      "secici_hata": 0.0998389694041868,
+      "personele": 78,
+      "personele_orani": 0.11158798283261803,
+      "kacak_hata": 62,
+      "kacak_hata_orani_tum_kumede": 0.08869814020028613
+    },
+    {
+      "esik": 0.65,
+      "otomatik": 511,
+      "kapsam": 0.7310443490701002,
+      "secici_dogruluk": 0.9393346379647749,
+      "secici_hata": 0.0606653620352251,
+      "personele": 188,
+      "personele_orani": 0.26895565092989987,
+      "kacak_hata": 31,
+      "kacak_hata_orani_tum_kumede": 0.044349070100143065
+    },
+    {
+      "esik": 0.7,
+      "otomatik": 509,
+      "kapsam": 0.7281831187410587,
+      "secici_dogruluk": 0.9390962671905697,
+      "secici_hata": 0.06090373280943029,
+      "personele": 190,
+      "personele_orani": 0.2718168812589413,
+      "kacak_hata": 31,
+      "kacak_hata_orani_tum_kumede": 0.044349070100143065
+    },
+    {
+      "esik": 0.75,
+      "otomatik": 447,
+      "kapsam": 0.6394849785407726,
+      "secici_dogruluk": 0.9463087248322147,
+      "secici_hata": 0.05369127516778527,
+      "personele": 252,
+      "personele_orani": 0.3605150214592275,
+      "kacak_hata": 24,
+      "kacak_hata_orani_tum_kumede": 0.034334763948497854
+    },
+    {
+      "esik": 0.8,
+      "otomatik": 426,
+      "kapsam": 0.6094420600858369,
+      "secici_dogruluk": 0.9460093896713615,
+      "secici_hata": 0.0539906103286385,
+      "personele": 273,
+      "personele_orani": 0.3905579399141631,
+      "kacak_hata": 23,
+      "kacak_hata_orani_tum_kumede": 0.032904148783977114
+    },
+    {
+      "esik": 0.85,
+      "otomatik": 386,
+      "kapsam": 0.5522174535050072,
+      "secici_dogruluk": 0.9533678756476683,
+      "secici_hata": 0.04663212435233166,
+      "personele": 313,
+      "personele_orani": 0.44778254649499283,
+      "kacak_hata": 18,
+      "kacak_hata_orani_tum_kumede": 0.02575107296137339
+    },
+    {
+      "esik": 0.9,
+      "otomatik": 295,
+      "kapsam": 0.4220314735336195,
+      "secici_dogruluk": 0.976271186440678,
+      "secici_hata": 0.023728813559321993,
+      "personele": 404,
+      "personele_orani": 0.5779685264663805,
+      "kacak_hata": 7,
+      "kacak_hata_orani_tum_kumede": 0.010014306151645207
+    },
+    {
+      "esik": 0.95,
+      "otomatik": 110,
+      "kapsam": 0.15736766809728184,
+      "secici_dogruluk": 0.9818181818181818,
+      "secici_hata": 0.018181818181818188,
+      "personele": 589,
+      "personele_orani": 0.8426323319027181,
+      "kacak_hata": 2,
+      "kacak_hata_orani_tum_kumede": 0.002861230329041488
+    }
+  ]
+}
